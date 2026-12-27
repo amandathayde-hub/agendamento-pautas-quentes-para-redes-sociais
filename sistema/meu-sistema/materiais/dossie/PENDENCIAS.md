@@ -497,3 +497,8 @@
 - Story OCDE WGB: seg 25/01 12h00 e 12h01 · IG+FB 488994463 e 488994704
 - Reels do podcast remanejados (12 e 13/01 tinham 4 peças no feed): Paula Forgioni "pandemia e contratos" de 12/01 18h para ter 19/01 18h (IG+YT id novo 488995012, FB 488995348); Eros Grau "lei muda de sentido" de 13/01 7h para qui 21/01 7h (IG+YT 488995647, FB 488995808)
 - Crédito à exportação (Res. 997): AGENDADO qui 28/01 12h após "Pode agendar" da Amanda · IG 488998366 · FB 488998540 · Story IG+FB 488998768
+
+## 27/12/2026 (noite)
+- Tubos (Res. 994) movido de ter 26/01 18h para sex 29/01 12h (troca com CCT #033 de comércio em 26/01): IG 489017290 (uuid 245165397270743550) · FB 489017522 (uuid 5522663947790336865) · Story 489017657 (uuid -2154144247878302433).
+- Carrossel produção antecipada de prova (STJ, REsp 2.161.191/RJ e AREsp 3.159.957/MS), proposto para qua 27/01 12h: folha no Drive 1HErF-75wDb392irpDtHxW-0PRSZSIdES. Aguardando aprovação.
+- Vagas 25 e 29/01 (concorrência) ficam abertas para pautas quentes da próxima semana.

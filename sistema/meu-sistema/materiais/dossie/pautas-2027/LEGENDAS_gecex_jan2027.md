@@ -36,3 +36,15 @@ Fontes: Gecex, deliberações da 243ª reunião (26/11/2026); Circulares SECEX n
 ## Stories
 - ter 19/01: luvas (quiz), 2 telas, oliva. Fontes: deliberações da 243ª e Resolução Gecex nº 995/2026.
 - qui 21/01: OCDE WGB (enquete), 2 telas, marinho. Fontes: CGU, notícia de 14/12/2026; relatório de acompanhamento da Fase 4 (19/03/2026).
+
+## provaantecipada (qua 27/01/2027, 12h) — aguardando aprovação
+
+Com cláusula arbitral, a produção antecipada de prova vai para o árbitro. Mas nem sempre. Em 2026, o STJ julgou dois casos que ajudam a separar as situações.
+
+No primeiro, o pedido se fundava no próprio contrato de concessão, que tem cláusula compromissória, e ficou com o tribunal arbitral (AgInt nos EDcl no AREsp 3.159.957/MS, 2ª Turma). No segundo, a prova estava ligada a um memorando sem cláusula arbitral, e quem a pediu não tinha assinado a convenção. Ficou com o juiz (REsp 2.161.191/RJ, 3ª Turma).
+
+Salve e envie para quem redige contratos com cláusula arbitral.
+
+Fontes: STJ, REsp 2.023.615/SP; REsp 2.161.191/RJ (DJEN de 11/06/2026); AgInt nos EDcl no AREsp 3.159.957/MS (DJEN de 10/11/2026); CPC, art. 381; Lei 9.307/1996, art. 22-A.
+
+#Arbitragem #ProcessoCivil #STJ
