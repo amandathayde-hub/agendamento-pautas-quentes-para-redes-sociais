@@ -483,3 +483,9 @@
 - 27/12: #031 reescrito (regra da FTC anulada; atualizações FTC 2025-2026, Washington, Flórida, TST 27/05/2026, Cade 25/11/2026). Folha para aprovação no Drive 1d5_ToU_bp-qP0YdnWTAwdKB3bacJYFm9. Cards v2: 1duYxTYW5-OA72-Y0opIiTzv7GFnODRFy, 1s00DfoRSTujfPiP-zPDeHuBBm5JeqJUv, 1bsE9dHvZ81K7vssKqnZsfLqM9WjBRIwO, 19AO6zGiSSSjV9hv5ea2LjjU6ztjo6prw, 1aCySPq7pHub9qu6fMsY_3ILSNPk2PkRC, 14_VXud6I8D9Fe9eXmseXQwEhG1PSXTap, 1gzvIC2OkdUZnGfrcwyJDSCQ25LD9syxX, card 8 sem mudança 1kM5eDSRgkNjHOMy8AuVYfsRb4IrVRvPk; banner LI petróleo 18-UqRfu3GVk43v96M_aC7H62fP8S1BrB. Legenda nova em legendas.json ("031"; a antiga em "031_antes"). Aguardando aprovação para agendar em 22/01 8h (IG, LI, FB e Stories).
 - Pautas aprovadas em 21/12 e ainda não produzidas: 6 (Gecex 16/12, 19/01 12h), 8 (luvas, Story 19/01), 9 (Gecex 997, 20/01 12h), 7 (Gecex 994, 21/01 18h), 12 (OCDE, Story 21/01), 5 (Reel DS646, 18/01 12h, depende da gravação). Vagas abertas: 22/01 (2ª) e 25 a 29/01.
 - 27/12 AGENDADO #031 v2 (aprovado): sex 22/01 8h. IG 488942478, LI 488942821, FB 488943248, Story IG+FB 488943465.
+
+## Pautas Gecex/OCDE 19-21/01/2027 (produzidas em 27/12/2026, AGUARDANDO APROVAÇÃO)
+- Fontes: pautas-2027/FONTES_gecex_244.md e FONTES_ocde_wgb_dez2026.md. Correção: as Res. Gecex 994, 995 e 997 são da 243ª reunião (26/11/2026), e não da 244ª. O relatório da OCDE sobre o Brasil é de 19/03/2026, e não de 31/03.
+- Drive: gecex244 v2 (capa com o conteúdo, pedido da Amanda) 1KTP1XfglaIONasXCyVkYMLHFk4Ug3T17 · gecex997 1AR6UkT0kb5q0DYnk8RAx32JRGlpfybzF · gecex994 1f_aki-Td30_LMcfMxYBHVcU7N1F1xvOH · story luvas 1XZIW7e2sZbVJzNBMj3TSwZYFc7IJ4CWt · story OCDE 1pSkPe5lutTEmZkuC2hAepsvphmMHqb6J
+- Legendas: pautas-2027/LEGENDAS_gecex_jan2027.md
+- Pontos para a Amanda conferir no DOU: o checklist da 997 vem de espelho secundário do DOU; as alíquotas da 994 ficaram fora dos cards.
