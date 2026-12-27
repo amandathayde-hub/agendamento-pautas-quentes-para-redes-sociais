@@ -37,7 +37,7 @@ Fontes: Gecex, deliberações da 243ª reunião (26/11/2026); Circulares SECEX n
 - ter 19/01: luvas (quiz), 2 telas, oliva. Fontes: deliberações da 243ª e Resolução Gecex nº 995/2026.
 - qui 21/01: OCDE WGB (enquete), 2 telas, marinho. Fontes: CGU, notícia de 14/12/2026; relatório de acompanhamento da Fase 4 (19/03/2026).
 
-## provaantecipada (qua 27/01/2027, 12h) — aguardando aprovação
+## provaantecipada (qua 27/01/2027, 12h) — AGENDADO
 
 Com cláusula arbitral, a produção antecipada de prova vai para o árbitro. Mas nem sempre. Em 2026, o STJ julgou dois casos que ajudam a separar as situações.
 

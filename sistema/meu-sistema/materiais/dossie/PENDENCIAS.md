@@ -500,5 +500,5 @@
 
 ## 27/12/2026 (noite)
 - Tubos (Res. 994) movido de ter 26/01 18h para sex 29/01 12h (troca com CCT #033 de comércio em 26/01): IG 489017290 (uuid 245165397270743550) · FB 489017522 (uuid 5522663947790336865) · Story 489017657 (uuid -2154144247878302433).
-- Carrossel produção antecipada de prova (STJ, REsp 2.161.191/RJ e AREsp 3.159.957/MS), proposto para qua 27/01 12h: folha no Drive 1HErF-75wDb392irpDtHxW-0PRSZSIdES. Aguardando aprovação.
+- Carrossel produção antecipada de prova (STJ), capa com árbitra e juiz: AGENDADO qua 27/01 12h · IG 489027305 · FB 489027442 · Story IG+FB 489027484. Cards no Drive: 1nH8-qmvSDy1HKDVAh0TGAbTc3RE9EQgg (card 1) a 1TEupMV4LPaF0VrN6NH26-4FSJx_EJVqO (card 8).
 - Vagas 25 e 29/01 (concorrência) ficam abertas para pautas quentes da próxima semana.
