@@ -496,4 +496,4 @@
 - Story luvas (Res. 995): sex 22/01 16h00 e 16h01 · IG+FB 488994027 e 488994191
 - Story OCDE WGB: seg 25/01 12h00 e 12h01 · IG+FB 488994463 e 488994704
 - Reels do podcast remanejados (12 e 13/01 tinham 4 peças no feed): Paula Forgioni "pandemia e contratos" de 12/01 18h para ter 19/01 18h (IG+YT id novo 488995012, FB 488995348); Eros Grau "lei muda de sentido" de 13/01 7h para qui 21/01 7h (IG+YT 488995647, FB 488995808)
-- Crédito à exportação (Res. 997): NÃO agendado. Vaga reservada para qui 28/01 12h; aguarda a Amanda conferir no DOU o texto do Anexo I (o checklist veio de espelho secundário).
+- Crédito à exportação (Res. 997): AGENDADO qui 28/01 12h após "Pode agendar" da Amanda · IG 488998366 · FB 488998540 · Story IG+FB 488998768
