@@ -489,3 +489,11 @@
 - Drive: gecex244 v2 (capa com o conteúdo, pedido da Amanda) 1KTP1XfglaIONasXCyVkYMLHFk4Ug3T17 · gecex997 1AR6UkT0kb5q0DYnk8RAx32JRGlpfybzF · gecex994 1f_aki-Td30_LMcfMxYBHVcU7N1F1xvOH · story luvas 1XZIW7e2sZbVJzNBMj3TSwZYFc7IJ4CWt · story OCDE 1pSkPe5lutTEmZkuC2hAepsvphmMHqb6J
 - Legendas: pautas-2027/LEGENDAS_gecex_jan2027.md
 - Pontos para a Amanda conferir no DOU: o checklist da 997 vem de espelho secundário do DOU; as alíquotas da 994 ficaram fora dos cards.
+
+## Agendado em 27/12/2026 (calendário v5, mix de temas; Amanda autorizou reagendar para diversificar)
+- Gecex 244 (v2, capa com conteúdo): qua 20/01 12h · IG 488966727 · FB 488967807 · Story IG+FB 488968153
+- Tubos sem costura (Res. 994): ter 26/01 18h · IG 488968499 · FB 488993349 · Story IG+FB 488993722
+- Story luvas (Res. 995): sex 22/01 16h00 e 16h01 · IG+FB 488994027 e 488994191
+- Story OCDE WGB: seg 25/01 12h00 e 12h01 · IG+FB 488994463 e 488994704
+- Reels do podcast remanejados (12 e 13/01 tinham 4 peças no feed): Paula Forgioni "pandemia e contratos" de 12/01 18h para ter 19/01 18h (IG+YT id novo 488995012, FB 488995348); Eros Grau "lei muda de sentido" de 13/01 7h para qui 21/01 7h (IG+YT 488995647, FB 488995808)
+- Crédito à exportação (Res. 997): NÃO agendado. Vaga reservada para qui 28/01 12h; aguarda a Amanda conferir no DOU o texto do Anexo I (o checklist veio de espelho secundário).
