@@ -22,72 +22,64 @@
  "cards": [
   {
    "tipo": "capa",
-   "titulo": "Os EUA baniram a cláusula de não concorrência. E as empresas brasileiras?"
+   "titulo": "A regra dos EUA contra a não concorrência foi anulada. O que fica para o Brasil?"
   },
   {
    "tipo": "texto",
    "rot": "A regra",
-   "titulo": "O que a FTC aprovou",
-   "corpo": "Em 23/04/2024, a FTC votou, por 3 a 2, uma regra que considera as cláusulas de não concorrência com trabalhadores um método desleal de competição. Ela proíbe termos que impeçam ou penalizem o trabalhador por trabalhar depois de deixar o emprego.",
-   "nota": "“Trabalhador” é definido de forma ampla: inclui empregados, consultores e prestadores de serviço independentes.",
+   "titulo": "O que a FTC aprovou em 2024",
+   "corpo": "Em 23/04/2024, a FTC votou, por 3 a 2, uma regra que considerava as cláusulas de não concorrência com trabalhadores um método desleal de competição. A regra entraria em vigor em 04/09/2024.",
+   "nota": "No artigo, com André Peyneau Cúrcio e Maurício Fróes Guidi, analisamos a regra logo depois da aprovação, quando ela já era contestada na Justiça.",
    "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 3 maio 2024, 1º a 4º parágrafos."
   },
   {
    "tipo": "texto",
-   "rot": "As exceções",
-   "titulo": "O que fica de fora",
-   "lista": [
+   "rot": "O que aconteceu depois",
+   "titulo": "A regra nunca chegou a valer",
+   "nums": [
     [
-     "1",
-     "<b>Executivos seniores</b>: cláusulas já existentes seguem válidas; novas, não"
+     "20/08/2024",
+     "um tribunal federal do Texas anula a regra, antes da entrada em vigor"
     ],
     [
-     "2",
-     "<b>Venda de empresa</b> de boa-fé, sem participação mínima (a proposta exigia 25%)"
+     "05/09/2025",
+     "a FTC desiste dos recursos e aceita a anulação, por 3 a 1"
     ],
     [
-     "3",
-     "<b>NDAs, não solicitação e reembolso de treinamento</b>, se não impedirem um novo emprego"
-    ],
-    [
-     "4",
-     "<b><i>Garden leave</i></b>, em que o trabalhador segue empregado e remunerado"
+     "12/02/2026",
+     "a regra é retirada formalmente do Código de Regulamentos Federais"
     ]
    ],
-   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 4º, 5º, 6º e 8º parágrafos."
+   "nota": "Segundo a própria FTC, a regra não está em vigor e não pode ser aplicada.",
+   "ref": "FTC, página da Noncompete Rule e comunicado de 05/09/2025; Federal Register, doc. 2026-02866."
   },
   {
    "tipo": "texto",
-   "rot": "Nos EUA",
-   "titulo": "Contestada desde o início",
-   "nums": [
+   "rot": "Nos EUA, hoje",
+   "titulo": "Sem regra geral, caso a caso",
+   "lista": [
     [
-     "3 a 2",
-     "placar da votação na FTC"
+     "1",
+     "<b>FTC</b>: ordens contra empresas que impunham a cláusula, como uma de controle de pragas, com mais de 18.000 empregados (ordem final em 22/06/2026), e cartas de advertência"
     ],
     [
-     "120 dias",
-     "para a regra ser implementada após a publicação"
+     "2",
+     "<b>Estados</b>: Washington aprovou a proibição, com vigência em 30/06/2027"
     ],
     [
-     "US$ 151.164",
-     "remuneração anual mínima do executivo sênior excepcionado"
-    ],
-    [
-     "25%",
-     "participação exigida na proposta para a exceção de venda de empresa; a regra final não exige mínimo"
+     "3",
+     "<b>Sentido oposto</b>: a Flórida, desde 2025, presume válidas certas cláusulas de até 4 anos"
     ]
    ],
-   "nota": "Quando o artigo foi escrito, a Câmara de Comércio dos EUA e outras entidades já tinham ido à Justiça contra a regra.",
-   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 1º, 5º, 6º e 10º parágrafos."
+   "ref": "FTC, comunicados de 15/04 e 22/06/2026; Legislativo de Washington, ESHB 1155 (2026); Senado da Flórida, HB 1219 (2025)."
   },
   {
    "tipo": "tese",
    "rot": "O sinal para o Brasil",
    "titulo": "A regra é americana",
    "citacao": "Em termos pragmáticos, há que se reconhecer que a proibição se refere aos EUA, e não ao Brasil.",
-   "corpo": "Ainda assim, empresas brasileiras com empregados nos EUA devem olhar para os seus expatriados e acompanhar se haverá tentativa de aplicar a regra a contratos no Brasil quando o controlador tem sede nos EUA.",
-   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 11º parágrafo."
+   "corpo": "Com a anulação, isso ficou ainda mais claro. Ainda assim, empresas brasileiras com empregados nos EUA devem olhar para os expatriados: a FTC segue atuando caso a caso, e as leis estaduais mudam de um estado para outro.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 11º parágrafo. Atualização: FTC e legislativos estaduais, 2025-2026."
   },
   {
    "tipo": "texto",
@@ -107,16 +99,16 @@
      "Buscar assessoria jurídica em caso de dúvida"
     ]
    ],
-   "nota": "De forma indireta, o Cade pode considerar a decisão da FTC na sua política investigativa e em Acordos em Controle de Concentração (ACCs).",
-   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 12º e 13º parágrafos."
+   "nota": "O Cade tem olhado o mercado de trabalho por outros ângulos: em 25/11/2026, a Superintendência-Geral recomendou condenar troca de informações sobre salários (PA 08700.004548/2019-61). O Tribunal ainda não julgou.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 12º e 13º parágrafos. Cade, notícia de 03/12/2026."
   },
   {
    "tipo": "tese",
    "rot": "No Brasil",
    "titulo": "Admitidas, com requisitos",
    "citacao": "Assim, é necessário um olhar atento aos desenvolvimentos que esse tema vai ter no Brasil.",
-   "nota": "Aqui, a jurisprudência admite a cláusula com escopo limitado, prazo razoável (em geral, até dois anos entre empregador e empregado), abrangência e território, e remuneração condizente.",
-   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 14º e 15º parágrafos."
+   "nota": "Aqui, a jurisprudência admite a cláusula com escopo limitado, prazo razoável, território e remuneração condizente. Em 27/05/2026, a 5ª Turma do TST decidiu que o empregador não pode revogar sozinho a cláusula e deixar de pagar a compensação (RR 11706-53.2013.5.01.0201).",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 14º e 15º parágrafos. TST, Informativo 314."
   },
   {
    "tipo": "cta",
