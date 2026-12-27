@@ -1,0 +1,52 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.98,
+ "duracao": 73.0,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.0,
+   "texto": "Quem controla um banco de dados essencial de um setor pode escolher quais concorrentes vão ter acesso a esse banco de dados?"
+  },
+  {
+   "ini": 6.0,
+   "fim": 12.8,
+   "texto": "Esse é o tema central de uma investigação que está em andamento no Canadá, envolvendo o sistema de dados imobiliários de Quebec, na cidade, no Canadá."
+  },
+  {
+   "ini": 12.8,
+   "fim": 26.0,
+   "texto": "O órgão antitruste canadense investiga-se a associação profissional de corretores de Quebec, e a subsidiária, que administra o sistema de listagem múltipla de imóveis da província, estariam restringindo o compartilhamento de dados de transação imobiliária de um jeito que prejudica a concorrência."
+  },
+  {
+   "ini": 26.0,
+   "fim": 29.6,
+   "texto": "E que impede então o surgimento de um serviço de corretagem digital e inovador."
+  },
+  {
+   "ini": 29.6,
+   "fim": 38.4,
+   "texto": "A autoridade já teve duas ordens judiciais para poder, então, forçar essa entidade à entrega da documentação sobre a relação dela com seus parceiros de negócio."
+  },
+  {
+   "ini": 38.4,
+   "fim": 52.0,
+   "texto": "E o precedente que sustentou essa investigação de 2016, o Tribunal de Concorrencia Canadense, já decidiu, num caso parecido, envolvendo o Conselho Imobiliário de Toronto, que restringia acesso a dado histórico de venda e serviço imobiliário novo, configuraria, sim, conduta de competitiva."
+  },
+  {
+   "ini": 52.0,
+   "fim": 60.2,
+   "texto": "Então, esse é um conduto que foi tipificado como uma recusa de acesso a uma infraestrutura essencial, quando um dado específico se tornaria uma condição indispensável para competir no mercado."
+  },
+  {
+   "ini": 60.2,
+   "fim": 65.4,
+   "texto": "Quem controla, então, esse dado não pode usar essa posição para decidir, de forma discrecionária, quem entra e quem fica de fora."
+  },
+  {
+   "ini": 65.4,
+   "fim": 73.4,
+   "texto": "Então, se você é advogado de estudante profissional e quer continuar acompanhando, tem umas superinteressantes que impactam a concorrência, e o mercado continua aqui me acompanhando para seguir meus conteúdos. Já é isso."
+  }
+ ]
+}

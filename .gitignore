@@ -1,0 +1,43 @@
+# Segredos e configuração local
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.claude/settings.local.json
+
+# Pacotes instalados, cache e saída de build
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.err
+*.mbtree
+*.pcm
+
+# Mídia (vídeos, áudio, imagens geradas e renders) — fica no Drive
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.avif
+*.webp
+*.ass
+*.html
+*.pdf
+*.ttf
+*.zip
+
+# Pastas de trabalho que não devem ir para um repositório público
+/videos/
+/entregas/
+/dl/
+/fontes/
+
+# Anotações privadas, fora do repositório público
+/PRIVADO/

@@ -1,0 +1,87 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#002",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Entrevista · JOTA",
+  "rotulo": "Título da matéria",
+  "titulo": "Empresa não pode sair de leniência pior do que entrou, diz Amanda Athayde",
+  "linha": "Guilherme Pimenta · JOTA, 21 jun. 2018",
+  "logo": "capas/jota.png",
+  "fs_titulo": 26,
+  "recorte": {
+   "secao": "Tributos & Empresas · Concorrência",
+   "sub": "Para ex-coordenadora de colaboração no Cade, CVM e BC devem garantir segurança jurídica a proponentes",
+   "linha": "Guilherme Pimenta · 21/06/2018",
+   "logo_h": 90
+  },
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Uma empresa pode sair de um acordo de leniência pior do que entrou?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O contexto",
+   "titulo": "2018: Banco Central e CVM passam a negociar acordos",
+   "corpo": "Com a Lei 13.506/2017, o BC e a CVM também passaram a poder negociar acordos com instituições financeiras e companhias abertas. Nesta entrevista ao JOTA, contei como funcionava a negociação de leniência no Cade, cujo programa eu havia coordenado.",
+   "nota": "É uma entrevista de 2018. Algumas regras mudaram desde então.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A regra de ouro",
+   "titulo": "Leniência é baseada na confiança",
+   "citacao": "A empresa não pode ter o medo de pensar que vai entrar na negociação e sair dela pior do que entrou, pois isso acabaria com o acordo de leniência, que é baseado na confiança.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O que não pode faltar",
+   "titulo": "Em 2018, eram três pilares",
+   "lista": [
+    [
+     "01",
+     "Alto risco de detecção: “ninguém vai procurar a autoridade sem achar que vai ser pego”"
+    ],
+    [
+     "02",
+     "Receio quanto às punições"
+    ],
+    [
+     "03",
+     "Transparência, previsibilidade e segurança jurídica"
+    ]
+   ],
+   "nota": "No Tratado dos Acordos Sancionadores (2026), viraram cinco pilares.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Na prática",
+   "titulo": "Quem negocia não investiga",
+   "citacao": "Quem negocia não pode investigar. Uma espécie de chinese wall é extremamente importante.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Cooperação",
+   "titulo": "Balcão único ou cooperação?",
+   "citacao": "Precisamos de cooperação sem preconceitos interinstitucionais. Uma autoridade não pode não querer conversar com a outra. Se o crime é organizado, as autoridades também devem ser.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Sigilo",
+   "titulo": "Por que proteger quem colabora?",
+   "citacao": "As provas não são tornadas públicas num primeiro momento, porque senão aquele que colabora será colocado numa posição pior do que aquele que não colabora.",
+   "ref": "PIMENTA, JOTA, 21 jun. 2018."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "PIMENTA, Guilherme. Empresa não pode sair de leniência pior do que entrou, diz Amanda Athayde. <i>JOTA</i>, 21 jun. 2018."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "area": "DIREITO SOCIETÁRIO",
+ "num": "#010",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "O morde e assopra do poder de veto das golden shares",
+  "linha": "Amanda Athayde e Amanda Celeste · JOTA, 9 ago. 2021",
+  "logo": "capas/jota.png",
+  "fs_titulo": 27,
+  "recorte": {
+   "secao": "Opinião & Análise · Direito Societário",
+   "sub": "",
+   "linha": "Amanda Athayde e Amanda Celeste · 09/08/2021",
+   "logo_h": 90
+  },
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "O Estado usa mesmo o poder de veto das golden shares?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O que são",
+   "titulo": "Ações de classe especial do Estado",
+   "corpo": "As golden shares surgiram no Reino Unido, com as privatizações a partir de 1979. No Brasil, são ações preferenciais de classe especial detidas pelo Estado em empresas desestatizadas, previstas na Lei 9.491/1997 (art. 8º) e na Lei das S.A. (art. 17, § 7º).",
+   "ref": "ATHAYDE; CELESTE, JOTA, 2021."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A pesquisa",
+   "titulo": "O que dizem os estatutos e as atas",
+   "corpo": "Analisamos os estatutos e as atas das assembleias gerais (de 2017 a abril de 2021) de três grandes empresas desestatizadas cujas golden shares dão à União poder de veto.",
+   "nota": "O artigo nasceu da monografia de Amanda Celeste, na UnB, sob minha orientação.",
+   "ref": "ATHAYDE; CELESTE, JOTA, 2021."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O resultado",
+   "titulo": "O veto nunca foi usado",
+   "citacao": "o poder de veto nunca foi utilizado pelo Estado brasileiro.",
+   "corpo": "A golden share foi usada, por exemplo, para eleger membros de conselhos. O veto, não.",
+   "ref": "ATHAYDE; CELESTE, JOTA, 2021."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O morde e assopra",
+   "titulo": "Uma ameaça crível",
+   "citacao": "o poder de veto é sempre uma ameaça crível, na medida em que a simples possibilidade de que seja operado caracteriza fator relevante de modificação das decisões das empresas e de todos os outros agentes econômicos.",
+   "nota": "Conclusão tirada das discussões em torno de uma fusão que acabou não acontecendo.",
+   "ref": "ATHAYDE; CELESTE, JOTA, 2021."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; CELESTE, Amanda. O morde e assopra do poder de veto das golden shares. <i>JOTA</i>, 9 ago. 2021."
+  }
+ ]
+}

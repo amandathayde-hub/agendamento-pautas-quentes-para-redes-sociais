@@ -1,0 +1,88 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#005",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "Compliance officers, monitores corporativos e trustees: o papel de cada um desses personagens no direito antitruste",
+  "linha": "Buaiz Neto, Rebello, Athayde, Sobrinho e Bento · JOTA, 9 fev. 2023",
+  "logo": "capas/jota.png",
+  "fs_titulo": 23,
+  "recorte": {
+   "secao": "Governança",
+   "sub": "",
+   "linha": "Buaiz Neto, Rebello, Athayde, Sobrinho e Bento · 09/02/2023",
+   "logo_h": 90
+  },
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Compliance officer, monitor ou trustee: quem é quem?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O ponto de partida",
+   "titulo": "Três personagens que costumam ser confundidos",
+   "corpo": "Cada vez mais empresas implementam programas de integridade, que ficam a cargo do compliance officer. Mas, quando a empresa se envolve em um ilícito, a autoridade pode exigir um monitor corporativo ou um trustee. Neste artigo no JOTA, diferenciamos os três.",
+   "ref": "BUAIZ NETO et al., JOTA, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "1 · Compliance officer",
+   "titulo": "Quem é de dentro",
+   "citacao": "o compliance officer é um integrante da empresa que cuidará da estruturação, implementação, aplicação e monitoramento do Programa de Integridade",
+   "ref": "BUAIZ NETO et al., JOTA, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "2 · Monitor corporativo",
+   "titulo": "Quem olha de fora",
+   "citacao": "terceiro com autonomia e independência perante a empresa monitorada, que acompanhará suas ações relativas ao programa de compliance e verificará se sua atuação está se dando de forma íntegra",
+   "nota": "Definição do meu Manual dos Acordos de Leniência (2021, p. 607), citada no artigo.",
+   "ref": "BUAIZ NETO et al., JOTA, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Leniência anticorrupção",
+   "titulo": "Monitoramento virou regra",
+   "corpo": "O Decreto 11.129/2022 estabelece como regra o monitoramento após acordos de leniência. Ele pode ser dispensado conforme o ato lesivo, as medidas de remediação e o interesse público. Pode ser feito pelo próprio órgão público ou por um monitor corporativo.",
+   "ref": "BUAIZ NETO et al., JOTA, 2023.",
+   "nota": "Regra do decreto vigente na data do artigo (fev. 2023)."
+  },
+  {
+   "tipo": "tese",
+   "rot": "3 · Trustee",
+   "titulo": "O olhar é concorrencial, não de integridade",
+   "citacao": "o trustee não verifica requisitos relacionados ao programa de compliance de empresas, mas busca tão somente o acompanhamento de obrigações específicas assumidas pelas partes perante o CADE",
+   "nota": "O primeiro acordo no Cade com previsão de trustee é de 2014.",
+   "ref": "BUAIZ NETO et al., JOTA, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Resumo",
+   "titulo": "Quem indica e a quem responde",
+   "lista": [
+    [
+     "CO",
+     "<b>Compliance officer</b>: funcionário da empresa; lidera o programa de integridade"
+    ],
+    [
+     "MC",
+     "<b>Monitor corporativo</b>: geralmente indicado pela empresa e aprovado pela autoridade (tipicamente MPF ou CGU)"
+    ],
+    [
+     "TR",
+     "<b>Trustee</b>: geralmente indicado pela empresa e aprovado pelo Cade; reporta ao Cade, embora seja remunerado pelas partes"
+    ]
+   ],
+   "ref": "BUAIZ NETO et al., JOTA, 2023."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "BUAIZ NETO, José Alexandre; REBELLO, Daniel Costa; ATHAYDE, Amanda; SOBRINHO, Camila; BENTO, Bruna Passarelli. Compliance officers, monitores corporativos e trustees: o papel de cada um desses personagens no direito antitruste. <i>JOTA</i>, 9 fev. 2023."
+  }
+ ]
+}

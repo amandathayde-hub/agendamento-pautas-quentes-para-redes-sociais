@@ -1,0 +1,114 @@
+{
+ "area": "DIREITO CONCORRENCIAL",
+ "num": "#018",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Mulheres no Antitruste – Volume V",
+  "linha": "Coord. Amanda Athayde, Priscila Brolio Gonçalves e outras · Singular, 2023",
+  "capa": "capas/wia5.png",
+  "capa_w": 360,
+  "fs_titulo": 28,
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "13 artigos, 20 autoras: o que as mulheres do antitruste estão pesquisando?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O livro",
+   "titulo": "O quinto volume da série da WIA",
+   "citacao": "encontramos 13 artigos minuciosamente redigidos, objeto da pesquisa de 20 autoras que tiveram seus trabalhos analisados e aprovados para publicação em processo de blind review",
+   "corpo": "Coordenei o volume com Priscila Brolio Gonçalves, Anna Binotto, Camila Leite Contri, Débora Schwartz, Leticiá Hecktheuer e Tanise Brandão Bussmann.",
+   "ref": "Mulheres no Antitruste V, 2023, Apresentação, p. 26."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Partes 1 e 2",
+   "titulo": "Concentração e tecnologia",
+   "diagrama": "duas",
+   "col1": [
+    "Concentração econômica",
+    [
+     "Quando notificar contratos de distribuição ao Cade",
+     "O art. 88, §7º, da Lei 12.529/2011",
+     "Eficiências em atos de concentração"
+    ]
+   ],
+   "col2": [
+    "Mercados digitais e tecnologias",
+    [
+     "Privacidade e exploração de dados",
+     "Inteligência artificial e antitruste",
+     "Tecnologias disruptivas"
+    ]
+   ],
+   "ref": "Mulheres no Antitruste V, 2023, Sumário."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Partes 3 e 4",
+   "titulo": "Reparação de danos e os 10 anos da Lei 12.529",
+   "diagrama": "duas",
+   "col1": [
+    "Reparação de danos",
+    [
+     "Arbitragem nas ações de reparação",
+     "Ação coletiva e enforcement privado",
+     "Cláusula arbitral em TCC"
+    ]
+   ],
+   "col2": [
+    "10 anos da Lei 12.529/2011",
+    [
+     "Novas condutas coordenadas e leniência",
+     "Concorrência desleal",
+     "Protecionismo"
+    ]
+   ],
+   "ref": "Mulheres no Antitruste V, 2023, Sumário."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Prefácio e entrevista",
+   "titulo": "Ana Frazão e Eleanor Fox",
+   "citacao": "Nada representa melhor esses esforços do que as publicações organizadas pelo WIA, projeto que já se encontra em seu quinto volume",
+   "corpo": "O prefácio é de Ana Frazão (UnB). O volume traz também uma conversa com a professora Eleanor M. Fox (NYU), conduzida por Mário André Machado Cabral.",
+   "ref": "Mulheres no Antitruste V, 2023, Prefácio, p. 23."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Premiação",
+   "titulo": "As maiores notas na avaliação cega",
+   "lista": [
+    [
+     "1º",
+     "Luana Graziela A. Fernandes: notificação de contratos de distribuição ao Cade"
+    ],
+    [
+     "2º",
+     "Luiza Sahb Nóbrega: art. 88, §7º, da Lei 12.529/2011"
+    ],
+    [
+     "3º",
+     "Empate: Beatriz Kenchian, Jéssica de Araújo Silva Caieiro e Micaela Barros Barcelos Fernandes"
+    ]
+   ],
+   "ref": "Mulheres no Antitruste V, 2023, p. 20."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Um objetivo declarado",
+   "titulo": "Mais mulheres citadas",
+   "citacao": "Que tantas mulheres possam ser citadas a partir da presente publicação, reduzindo também esse viés inconsciente tantas vezes presente na citação dos trabalhos acadêmicos",
+   "ref": "Mulheres no Antitruste V, 2023, Apresentação, p. 27."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; GONÇALVES, Priscila Brolio; BINOTTO, Anna; CONTRI, Camila Leite; SCHWARTZ, Débora; HECKTHEUER, Leticiá; BUSSMANN, Tanise Brandão (coord.). <i>Mulheres no Antitruste</i>. Volume V. São Paulo: Singular, 2023."
+  }
+ ],
+ "paleta": "terracota"
+}

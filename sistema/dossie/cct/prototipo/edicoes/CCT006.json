@@ -1,0 +1,112 @@
+{
+ "area": "DIREITO CONCORRENCIAL",
+ "num": "#006",
+ "selo": "Livro autoral · Singular, 2017",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Quem está nas gôndolas está no mercado: por que o fornecedor teme sair da lista do supermercado?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O contexto",
+   "titulo": "A disputa é dentro da loja",
+   "citacao": "A concorrência “no ponto” de venda – ou seja, dentro das gôndolas –, e não apenas “pelo ponto” de venda – ou seja, pelo acesso às gôndolas –, passa a ser um importante gargalo para esse mercado",
+   "ref": "ATHAYDE, 2017, p. 160."
+  },
+  {
+   "tipo": "tese",
+   "rot": "1ª tese",
+   "titulo": "Uma fonte de poder dos supermercados",
+   "citacao": "Outra fonte de poder dos supermercados é a dependência econômica dos fornecedores, combinada com o receio de retirada dos fornecedores da lista de compras (“delist”).",
+   "ref": "ATHAYDE, 2017, p. 161."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Conceito",
+   "titulo": "Dependência econômica não é posição dominante",
+   "lista": [
+    [
+     "·",
+     "<b>Posição dominante</b>: indiferença e independência sobre o mercado."
+    ],
+    [
+     "·",
+     "<b>Dependência econômica</b>: indiferença e independência em relação a outro agente específico."
+    ]
+   ],
+   "nota": "Uma dependência absoluta, a outra relativa.",
+   "ref": "ATHAYDE, 2017, p. 161, nota 87, com base em Paula Forgioni e Le Tourneau."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Como identificar",
+   "titulo": "Os quatro critérios da autoridade francesa",
+   "lista": [
+    [
+     "01",
+     "Percentual das receitas do fornecedor que vem do varejista"
+    ],
+    [
+     "02",
+     "Importância do varejista no marketing dos produtos de marca independente"
+    ],
+    [
+     "03",
+     "Ausência de escolha intencional do fornecedor em concentrar vendas em um único varejista"
+    ],
+    [
+     "04",
+     "Ausência de soluções alternativas ao fornecedor"
+    ]
+   ],
+   "ref": "ATHAYDE, 2017, p. 162–163 (Autorité de la Concurrence)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A desproporção",
+   "titulo": "O mesmo “delist”, impactos muito diferentes",
+   "nums": [
+    [
+     "1 a 3%",
+     "das vendas do varejista: o peso até do maior fornecedor"
+    ],
+    [
+     "10 a 30%",
+     "das vendas do fornecedor: o que ele perde sem um grande varejista"
+    ]
+   ],
+   "nota": "Estudo de Paul Dobson sobre o Reino Unido.",
+   "ref": "ATHAYDE, 2017, p. 163."
+  },
+  {
+   "tipo": "tese",
+   "rot": "2ª tese",
+   "titulo": "Um tema pouco estudado no Brasil",
+   "corpo": "Entre os tipos de dependência, o livro foca na dependência do fornecedor que vende parcela significativa da produção para um único varejista.",
+   "citacao": "A dependência econômica que se analisa neste livro é, em especial, esta última, pouco estudada pela doutrina antitruste no Brasil.",
+   "ref": "ATHAYDE, 2017, p. 162."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "A preocupação das autoridades",
+   "citacao": "A preocupação observada por acadêmicos e autoridades antitruste ao redor do mundo é, então, com a dependência econômica dos fornecedores com relação aos varejistas que dá ensejo às ameaças de retirada da lista do produto dos fornecedores e outras formas de retaliação.",
+   "ref": "ATHAYDE, 2017, p. 163."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. <i>Antitruste, varejo e infrações à ordem econômica</i>. São Paulo: Singular, 2017. p. 160–164."
+  }
+ ],
+ "obra": {
+  "tipo": "Livro",
+  "titulo": "Antitruste, varejo e infrações à ordem econômica",
+  "linha": "Amanda Athayde · Singular, 2017",
+  "capa": "capas/varejo.png",
+  "capa_w": 420,
+  "fs_titulo": 28,
+  "fundo": "rosa"
+ }
+}

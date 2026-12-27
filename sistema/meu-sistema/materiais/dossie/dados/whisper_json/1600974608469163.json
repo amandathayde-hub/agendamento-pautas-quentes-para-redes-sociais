@@ -1,0 +1,17 @@
+{
+ "idioma": "en",
+ "prob_idioma": 0.74,
+ "duracao": 10.6,
+ "segmentos": [
+  {
+   "ini": 1.4,
+   "fim": 9.2,
+   "texto": "On a homicosteber that a comroteo knows just how to take control."
+  },
+  {
+   "ini": 9.2,
+   "fim": 10.2,
+   "texto": "When a vulnerable man is..."
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.97,
+ "duracao": 436.1,
+ "segmentos": [
+  {
+   "ini": 0.3,
+   "fim": 11.3,
+   "texto": "A leitória que habita em mim tem contacto agora sobre esse livro, que é Flores para Algernon,"
+  },
+  {
+   "ini": 11.3,
+   "fim": 21.1,
+   "texto": "que já estava ouvindo o superfala sobre ele, já estava do meu alíquio, já tinha comprado ele esse livro,"
+  },
+  {
+   "ini": 21.1,
+   "fim": 29.4,
+   "texto": "tem uma edificção científica, porque é basicamente um cara, um adulto,"
+  },
+  {
+   "ini": 29.4,
+   "fim": 40.4,
+   "texto": "que tem uma eficiência cognitiva e ele se submete a uma cirurgia experimental, que se propõe a aumentar a inteligência dele."
+  },
+  {
+   "ini": 40.4,
+   "fim": 52.4,
+   "texto": "E ele é superesforçado, superdedicado e aí ele é escolhido para ser esse paciente experimental."
+  },
+  {
+   "ini": 53.4,
+   "fim": 63.4,
+   "texto": "E ele vai passando, identificando aos poucos esse aumento intelectual dele."
+  },
+  {
+   "ini": 63.4,
+   "fim": 70.4,
+   "texto": "E como que esse livro é escrito? É super interessante, porque ele vai sendo um relato de progresso,"
+  },
+  {
+   "ini": 70.4,
+   "fim": 77.4,
+   "texto": "ele começa escrevendo, aí você vai ver assim, relato de progresso e aí progresso está escrito errado."
+  },
+  {
+   "ini": 78.4,
+   "fim": 83.4,
+   "texto": "Aí março está escrito com dois S, e você fala que coisa estranha, por que está escrito assim?"
+  },
+  {
+   "ini": 83.4,
+   "fim": 95.4,
+   "texto": "Como se fosse uma linguagem verbal assim. E aí você vai vendo, a inora que chega ali na quarta, na décima página,"
+  },
+  {
+   "ini": 95.4,
+   "fim": 102.4,
+   "texto": "que você começa a perceber que ele está tentando, está se esforçando para escrever, mas ele tem muito dificuldade de escrever,"
+  },
+  {
+   "ini": 102.4,
+   "fim": 108.4,
+   "texto": "essa é a maneira como ele consegue se descrever. E aos poucos o experimento vai começando a dar os resultados"
+  },
+  {
+   "ini": 108.4,
+   "fim": 116.4,
+   "texto": "e a linguagem dele vai começando a melhorar, ele começa a perceber os erros e aí ele começa a tarjar,"
+  },
+  {
+   "ini": 116.4,
+   "fim": 122.4,
+   "texto": "tarchar o erro dele. E aí ele começa a falar, mas eu não estou me sentindo mais inteligente,"
+  },
+  {
+   "ini": 122.4,
+   "fim": 127.4,
+   "texto": "aí tem um trefo, você não vai observar por um tempo como você não nota"
+  },
+  {
+   "ini": 127.4,
+   "fim": 135.4,
+   "texto": "quando você não vai observar por um tempo, quando você não nota quando o ponteiro da hora de um relógio se move."
+  },
+  {
+   "ini": 135.4,
+   "fim": 143.4,
+   "texto": "Olha que interessante, é assim que são essas mudanças em você, elas estão acontecendo tão lentamente que você não consegue notar."
+  },
+  {
+   "ini": 143.4,
+   "fim": 149.4,
+   "texto": "Olha a gente, a gente vai mudando no dia a dia, a gente não vai percebendo essas mudanças."
+  },
+  {
+   "ini": 149.4,
+   "fim": 159.4,
+   "texto": "E aí ele vai melhorando intelectualmente ao longo do tempo e ele começa a ser colocado em uma posição que ele não tinha nenhum conhecimento,"
+  },
+  {
+   "ini": 159.4,
+   "fim": 165.4,
+   "texto": "ele começa a ter reflexões que ele não tinha antes. E aí os professores vão dizer,"
+  },
+  {
+   "ini": 165.4,
+   "fim": 169.4,
+   "texto": "eu não estou me sentindo mais inteligente, você começa, você precisa ir para o psicólogo,"
+  },
+  {
+   "ini": 169.4,
+   "fim": 174.4,
+   "texto": "ele fala, porque eu nunca fui no psicólogo. E aí ele fala assim, quanto mais inteligente você se tornar,"
+  },
+  {
+   "ini": 174.4,
+   "fim": 180.4,
+   "texto": "mais problemas você terá, Charlie. Seu crescimento intelectual vai ultrapassar seu crescimento emocional."
+  },
+  {
+   "ini": 180.4,
+   "fim": 186.4,
+   "texto": "E acho que você observará que ao progredir haverá muitas coisas sobre as quais você vai querer falar comigo."
+  },
+  {
+   "ini": 186.4,
+   "fim": 190.4,
+   "texto": "Eu só quero que se lembre de que deixa o lugar para vir quando precisar de ajuda."
+  },
+  {
+   "ini": 190.4,
+   "fim": 197.4,
+   "texto": "E é bom dizer, ele tem ali um paralelo, que é um rato, que é o aljernon, que é o que dá o nome para a capa,"
+  },
+  {
+   "ini": 197.4,
+   "fim": 203.4,
+   "texto": "que tinha feito esse experimento antes dele e que tinha ficado um rato muito inteligente."
+  },
+  {
+   "ini": 203.4,
+   "fim": 209.4,
+   "texto": "E aí ele vai percebendo, eu acho que essa é uma das grandes sacabas assim do livro,"
+  },
+  {
+   "ini": 209.4,
+   "fim": 217.4,
+   "texto": "que é, ele vai percebendo que o fato dele crescer intelectualmente,"
+  },
+  {
+   "ini": 217.4,
+   "fim": 222.4,
+   "texto": "uma coisa que é óbvio, não faz com que ele tenha crescido emocionalmente."
+  },
+  {
+   "ini": 222.4,
+   "fim": 228.4,
+   "texto": "E ele começa a ter um monte de embates e um monte de questões, porque ele não sabe lidar com aqueles sentimentos,"
+  },
+  {
+   "ini": 228.4,
+   "fim": 234.4,
+   "texto": "ele nunca teve aquelas reflexões, ele não sabe lidar com pessoas mais."
+  },
+  {
+   "ini": 234.4,
+   "fim": 241.4,
+   "texto": "E quantas vezes, né, eu fiquei pensando, quantas vezes a gente não vê pais com crianças,"
+  },
+  {
+   "ini": 241.4,
+   "fim": 245.4,
+   "texto": "nessa vida de com filhos, né, pais com crianças que falam,"
+  },
+  {
+   "ini": 245.4,
+   "fim": 252.4,
+   "texto": "ah, meu filho, altas habilidades, não sei o que, parar e tentar ficar progredindo de série, progredindo de série,"
+  },
+  {
+   "ini": 252.4,
+   "fim": 256.4,
+   "texto": "poxa, a inteligência dele que aí é o superáculo."
+  },
+  {
+   "ini": 256.4,
+   "fim": 262.4,
+   "texto": "E a inteligência emocional, né, algo tão tão significativo, né,"
+  },
+  {
+   "ini": 262.4,
+   "fim": 270.4,
+   "texto": "e aí ele, alguns tem, alguns, tem alguns trechos assim que vão mostrando justamente essa questão da,"
+  },
+  {
+   "ini": 270.4,
+   "fim": 275.4,
+   "texto": "da inteligência emocional, assim, tanto que ele começa a perceber que,"
+  },
+  {
+   "ini": 275.4,
+   "fim": 282.4,
+   "texto": "ele precisava aprimorar, vamos dizer, na própria inteligência emocional."
+  },
+  {
+   "ini": 282.4,
+   "fim": 287.4,
+   "texto": "E aí o livro, assim, é um livro de umas 300 páginas, né,"
+  },
+  {
+   "ini": 287.4,
+   "fim": 294.4,
+   "texto": "ele vai experimentando esse ápice do conhecimento, né,"
+  },
+  {
+   "ini": 294.4,
+   "fim": 301.4,
+   "texto": "e essa dicotomia da visão que ele tinha dos professores antes,"
+  },
+  {
+   "ini": 301.4,
+   "fim": 306.4,
+   "texto": "a visão que ele passa a ter, a visão que ele tinha das pessoas que antes eram os amigos dele,"
+  },
+  {
+   "ini": 306.4,
+   "fim": 312.4,
+   "texto": "como que ele vai enxergar novamente, e aí ele tem, né, um trecho de problemas emocionais,"
+  },
+  {
+   "ini": 312.4,
+   "fim": 315.4,
+   "texto": "não podem ser resolvidos como problemas intelectuais, né,"
+  },
+  {
+   "ini": 315.4,
+   "fim": 318.4,
+   "texto": "que os problemas intelectuais ele consegue resolver os problemas emocionais,"
+  },
+  {
+   "ini": 318.4,
+   "fim": 326.4,
+   "texto": "ele vai tendo uma série de passagens, né, e aí eu acho que além dessa questão da,"
+  },
+  {
+   "ini": 326.4,
+   "fim": 333.4,
+   "texto": "da criança, né, que às vezes é colocando como sem essa maturidade emocional,"
+  },
+  {
+   "ini": 333.4,
+   "fim": 340.4,
+   "texto": "a gente vai vendo também questões envolvendo, né, e sem dar escolha também reflexões,"
+  },
+  {
+   "ini": 340.4,
+   "fim": 345.4,
+   "texto": "acho que elas são da vida mesmo, né, sobre o nosso ápice intelectual,"
+  },
+  {
+   "ini": 345.4,
+   "fim": 350.4,
+   "texto": "o início da decadência intelectual, como que a gente vai lidando com isso,"
+  },
+  {
+   "ini": 350.4,
+   "fim": 359.4,
+   "texto": "com a perda da memória, a perda da capacidade, como lidar com as amizades,"
+  },
+  {
+   "ini": 359.4,
+   "fim": 366.4,
+   "texto": "como a gentileza, eu acho que são pontos importantes, né, o importante é qual o grau de inteligência,"
+  },
+  {
+   "ini": 366.4,
+   "fim": 373.4,
+   "texto": "a importância da gentileza, a importância do cuidado, da atenção,"
+  },
+  {
+   "ini": 373.4,
+   "fim": 382.4,
+   "texto": "assim, quanto que isso é distintivo do Charlie, do Charlie de antes, né, da, da experiência,"
+  },
+  {
+   "ini": 382.4,
+   "fim": 387.4,
+   "texto": "o que ele vai perceber no longo do tempo, a questão dos vínculos emocionais, a memória,"
+  },
+  {
+   "ini": 387.4,
+   "fim": 392.4,
+   "texto": "qual é a memória dele, a sendo reconstruída a partir do momento que ele vai ter nesses lampejos,"
+  },
+  {
+   "ini": 392.4,
+   "fim": 397.4,
+   "texto": "e como que a nossa própria memória é reconstruída o tempo inteiro a partir da,"
+  },
+  {
+   "ini": 397.4,
+   "fim": 408.4,
+   "texto": "do que a gente vai repassando o que foi vivido, assim, cada cã é um livraço, é um livraço,"
+  },
+  {
+   "ini": 408.4,
+   "fim": 420.4,
+   "texto": "é isso, são 285 páginas que vale cada segundo, cada letra, cada palavra,"
+  },
+  {
+   "ini": 420.4,
+   "fim": 431.4,
+   "texto": "e esse vídeo aqui fica dedicado ao Gabriel Esplari, meu orientando de, de na ONBE e também na POS,"
+  },
+  {
+   "ini": 431.4,
+   "fim": 435.4,
+   "texto": "que me presenteou com esse livro. Um beijo, obrigado."
+  }
+ ]
+}

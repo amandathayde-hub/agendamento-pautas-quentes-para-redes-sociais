@@ -1,0 +1,95 @@
+{
+ "area": "CARTÉIS E LENIÊNCIA",
+ "num": "#014",
+ "cta_ler": "Saiba mais sobre o artigo no meu site, na aba <b>Artigos acadêmicos</b>.",
+ "obra": {
+  "tipo": "Artigo acadêmico",
+  "titulo": "Colusão única ou múltiplas colusões no direito antitruste: parâmetros para uma Hidra de Lerna?",
+  "linha": "Athayde, Craveiro e Piazera · Revista de Direito Público (RDU), v. 14, n. 78, 2017",
+  "fs_titulo": 23,
+  "recorte": {
+   "secao": "Revista de Direito Público (RDU) · nov.-dez. 2017",
+   "sub": "Amanda Athayde, Priscilla Craveiro e Bruna Piazera",
+   "linha": "Artigo acadêmico",
+   "fs": 30
+  },
+  "fundo": "rosa"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Um cartel ou vários? A pergunta que muda a investigação"
+  },
+  {
+   "tipo": "tese",
+   "rot": "A analogia",
+   "titulo": "A Hidra de Lerna",
+   "citacao": "Quando uma dessas cabeças era cortada, cresciam duas no lugar",
+   "corpo": "Na mitologia grega, a Hidra tinha corpo de dragão e várias cabeças de serpente. No antitruste, a pergunta é parecida: estamos diante de uma cabeça só (cartel único) ou de várias (cartéis múltiplos)?",
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017."
+  },
+  {
+   "tipo": "texto",
+   "rot": "De onde partimos",
+   "titulo": "EUA e União Europeia",
+   "corpo": "Nos EUA, o tema aparece como <i>single v. multiple conspiracies</i>. Na Europa, como <i>single and continuous infringement</i>. No Brasil, não tínhamos conhecimento de estudo acadêmico específico sobre o tema. Por isso, propusemos parâmetros.",
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A proposta",
+   "titulo": "Dez parâmetros",
+   "lista": [
+    [
+     "1-2",
+     "Objetivo da conduta<br>Implementação da conduta"
+    ],
+    [
+     "3-4",
+     "Mercado de produto ou serviço<br>Mercado geográfico"
+    ],
+    [
+     "5-6",
+     "Período da conduta<br>Tipologia da conduta"
+    ],
+    [
+     "7-8",
+     "Empresas participantes<br>Indivíduos participantes"
+    ],
+    [
+     "9-10",
+     "Elo comum de interligação<br>Escopo de clientes afetados"
+    ]
+   ],
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017.",
+   "corpo": "Avaliados por preponderância, e não de forma cumulativa:"
+  },
+  {
+   "tipo": "tese",
+   "rot": "Como usar",
+   "titulo": "Preponderância, não soma",
+   "citacao": "na maioria dos casos, haverá elementos apontando para ambas as direções. O que definirá a conclusão será, portanto, o peso a ser dado a cada parâmetro analisado in concreto",
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Por que importa",
+   "titulo": "Incentivos perversos nos acordos",
+   "corpo": "Na leniência, quem colabora pode querer “fatiar” a conduta em vários cartéis para obter novos descontos de <b>leniência plus</b> (redução de um terço da pena por revelar outro cartel desconhecido). No TCC, pode haver incentivo para ampliar ou reduzir o escopo da investigação.",
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Em qualquer cenário",
+   "titulo": "Cada um responde pelo que fez",
+   "citacao": "deve ser realizada a imputação dos fatos que cada um dos participantes especificamente praticou, ainda que haja uma colusão de escopo mais amplo",
+   "nota": "Artigo de 2017. Vale conferir a prática atual do Cade.",
+   "ref": "ATHAYDE; CRAVEIRO; PIAZERA, 2017."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; CRAVEIRO, Priscilla; PIAZERA, Bruna. Colusão única ou múltiplas colusões no direito antitruste: parâmetros para uma Hidra de Lerna? <i>Revista de Direito Público (RDU)</i>, Porto Alegre, v. 14, n. 78, p. 115-128, nov.-dez. 2017."
+  }
+ ],
+ "paleta": "oliva"
+}

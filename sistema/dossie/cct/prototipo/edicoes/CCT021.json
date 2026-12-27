@@ -1,0 +1,94 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#021",
+ "cta_ler": "Leia a íntegra no Valor Econômico. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · Valor",
+  "rotulo": "Título do artigo",
+  "titulo": "O primeiro acordo de leniência da CVM",
+  "linha": "Pacheco, Holsback e Athayde · Valor Econômico, 2023",
+  "fs_titulo": 28,
+  "recorte": {
+   "secao": "Valor Econômico · Legislação",
+   "sub": "Marcelo Pacheco, Renato Holsback e Amanda Athayde",
+   "linha": "2023",
+   "fs": 40
+  },
+  "fundo": "branco",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "A CVM levou seis anos para fechar o seu primeiro acordo de leniência. Por quê?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O fato",
+   "titulo": "Seis anos depois da lei",
+   "corpo": "No fim de setembro de 2023, a CVM formalizou o primeiro Acordo Administrativo em Processo de Supervisão (AAPS), previsto desde a Lei 13.506, de novembro de 2017. O AAPS é o “acordo de leniência da CVM”: a autoridade extingue ou abranda a pena em troca de provas e colaboração.",
+   "ref": "PACHECO; HOLSBACK; ATHAYDE, Valor Econômico, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Como funciona",
+   "titulo": "O AAPS em quatro pontos",
+   "lista": [
+    [
+     "1",
+     "A proposta parte do investigado"
+    ],
+    [
+     "2",
+     "É negociada pelo Comitê de Acordo de Supervisão"
+    ],
+    [
+     "3",
+     "Leniência total extingue a ação punitiva; a parcial reduz a pena de 1/3 a 2/3"
+    ],
+    [
+     "4",
+     "Os benefícios vêm quando a CVM declara o acordo cumprido"
+    ]
+   ],
+   "ref": "PACHECO; HOLSBACK; ATHAYDE, Valor Econômico, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A pergunta",
+   "titulo": "Por que demorou?",
+   "citacao": "Por que, então, a CVM levou seis anos para celebrar o primeiro acordo desse tipo?",
+   "lista": [
+    [
+     "1",
+     "O acordo não vincula o Ministério Público. Ele exige reconhecimento de culpa, e a CVM deve comunicar indícios de crime ao MP."
+    ],
+    [
+     "2",
+     "O Termo de Compromisso não exige colaboração, confissão nem reconhecimento de ilicitude, e parecia mais vantajoso."
+    ]
+   ],
+   "ref": "PACHECO; HOLSBACK; ATHAYDE, Valor Econômico, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Maturação",
+   "titulo": "Um processo orgânico",
+   "citacao": "Por tais razões, acreditamos que esse primeiro acordo de leniência da CVM pode ser resultado de um processo orgânico de maturação do conceito do AAPS",
+   "nota": "Na leniência antitruste, o primeiro acordo também demorou: veio só em 2003.",
+   "ref": "PACHECO; HOLSBACK; ATHAYDE, Valor Econômico, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O que pode mudar",
+   "titulo": "AAPS e Termo de Compromisso",
+   "citacao": "Com isso, podemos ter uma mudança efetiva de paradigma, definindo-se parâmetros mais claros - e incentivos - à adoção de AAPS, com sua finalidade própria, que pode coexistir com os Termos de Compromisso",
+   "ref": "PACHECO; HOLSBACK; ATHAYDE, Valor Econômico, 2023."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "PACHECO, Marcelo; HOLSBACK, Renato; ATHAYDE, Amanda. O primeiro acordo de leniência da CVM. <i>Valor Econômico</i>, Legislação, 2023."
+  }
+ ],
+ "paleta": "vinho"
+}

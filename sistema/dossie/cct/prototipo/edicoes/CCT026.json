@@ -1,0 +1,112 @@
+{
+ "area": "EMPRESARIAL E DISPUTAS",
+ "num": "#026",
+ "cta_ler": "Saiba mais no meu site, na aba <b>Capítulos de livros</b>.",
+ "obra": {
+  "tipo": "Capítulo de livro",
+  "rotulo": "Título do capítulo",
+  "titulo": "Shareholders’ Damage Claims Against Company Directors for Antitrust Violations? The Japanese Experience and Possible Lessons to Brazil and Latin America",
+  "linha": "Amanda Athayde · Kluwer, 2017, cap. 15",
+  "fs_titulo": 19,
+  "recorte": {
+   "secao": "Competition Law and Policy in Latin America · Kluwer · 2017",
+   "sub": "Amanda Athayde · ed. Paulo Burnier da Silveira",
+   "linha": "Capítulo 15 · em inglês",
+   "fs": 25
+  },
+  "fundo": "roxo",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "A empresa pagou multa antitruste. Os acionistas podem cobrar dos diretores?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "A pergunta",
+   "titulo": "Uma ação em nome da companhia",
+   "corpo": "Na ação derivada, o acionista processa os administradores em nome da companhia, quando ela própria não o faz. O pedido não é pelo prejuízo que o cartel causou ao mercado, mas pelo dano que a companhia sofreu com as sanções antitruste, como as multas. Quando o livro saiu, em 2017, eu chefiava a Unidade de Leniência do Cade.",
+   "ref": "ATHAYDE, Competition Law and Policy in Latin America, Kluwer, 2017, p. 239-240."
+  },
+  {
+   "tipo": "texto",
+   "rot": "No Japão",
+   "titulo": "De raras a bem-sucedidas",
+   "nums": [
+    [
+     "~15",
+     "ações derivadas por infrações antitruste, segundo a literatura citada"
+    ],
+    [
+     "2010",
+     "pela 1ª vez, acionistas alegam negligência por não pedir leniência a tempo"
+    ],
+    [
+     "JPY 520 mi",
+     "acordo de 2014 com 22 ex-administradores, cerca de US$ 5 mi"
+    ]
+   ],
+   "nota": "Em uma das ações, os acionistas pediam cerca de JPY 6,7 bilhões, o valor da sanção aplicada à companhia pela autoridade japonesa (JFTC). O acordo de 2014 foi o maior valor já pago em ação derivada no Japão.",
+   "ref": "ATHAYDE, Kluwer, 2017, p. 241-243."
+  },
+  {
+   "tipo": "texto",
+   "rot": "No Brasil",
+   "titulo": "A Lei das S.A. já permite",
+   "lista": [
+    [
+     "1",
+     "<b>Art. 158</b>: o administrador responde por prejuízo causado com culpa ou dolo e, em certos casos, por atos de outros administradores"
+    ],
+    [
+     "2",
+     "<b>Art. 159</b>: se a companhia não agir em 3 meses, qualquer acionista pode propor a ação (ou quem tem 5% do capital, se a assembleia decidir não propor)"
+    ]
+   ],
+   "nota": "O pedido seria, por exemplo, o reembolso das multas pagas ao Cade e o lucro perdido com uma eventual proibição de licitar. O valor vai para a companhia.",
+   "ref": "ATHAYDE, Kluwer, 2017, p. 243-244 e 252 (Lei 6.404/1976)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A proposta",
+   "titulo": "Três situações",
+   "lista": [
+    [
+     "1",
+     "<b>Praticou</b> pessoalmente a infração: dever de lealdade (art. 155)"
+    ],
+    [
+     "2",
+     "<b>Soube e se omitiu</b>, por exemplo, sem buscar leniência ou acordo: dever de lealdade (art. 155)"
+    ],
+    [
+     "3",
+     "<b>Foi negligente</b> em prevenir: dever de diligência (art. 153), sujeito à <i>business judgment rule</i>"
+    ]
+   ],
+   "ref": "ATHAYDE, Kluwer, 2017, p. 244-252."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Defesa",
+   "titulo": "O peso do compliance",
+   "citacao": "the implementation of a strong compliance program within the company may be a major asset for the loyal and diligent officers and directors to rebut claims",
+   "nota": "Em tradução livre: um programa de compliance robusto pode ser um trunfo para administradores leais e diligentes rebaterem essas ações. Em 2017, não se conheciam precedentes no Brasil.",
+   "ref": "ATHAYDE, Kluwer, 2017, p. 250."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "Uma preocupação pessoal",
+   "citacao": "corporate officers and directors in Brazil should be personally concerned with the antitrust violations in its company",
+   "nota": "Em tradução livre: administradores no Brasil deveriam se preocupar pessoalmente com infrações antitruste na sua companhia, não só pelas sanções administrativas e penais.",
+   "ref": "ATHAYDE, Kluwer, 2017, p. 253."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. Shareholders’ Damage Claims Against Company Directors for Antitrust Violations? The Japanese Experience and Possible Lessons to Brazil and Latin America. In: SILVEIRA, Paulo Burnier da (ed.). <i>Competition Law and Policy in Latin America: Recent Developments</i>. Kluwer Law International, 2017, cap. 15, p. 239-253."
+  }
+ ],
+ "paleta": "vinho"
+}

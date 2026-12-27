@@ -1,0 +1,100 @@
+{
+ "area": "EMPRESARIAL E DISPUTAS",
+ "num": "#022",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Arbitragem: Teoria, Prática e Ambiente Regulado – Volume I",
+  "linha": "Org. Athayde, Rost, Rangel e Spillari · UnB, 2024",
+  "fs_titulo": 25,
+  "recorte": {
+   "secao": "Universidade de Brasília · Faculdade de Direito",
+   "sub": "Org. Amanda Athayde, Maria Augusta Rost, Aline Rangel e Gabriel Santana Spillari",
+   "linha": "Volume I · 2024",
+   "fs": 36
+  },
+  "fundo": "rosa"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Por que a graduação em Direito quase não ensina arbitragem?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "A lacuna",
+   "titulo": "Do curso ao livro",
+   "citacao": "Em descompasso com sua crescente importância, os cursos de graduação em Direito no Brasil tipicamente ainda não contam com uma disciplina específica para tratar desse assunto",
+   "corpo": "Na UnB, no 1º semestre de 2024, Maria Augusta Rost e eu ministramos a disciplina, com a monitoria de Aline Rangel e Gabriel Santana Spillari. O livro reúne artigos dos alunos.",
+   "ref": "Arbitragem: Teoria, Prática e Ambiente Regulado, v. I, 2024, Apresentação, p. 13."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A estrutura",
+   "titulo": "Três eixos",
+   "lista": [
+    [
+     "I",
+     "<b>Arbitragem e Procedimento</b>: natureza jurídica, competência-competência, árbitros e provas"
+    ],
+    [
+     "II",
+     "<b>Arbitragem Temática</b>: TCU, sociedades anônimas, agronegócio, trabalho e concorrência"
+    ],
+    [
+     "III",
+     "<b>Arbitragem Setorial</b>: óleo e gás, energia elétrica e telecomunicações"
+    ]
+   ],
+   "ref": "Arbitragem: Teoria, Prática e Ambiente Regulado, v. I, 2024, Apresentação, p. 13, e Sumário."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Em sala",
+   "titulo": "Convidados e seminários abertos",
+   "corpo": "As aulas contaram com convidados como Eleonora Coelho, Juliana Botini, Gilberto Giusti, Natalia Lamas e Cesar Pereira. A parte setorial foi feita em seminários presenciais em Brasília, abertos ao público, com dois palestrantes por tema.",
+   "ref": "Arbitragem: Teoria, Prática e Ambiente Regulado, v. I, 2024, Apresentação, p. 14-16."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O capítulo de abertura",
+   "titulo": "Dispute boards na ANTT",
+   "citacao": "Os DBs podem ser entendidos como comitês de acompanhamento da execução de contratos, em regra, complexos, de alto vulto e de longa duração",
+   "corpo": "Com Cynthia Ruas e Maria Augusta Rost, tratamos do consensualismo como poder-dever do administrador público e da experiência da ANTT com <i>dispute boards</i>.",
+   "ref": "Arbitragem: Teoria, Prática e Ambiente Regulado, v. I, 2024, p. 18-19."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Alguns capítulos",
+   "titulo": "Da teoria aos setores regulados",
+   "lista": [
+    [
+     "1",
+     "Arbitragem no TCU: controle externo, evolução e adesão"
+    ],
+    [
+     "2",
+     "Confidencialidade na arbitragem"
+    ],
+    [
+     "3",
+     "Arbitragem em dissídios trabalhistas individuais"
+    ],
+    [
+     "4",
+     "Arbitragem e direito da concorrência: reflexões e estado da arte"
+    ],
+    [
+     "5",
+     "Arbitragem e Anatel"
+    ]
+   ],
+   "ref": "Arbitragem: Teoria, Prática e Ambiente Regulado, v. I, 2024, Sumário."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; ROST, Maria Augusta; RANGEL, Aline; SPILLARI, Gabriel Santana (org.). <i>Arbitragem: Teoria, Prática e Ambiente Regulado</i>. Volume I. Brasília: Universidade de Brasília, Faculdade de Direito, 2024."
+  }
+ ],
+ "paleta": "marinho"
+}

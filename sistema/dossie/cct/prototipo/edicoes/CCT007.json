@@ -1,0 +1,107 @@
+{
+ "area": "DEFESA COMERCIAL",
+ "num": "#007",
+ "cta_ler": "Saiba mais sobre o artigo no meu site, na aba <b>Artigos acadêmicos</b>.",
+ "obra": {
+  "tipo": "Artigo acadêmico",
+  "titulo": "Focinho de porco não é tomada: análise comparativa da revisão de novo exportador de direitos antidumping e da revisão acelerada de medidas compensatórias",
+  "linha": "Athayde, Ramos, Galvão e Raphanelli · Revista de Direito do Comércio Internacional, 2022",
+  "fs_titulo": 22,
+  "recorte": {
+   "secao": "Revista de Direito do Comércio Internacional · jun. 2022",
+   "sub": "Amanda Athayde, Adriano Ramos, Hearle Galvão e Daniel Raphanelli",
+   "linha": "Artigo acadêmico",
+   "fs": 30
+  },
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Revisão de novo exportador e revisão acelerada: são a mesma coisa?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O problema",
+   "titulo": "Quem chega depois paga a alíquota dos “Demais”",
+   "corpo": "Quem não exportou para o Brasil durante a investigação fica no grupo dos “Demais” (all others), que usualmente recebe o direito antidumping mais alto. A revisão de novo exportador (new shipper review) permite pedir uma margem individual, que pode ser menor ou até nula.",
+   "ref": "ATHAYDE et al., 2022, seção 2.1."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A tese",
+   "titulo": "Parecidas, mas não idênticas",
+   "citacao": "os dois tipos de revisão, apesar de visarem objetivos semelhantes, apresentam diferenças significativas, sobretudo no que se refere às partes interessadas que podem pleitear o início de tais revisões, bem como quanto à possibilidade de suspensão das medidas de defesa comercial vigentes.",
+   "ref": "ATHAYDE et al., 2022, conclusão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Antidumping · Decreto 8.058/2013",
+   "titulo": "Revisão de novo exportador",
+   "lista": [
+    [
+     "01",
+     "Não ter exportado para o Brasil durante o período da investigação"
+    ],
+    [
+     "02",
+     "Não ser parte relacionada de quem exportou nesse período"
+    ],
+    [
+     "03",
+     "Possível suspender a cobrança do direito durante a revisão, mediante garantias"
+    ]
+   ],
+   "ref": "ATHAYDE et al., 2022, tabela 1."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Antissubsídios · Decreto 10.839/2021",
+   "titulo": "Revisão acelerada",
+   "lista": [
+    [
+     "01",
+     "Não ter sido investigado individualmente por razão diversa da recusa em cooperar"
+    ],
+    [
+     "02",
+     "Até quem foi identificado e não selecionado pode pedir"
+    ],
+    [
+     "03",
+     "Sem suspensão: os elementos para a medida individual vêm já na petição"
+    ]
+   ],
+   "nota": "No regime anterior (Decreto 1.751/1995), o nome era revisão sumária.",
+   "ref": "ATHAYDE et al., 2022, tabela 1."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Na prática",
+   "titulo": "Um instrumento ainda pouco usado",
+   "nums": [
+    [
+     "1",
+     "caso público no Brasil: uma revisão de novo exportador de sal grosso (2013–2014), encerrada a pedido da empresa sem nova margem"
+    ],
+    [
+     "80",
+     "revisões de novo exportador abertas na União Europeia desde 1990"
+    ]
+   ],
+   "nota": "Números do artigo, publicado em 2022.",
+   "ref": "ATHAYDE et al., 2022, seção 5."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Para onde vamos",
+   "titulo": "A demanda pode crescer",
+   "corpo": "Com a modernização das regras antidumping (2013) e antissubsídios (2021), o artigo aponta que a procura por esses instrumentos pode aumentar no Brasil. Para isso, usuários e autoridade precisam de clareza sobre os requisitos de cada revisão.",
+   "ref": "ATHAYDE et al., 2022, conclusão."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; RAMOS, Adriano; GALVÃO, Hearle; RAPHANELLI, Daniel. Focinho de porco não é tomada: análise comparativa da revisão de novo exportador de direitos antidumping e da revisão acelerada de medidas compensatórias. <i>Revista de Direito do Comércio Internacional</i>, jun. 2022."
+  }
+ ]
+}

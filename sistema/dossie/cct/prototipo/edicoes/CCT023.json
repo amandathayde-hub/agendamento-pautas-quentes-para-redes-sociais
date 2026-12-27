@@ -1,0 +1,99 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#023",
+ "cta_ler": "Saiba mais sobre o artigo no meu site, na aba <b>Artigos acadêmicos</b>.",
+ "obra": {
+  "tipo": "Artigo acadêmico",
+  "titulo": "Anulação, rescisão e repactuação de acordo de leniência: distinções incipientes mas necessárias",
+  "linha": "Amanda Athayde · Revista da CGU, v. 16, n. 29, 2024",
+  "fs_titulo": 23,
+  "recorte": {
+   "secao": "Revista da CGU · v. 16, n. 29 · 2024",
+   "sub": "Amanda Athayde",
+   "linha": "Artigo acadêmico",
+   "fs": 30
+  },
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Revisar um acordo de leniência: anular, rescindir ou repactuar?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "A tese",
+   "titulo": "“Revisão” é termo genérico",
+   "citacao": "Tecnicamente, parece-nos necessário diferenciar as hipóteses de “revisão” dos acordos em suas três espécies: (i) anulação, (ii) rescisão e (iii) repactuação. Tais hipóteses não se confundem",
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 55."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Em resumo",
+   "titulo": "O que dispara cada hipótese",
+   "lista": [
+    [
+     "1",
+     "<b>Anulação</b>: violação dos requisitos legais (materiais e formais) e/ou dos seus princípios basilares"
+    ],
+    [
+     "2",
+     "<b>Rescisão</b>: violação das obrigações do acordo"
+    ],
+    [
+     "3",
+     "<b>Repactuação</b>: circunstância que altera a dinâmica do acordo durante a sua vigência"
+    ]
+   ],
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 55 (quadro)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "As consequências",
+   "titulo": "O que acontece depois",
+   "lista": [
+    [
+     "1",
+     "<b>Anulação</b>: desconsideração de todas as provas ligadas ao acordo"
+    ],
+    [
+     "2",
+     "<b>Rescisão</b>: quem deu causa perde os benefícios (no Decreto 11.129/2022, art. 53, há ainda impedimento de novo acordo por 3 anos)"
+    ],
+    [
+     "3",
+     "<b>Repactuação</b>: os benefícios são mantidos e não há retorno às investigações"
+    ]
+   ],
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 58-66."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O ponto cego",
+   "titulo": "E se quem descumpre é o Estado?",
+   "corpo": "A rescisão costuma ser pensada só a partir do descumprimento do particular. Nos acordos com o MPF, há previsões genéricas de descumprimento pela autoridade. Nos acordos com CGU/AGU analisados no artigo, não foi identificada cláusula de rescisão a pedido do particular por descumprimento das autoridades públicas.",
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 63-64."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O Judiciário",
+   "titulo": "A ADPF 1.051 como repactuação",
+   "citacao": "Esse, nos parece, é o cenário em que se insere a revisão dos acordos de leniência no âmbito da ADPF nº 1.051/DF, de relatoria do Ministro André Mendonça, no STF, que a nosso ver tecnicamente se enquadra como repactuação dos acordos",
+   "nota": "Já as decisões do Min. Dias Toffoli sobre multas de lenientes parecem, no artigo, mais ligadas a rescisão e/ou anulação.",
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 66."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Para o colaborador",
+   "titulo": "A via possivelmente mais benéfica",
+   "citacao": "Trata-se, assim, da alternativa possivelmente mais benéfica para os colaboradores que queiram rediscutir os termos em sede dos acordos de leniência",
+   "nota": "Artigo aceito em jul. 2024. O andamento da ADPF 1.051 pode ter mudado depois.",
+   "ref": "ATHAYDE, Revista da CGU, 2024, p. 65."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. Anulação, rescisão e repactuação de acordo de leniência: distinções incipientes mas necessárias. <i>Revista da CGU</i>, v. 16, n. 29, p. 50 e ss., jan.-jun. 2024. DOI: 10.36428/revistadacgu.v16i29.694."
+  }
+ ],
+ "paleta": "mostarda"
+}

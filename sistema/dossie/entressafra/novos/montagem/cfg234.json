@@ -1,0 +1,20 @@
+{
+ "audio": "/home/user/sistema/dossie/entressafra/novos/ep234.mp3",
+ "transcricao": "/home/user/sistema/dossie/entressafra/novos/ep234_full.json",
+ "shorts": [
+  {
+   "saida": "/home/user/sistema/dossie/entressafra/novos/ep234_tirania-privada.mp4",
+   "trechos": [
+    [
+     1312.95,
+     1388.62
+    ]
+   ],
+   "titulo": "Tirania do Estado ou tirania privada?",
+   "subtitulo": "Episódio #234 com Ana Frazão: o significado do Nobel de Economia de 2024",
+   "rodape": "Episódio #234 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {},
+   "correcoes_pontuais": []
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "area": "DIREITO CONCORRENCIAL",
+ "num": "#012",
+ "selo": "Livro organizado · 2024",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Futebol, basquete, beisebol, triatlo: o que o direito da concorrência tem a dizer sobre os esportes?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O livro",
+   "titulo": "Concorrência e Esportes",
+   "corpo": "Organizei com Victor Oliveira Fernandes esta coletânea sobre esportes e política antitruste. O futebol tem destaque, mas o livro vai além: basquete, beisebol, triatlo e outras modalidades. São quatro partes:",
+   "ref": "Concorrência e Esportes, 2024.",
+   "lista": [
+    [
+     "1",
+     "Concorrência e mercado dos esportes"
+    ],
+    [
+     "2",
+     "Esportes e atos de concentração"
+    ],
+    [
+     "3",
+     "Esportes e condutas unilaterais"
+    ],
+    [
+     "4",
+     "Esportes e condutas coordenadas"
+    ]
+   ]
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte 2",
+   "titulo": "Esportes e atos de concentração",
+   "lista": [
+    [
+     "·",
+     "Notificação de ACs de SAFs no Brasil: precedentes Cade e parâmetros"
+    ],
+    [
+     "·",
+     "As SAFs e o Cade: recuperação judicial e possíveis reflexos concorrenciais"
+    ],
+    [
+     "·",
+     "Vedação ao interlocking directorate na Lei de SAF e nuances concorrenciais"
+    ],
+    [
+     "·",
+     "“Pode isso, Arnaldo?”: vedação à participação cruzada de acionista controlador de SAFs (…)"
+    ],
+    [
+     "·",
+     "Na arena do controle de estruturas, seria Pelé uma máquina? (…)"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte 3",
+   "titulo": "Esportes e condutas unilaterais",
+   "lista": [
+    [
+     "·",
+     "Exclusividade na transmissão de jogos: breve análise a partir do cenário internacional"
+    ],
+    [
+     "·",
+     "Venda de ingressos para torneios esportivos, discriminação e exclusividade"
+    ],
+    [
+     "·",
+     "Fair Play: perspectivas sobre exclusividade e licenciamento na indústria do esporte"
+    ],
+    [
+     "·",
+     "Padronização privada de produtos na indústria do esporte e riscos à concorrência e inovação"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Também no livro",
+   "titulo": "Dos games aos contratos de atletas",
+   "corpo": "O livro vai além do futebol. Dois dos capítulos que escrevi:",
+   "lista": [
+    [
+     "·",
+     "Jogos eletrônicos e antitruste (com Leonardo Rocha e Silva e Alexandre Horn Pureza Oliveira)"
+    ],
+    [
+     "·",
+     "Uma perspectiva concorrencial das cláusulas de non-compete (não concorrência) em contratos de trabalho de atletas (com Mauricio Guidi Fróes)"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; FERNANDES, Victor Oliveira (org.). <i>Concorrência e Esportes</i>. São Paulo: Amanuense, 2024."
+  }
+ ],
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Concorrência e Esportes",
+  "linha": "Org. Amanda Athayde e Victor Oliveira Fernandes · Amanuense, 2024",
+  "capa": "capas/esportes.png",
+  "capa_w": 430,
+  "fs_titulo": 30,
+  "fundo": "rosa"
+ },
+ "paleta": "vinho"
+}

@@ -1,0 +1,145 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#020",
+ "cta_ler": "Saiba mais no meu site, na aba <b>Capítulos de livros</b>.",
+ "obra": {
+  "tipo": "Artigo internacional",
+  "rotulo": "Título do artigo",
+  "titulo": "Nearly 16 years of the Leniency Program in Brazil: breakthroughs and challenges in cartel prosecution",
+  "linha": "Amanda Athayde L. Martins e Andressa Lin Fidelis · CPI Antitrust Chronicle, jun. 2016",
+  "fs_titulo": 22,
+  "recorte": {
+   "secao": "CPI Antitrust Chronicle · June 2016",
+   "sub": "Amanda Athayde Linhares Martins e Andressa Lin Fidelis",
+   "linha": "Artigo em inglês",
+   "fs": 30
+  },
+  "fundo": "roxo",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Quase 16 anos de leniência no Brasil: o que funcionou e o que faltava?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "De onde falo",
+   "titulo": "Um balanço feito de dentro",
+   "corpo": "Em junho de 2016, publiquei com Andressa Lin Fidelis, no CPI Antitrust Chronicle, um balanço do Programa de Leniência do Cade. Na época, eu chefiava a Unidade de Leniência e era chefe de gabinete da Superintendência-Geral do Cade.",
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 1, nota 1."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Linha do tempo",
+   "titulo": "Do primeiro acordo ao balanço",
+   "linha_tempo": [
+    [
+     "2000",
+     "Lei 10.149 cria o programa"
+    ],
+    [
+     "2003",
+     "Primeiro acordo: cartel em licitações de segurança no RS"
+    ],
+    [
+     "2011",
+     "Lei 12.529/2011"
+    ],
+    [
+     "Abr. 2016",
+     "54 acordos e 17 aditivos"
+    ]
+   ],
+   "corpo": "Dos 70 processos de cartel abertos entre 2011 e 2015, 28 começaram depois de uma leniência.",
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 1-2."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Duas fases",
+   "titulo": "De cartéis internacionais a domésticos",
+   "diagrama": "duas",
+   "col1": [
+    "2000-2011 · Estabelecimento",
+    [
+     "23 acordos",
+     "70% com cartéis internacionais ou mistos"
+    ]
+   ],
+   "col2": [
+    "2012-2016 · Consolidação",
+    [
+     "31 acordos, após a Lei 12.529/2011",
+     "84% com cartéis total ou parcialmente domésticos"
+    ]
+   ],
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 4-5."
+  },
+  {
+   "tipo": "texto",
+   "rot": "2015 em números",
+   "titulo": "O ano da virada",
+   "nums": [
+    [
+     "22",
+     "casos de cartel julgados pelo Tribunal (média histórica: 4 por ano)"
+    ],
+    [
+     "R$ 4,3 bi",
+     "em multas, no mínimo"
+    ],
+    [
+     "10x",
+     "a arrecadação de 2012: mais de R$ 500 milhões"
+    ],
+    [
+     "90%",
+     "dos acordos seguidos de ao menos um TCC"
+    ]
+   ],
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 5-6."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Qualidade, não quantidade",
+   "titulo": "Leniências fortes",
+   "citacao": "So much so that for each Leniency Agreement signed with Cade in 2015, there were around two leniency applications rejected and/or withdrawn",
+   "nota": "Em tradução livre: para cada acordo assinado em 2015, houve cerca de duas propostas rejeitadas ou retiradas.",
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 6."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Os desafios de 2016",
+   "titulo": "Cinco frentes em aberto",
+   "lista": [
+    [
+     "1",
+     "Poucas decisões finais em casos de leniência"
+    ],
+    [
+     "2",
+     "Uso estratégico da leniência plus"
+    ],
+    [
+     "3",
+     "Harmonização com a esfera penal"
+    ],
+    [
+     "4",
+     "Harmonização com a leniência anticorrupção"
+    ],
+    [
+     "5",
+     "Acesso a documentos em ações de reparação"
+    ]
+   ],
+   "nota": "Artigo de 2016. Vale conferir o cenário atual.",
+   "ref": "MARTINS; FIDELIS, CPI Antitrust Chronicle, 2016, p. 7-9."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "MARTINS, Amanda Athayde Linhares; FIDELIS, Andressa Lin. Nearly 16 years of the Leniency Program in Brazil: breakthroughs and challenges in cartel prosecution. <i>CPI Antitrust Chronicle</i>, June 2016 (1)."
+  }
+ ],
+ "paleta": "oliva"
+}

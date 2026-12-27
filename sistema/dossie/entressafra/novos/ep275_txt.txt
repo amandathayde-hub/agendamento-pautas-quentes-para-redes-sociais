@@ -1,0 +1,359 @@
+==== 275 358
+2 Direito Empresarial Café com Leite, um gole de conhecimento jurídico na sua rotina.
+10 Olá, eu sou Amanda Athayde, mineira, formada na UFMG e cruzeirense na origem,
+15 com passagem em São Paulo, no Largo São Francisco, USP e hoje,
+20 Candanga, Fluminense e UNB de coração.
+23 Eu sou casada, mãe do Pedro, de 7 anos.
+25 Pedro Athayde, livre para o Real Madrid, Paris, Chelsea e Fluminense.
+30 E do Lucas, de 5 anos.
+32 Lucas Athayde, eu, o Pedro, o chefinho, Greasy, Spider e seus amigos espetaculares e pronto.
+38 Além de tutora do vira-lata Farof.
+41 A proposta do Direito Empresarial Café com Leite é simples.
+44 Tornar o Direito Empresarial mais leve, acessível e presente no seu dia a dia,
+49 como um bom café com leite que te acompanha na rotina diária.
+53 Seja no caminho para o trabalho, na volta para casa, durante o café
+56 ou até na hora de fazer o exercício físico.
+58 O podcast está aqui para trazer um gole de conhecimento jurídico sem complicação.
+63 Se quiser navegar pelos episódios, não deixe de acessar o nosso site,
+67 podcast.direitempresarealcafeconleite e também nas nossas redes sociais.
+71 Instagram, arroba direitempresarealcafeconleite, no YouTube,
+75 Professor Amanda Athayde e no LinkedIn, amandatahyd.
+78 Vamos comigo então para a próxima xícara de café com leite?
+82 A nossa xícara de café com leite de Direito Empresarial de hoje
+86 vai tratar de um artigo recentemente publicado,
+89 de minha autoria em coautoria com Lucas Gabriel Walker
+93 e Luiz Henrique Perrone Fernandes,
+96 em artigo intitulado Cláusulas Journal e não concorrência.
+100 Possíveis marcos iniciais da contagem do prazo de não concorrência
+103 a depender da posição do vendedor pós-operação.
+107 Esse artigo foi publicado no livro Corporate Evaluation,
+111 na avaliação de empresas em M&A e operações sub-sietárias,
+115 volume 2, de coordenação do professor Marcelo Vieira Vuanda-Meck
+120 e do professor André Nunes-Conti.
+123 E portanto, para apresentar esse artigo,
+125 vou ter a alegria de contar com a participação dos meus dois
+128 coautores aqui no nosso podcast.
+130 O Lucas Walker é graduado em Direito pela Universidade de São Paulo,
+137 tem licença androápe da Université Jean-Moulin Lyon Trois
+142 e é advogado nas áreas de Corporate M&A Venture Capital,
+148 junto comigo aqui também no Pinheiro Neto Advogat.
+151 O Luiz Henrique Fernandes Perrone,
+155 ele é graduado em Direito pela PUC São Paulo,
+158 possui especialização em Economia pela FGV,
+161 tem LLM pela University of Pennsylvania
+164 e também é associado aqui no Pinheiro Neto Advogados,
+167 trabalha comigo na prática de Direito Concorrencial.
+170 Então, Lucas, Luiz, obrigado pela parceria,
+173 por toparem escrever o artigo comigo,
+176 aqui para o livro do Marcelo Vuanda-Meck,
+179 para o André Nunes-Conti,
+181 e por participarem também aqui do podcast,
+184 uma alegria enorme em recebê-los.
+186 Obrigado a você, Amanda,
+187 pelo convite de escrever esse artigo com você e com o Luiz,
+190 sobre esse tema tão relevante para o direito contratual,
+194 o direito concorrencial também,
+196 e claramente pelo convite de participar no podcast,
+199 que sou o grande fã, já escutei diversos episódios,
+203 então é uma alegria muito grande estar aqui com vocês hoje.
+205 Oi, Amanda, obrigado você pelo convite,
+207 pela oportunidade de estar aqui nesse podcast,
+210 que já recebeu tanta gente bacana
+212 e tantas discussões de alto nível.
+214 Então, vamos lá,
+216 vamos começar a apresentar um pouco do que a gente colocou no nosso artigo.
+221 A gente tem um artigo que é organizado basicamente
+226 em quatro principais partes.
+230 Primeira conclusão,
+231 uma segunda parte voltada para a cláusulas de Ernaut,
+235 segundo voltado para a análise da cláusula de não concorrência,
+241 e depois a análise dos cenários efetivamente de Ernaut
+245 com cláusula de não concorrência.
+248 Então, eu queria começar te pedindo, Lucas,
+252 para apresentar o nosso capítulo 2
+254 sobre cláusulas de Ernaut
+256 como solução temporária para a corporate valuation.
+260 Então, a gente apresentou as principais funções e estruturas da cláusula de Ernaut,
+264 a interpretação da cláusula de Ernaut
+266 em casos de litígio pós-fechamento,
+269 o papel da administração da sociedade empresária
+272 em relação à negociação da cláusula de Ernaut,
+275 e as possíveis soluções
+276 para uma estratégia eficiente de cláusula de Ernaut.
+279 Conta para a gente, então, aqui para os nossos ouvintes
+282 um pouco do que a gente escreveu nesse artigo conjunto
+286 e quais que foram essas nossas visões,
+288 os autores que a gente citou.
+291 Faz aqui um pouquinho para a gente, por favor.
+293 Obrigado, Maunga.
+294 Acho que passando para essa primeira parte do nosso artigo,
+297 que explora a cláusula de Ernaut nos contratos empresariais,
+302 acho que antes de a gente buscar entender
+304 porque a cláusula de Ernaut
+306 é vista como uma solução para o corporate valuation,
+309 é importante ter bem claro o conceito
+311 do que é a cláusula de Ernaut nos contratos empresariais.
+315 Então, essa cláusula, ela é muito utilizada
+318 em contratos de compra e venda de empresas
+321 para se determinar que parte do preço de aquisição,
+325 digamos, 80% do preço de aquisição,
+328 se pague na largada por aquela empresa,
+331 aquela participação societária
+333 e reserva 20%, digamos, desse preço remanescente
+338 para o pagamento em um momento posterior,
+342 a partir do atendimento,
+344 a satisfação de determinadas condições,
+347 o atingimento de determinadas métricas
+349 de desempenho daquela empresa.
+352 Então, a cláusula de Ernaut surge como uma solução
+357 diante do alinhamento de interesses
+361 tanto do comprador quanto do vendedor
+363 em relação ao bom desempenho da empresa.
+366 Então, você está lá naquele momento da mesa de negociação,
+369 o comprador tem o interesse subjetivo
+373 também pela busca de eficiência
+376 de pagar o menor preço possível por aquele ativo
+379 e também tem o acesso bem limitado,
+382 tem uma assimetria de informação nessa relação
+384 em relação às informações que ele tem sobre a empresa
+387 que ele está buscando comprar.
+389 O passo é que o vendedor,
+392 ele quer vender aquela empresa pelo máximo valor possível,
+397 muitas das vezes ele está saindo da operação,
+399 então ele quer tirar o máximo proveito disso
+402 e ele também tem conhecimento diverso
+404 sobre todas as informações do negócio,
+406 tanto informações boas que podem aumentar
+410 o valor daquele ativo quanto informações ruins
+412 que também podem diminuir o valor daquele ativo.
+415 Então, sem ter esse ambiente de assimetria informacional,
+421 o comprador vai querer pagar um preço mais baixo
+423 e o vendedor vai querer receber um preço mais alto.
+426 Então, o ornato surge como uma solução quando você fala assim,
+430 bom, vamos sentar aqui e determinar qual é o preço
+433 que você está disposto a receber na largada
+436 e eu estou disposto a pagar.
+438 Se no futuro o preço,
+441 a empresa realmente se demonstrar,
+445 contendo toda essa projeção,
+447 esse crescimento que o vendedor imagina,
+450 eu vou te pagar um preço residual
+454 para compor o preço total da aquisição
+456 e o vendedor sai feliz também.
+458 E aí o comprador tem essa capacidade
+461 de administrar o risco dele,
+464 então na largada ele vai correr um risco menor,
+467 reduzir o risco do comportamento oportunista
+470 do vendedor na precificação do ativo.
+473 E aí se de fato a empresa performar bem,
+476 o comprador vai ter essa obrigação de não.
+480 De fato, a empresa era tudo isso mesmo que o vendedor estava falando,
+484 então o vendedor vai ter direito ao recebimento de um pedacinho do negócio.
+489 O problema disso é que em primeiro momento
+493 você tem um alinhamento dos interesses entre comprador e vendedor,
+497 na teoria muito bem alocado,
+500 com os riscos bem determinados.
+502 O problema é que se interesse aparentemente o convergente,
+505 quando ele vai ser visto na prática,
+508 você tem algumas dificuldades e vai ter alguns percalços
+513 que vão ser observados nesse momento pós a transferência da empresa
+521 na administração do negócio,
+523 porque o interesse do vendedor vai ser que a empresa seja administrada
+528 e seja tocada de uma forma com que as métricas
+533 que foram estabelecidas para o pagamento do ornalti dele,
+537 sejam métricas financeiras, métricas operacionais,
+540 elas sejam atendidas.
+541 Ao passo que quando o comprador entra no negócio,
+545 não necessariamente o interesse social do negócio
+549 e a busca de melhor eficiência para o negócio,
+553 para o crescimento da empresa,
+556 seja o atingimento daquelas métricas financeiras
+559 que o vendedor e o comprador estipularam no contrato.
+564 Digamos que você estipula como uma métrica para o pagamento do ornalti,
+570 uma geração de lucro, uma geração de receita do negócio,
+574 mas aí o administrador do comprador,
+577 quando ele entra no negócio,
+578 ele visualiza que não,
+579 a gente aqui na verdade não vai dedicar essa geração de lucro,
+584 a gente vai gastar muito mais aqui para escalar o nosso negócio,
+587 porque esse é o principal objetivo que atinge o interesse social da nossa empresa.
+594 Então, nesse momento que a gente começa a encontrar alguns percalços
+597 e alguns problemas nessa aplicação da cláusula de ornalti.
+602 Importante destacar que essa visão dos interesses aparentemente coincidentes
+607 mas que não buscam um verdadeiro fim comum
+610 é um conceito que o próprio professor Adamec, junto com o professor Conti,
+615 exploraram em um artigo
+617 e é muito interessante a gente conseguir partir desse ponto de vista deles
+621 para escrever o nosso artigo sobre ornalti e cláusula de não concorrência.
+627 Então, em resumo, a cláusula de ornalti é composta pela parcela de entrada,
+632 que vai ser fixa e determinada,
+634 que é uma parcela representante de 80%, digamos, do preço,
+638 que é um ponto de equilíbrio entre o preço mínimo aceitável pelo vendedor
+642 e o preço que o comprador considera justo pela aquisição,
+645 e uma parcela contingente sujeita ao atingimento de condições suspensivas
+651 baseadas em eventos futuros e incertos,
+654 trazendo bem ao conceito jurídico isso aí,
+656 que podem ser metas financeiras, estratégicas e operacionais do negócio.
+660 Então, passando para a parte do nosso artigo,
+663 que a gente fala sobre a interpretação da cláusula de ornalti
+666 no momento em que a gente chega num conflito
+668 em que não foi atingido a métrica para o pagamento do ornalti,
+672 então o vendedor fica sem o pagamento do preço residual,
+676 é importante a gente entender inicialmente um conceito de direto empresarial
+680 dos contratos incompletos,
+682 de que é impossível a gente colocar no papel do contrato
+687 todos os cenários futuros, incertos, que podem acontecer
+692 e que vão fazer a administração, as partes,
+696 balizarem o comportamento para atingimento não daquela cláusula de ornalti.
+701 Então, a partir dessa interpretação,
+704 como que a gente pode enxergar a cláusula de ornalti num contrato,
+708 no estudo do nosso artigo a gente mapeou e identificou
+711 que existem duas correntes principais
+714 para interpretação da cláusula de ornalti nesse período pós-fechamento
+718 e também dentre essas duas correntes existe uma corrente intermediária.
+723 Acho que, em linhas gerais, essas duas correntes
+726 elas são duas correntes bem comuns para a interpretação contratual,
+730 em que a primeira corrente seria a corrente da boa fé objetiva,
+734 que você pode utilizar a boa fé objetiva para suprir,
+737 para complementar essas lacunas contratuais do contrato incompleto,
+741 e a segunda corrente é a corrente do pactação servana,
+745 em que você não poderia utilizar esses deveres de boa fé objetiva
+750 para substituir a letra de contrato nem para criar obrigações,
+753 que se as partes queriam que essas obrigações lá estivessem,
+757 elas teriam expressamente pactuadas essas obrigações no texto do contrato.
+762 Bom, então a corrente que invoca a boa fé objetiva como princípio interpretativo,
+767 ela busca limitar a conduta das partes contratantes
+772 para coibir comportamentos oportunistas e distorcer a lógica do acordo.
+777 Então, ela funcionaria como um estándar de conduta,
+781 que deveria ser adotado por aquela administração que assume o negócio,
+786 e aí, se essa administração comprovada o cumprimento desse estándar de conduta,
+792 você conseguiria ou não visualizar o atingimento do hernáutio
+795 de forma que a boa fé objetiva teria sido adotada.
+800 A partir disso, surgem dois problemas.
+802 O primeiro deles é que esse estándar de conduta,
+805 até mesmo como alerta o Chico Muznich, num artigo que ele escreveu sobre o tema,
+811 ele é muito confundido com a definição que está sempre em vários contratos empresariais
+816 de curso normal dos negócios.
+818 Só que é muito difícil você vincular o atingimento de hernáutico
+823 com uma definição de curso normal dos negócios,
+826 porque até o momento da venda da empresa, a empresa foi tocada de uma forma por uma administração.
+831 A partir do momento que você entra outra pessoa, outro acionista,
+834 lá naquela empresa que tem outros objetivos para aquele negócio,
+837 pode ser que as práticas negociais, as práticas administrativas, elas mudem
+842 e o curso normal dos negócios vai ser interrompido.
+845 E não é uma obrigação que a administração do negócio
+851 tem que seguir os interesses necessariamente do vendedor
+858 que tem essa visualização do hernáutico como objetivo.
+863 Então, enxergar o curso normal dos negócios aqui como uma métrica,
+865 tria essa problemática.
+867 A segunda problemática é um pouco até engraçada e contraditória,
+871 que a partir do momento que você começa a querer enquadrar
+875 um administrador tem que seguir a boa fé objetiva para atingir o hernáutico.
+881 Só que na verdade, isso seria uma boa fé objetiva instrumentalizada
+885 para atingir o interesse subjetivo do vendedor.
+888 Então, não é uma aplicação de fato da boa fé objetiva,
+892 mas uma forma do vendedor maquiar os interesses dele
+896 para que a administração atinja o objetivo do pagamento do hernáutico no contrato.
+901 A corrente do Pacto da Sonservando é autoexplicativa.
+905 Ela diria que, diante desses problemas da adoção da boa fé objetiva,
+912 não é possível as partes quererem completar, complementar
+916 essas lacunas contratuais.
+918 O contrato tem que ser seguido conforme o que foi previsto.
+922 Então, se você quer incluir novas obrigações no contrato,
+925 isso tem que ser de comum a cor entre as partes, as partes vão ter que avançar.
+929 E aí, como são de fato duas posições bem antagônicas,
+934 que seria uma espécie de tudo ou nada,
+937 a gente tem correntes intermediárias,
+938 até mesmo uma delas que é destacada pelo professor Adamek,
+942 que é você preservar o princípio do Pacto da Sonservando,
+945 mas você ter uma excepcionalidade de aplicação da boa fé objetiva,
+950 mais numa visão em quanto os administradores
+954 cumprem os deveres fiduciários deles.
+957 Então, o uso da boa fé como balizador de condutos
+960 só se justificaria em hipóteses excepcionais
+963 em que a administração faça mudanças radicais na condição dos negócios,
+967 e essas mudanças talvez sejam contra o interesse social,
+971 unicamente voltadas para frustrar o atingimento das métricas de Hernálde.
+975 Então, é necessário, nesse caso,
+978 uma comprovação de que a administração está descumprindo os deveres fiduciários dela,
+983 tanto em relação ao atingimento do interesse social da companhia,
+989 mas também agindo de certa forma de má fé,
+993 para que faça toda essa modificação
+995 para que a Cláusula de Hernálde não seja respeitada.
+998 Então, digamos, um exemplo simples,
+1000 a Cláusula de Hernálde é uma métrica de receita,
+1002 então a administração vai lá e faz diversas engenharias contábeis e operacionais
+1009 para que aquela receita não seja atingida só por não o pagamento do Hernálde.
+1013 Mas se você olhar do ponto de vista de dever fiduciário da administração,
+1017 todas essas práticas dessas engenharias que foram elaboradas, foram realizadas,
+1021 elas seriam contra o interesse social da empresa,
+1023 porque numa situação normal,
+1025 um administrador não faria isso se ele estivesse buscando maximizar os interesses dos acionistas,
+1032 ou dos stakeholders, a depender da corrente que você adota sobre a postura do administrador.
+1038 Eu já estou até me alongando demais aqui para contar sobre esse tema,
+1041 que o tema de fato é muito interessante,
+1044 mas como a gente já tangenciou aí o papel da administração na condução do negócio,
+1049 face a Cláusula de Hernálde,
+1051 é importante destacar que eu falei antes que a administração tem que seguir o interesse social,
+1056 mas qual é esse interesse social?
+1058 Porque se você vai lá para a doutrina empresarial,
+1061 o interesse social é dividido entre corrente institucionalista e contratualista,
+1066 então uma corrente que é voltada para a maximização do interesse do acionista,
+1070 e outra que é voltada para o atingimento dos interesses de todos os stakeholders,
+1075 acionistas, empregados e partes atingidas pela atuação daquela empresa.
+1080 Então é independente da teoria de interesse social que a gente adota,
+1083 porque acho que isso vai ser determinante aqui para a função da administração,
+1088 e para quem tiver mais interesse sobre interesse social,
+1091 a professora tem diversos podcasts sobre esse assunto,
+1094 o papel da administração buscando interesse social é muito interpretado e analisado pela doutrina e pela própria CVM,
+1104 através do princípio da Business Judgment Rule.
+1107 A Business Judgment Rule é um princípio adotado pela CVM nas suas análises do comportamento das administrações,
+1117 muito reforçado pela doutrina, como um balizador de conduta da administração.
+1123 Então ele é um bom parâmetro para a gente visualizar o comportamento da administração diante do ornalt,
+1129 porque independente do interesse social que o administrador está buscando para aquele negócio,
+1137 se ele busca esse interesse social alinhado aos princípios que compõem a Business Judgment Rule,
+1143 ele não poderia ser responsabilizado e o vendedor não teria o direito de evocar algum tipo de administração da empresa,
+1154 justamente com o objetivo de frustrar o atingimento do ornalt.
+1157 Então esse princípio determina que se o administrador toma as decisões dele de forma informada, refletida, desinteressada,
+1167 em conformidade com os objetivos do negócio, ainda que essas decisões frustrem o atingimento do ornalt,
+1176 o administrador não pode ser responsabilizado e o vendedor não teria esse pleito contra a companhia.
+1183 Então para evitar que esses conflitos surjam em torno da Clause de Ornalt, a gente passa para a última parte do nosso capítulo de ornalt no nosso artigo,
+1192 que a gente vai abordar como a gente pode fazer uma estruturação eficiente da Clause de Ornalt para evitar o surgimento desses conflitos.
+1200 Então quando a gente passa para a análise que a doutrina, como a doutrina enxerga que a Clause de Ornalt deve ser estruturada,
+1208 a gente viu que a doutrina converge em três aspectos essenciais relevantes, esses aspectos mapeados pelo professor Gabriel Busquinelli,
+1217 e aí isso facilitaria a estruturação de uma forma eficiente e mitigadora de conflitos.
+1223 O primeiro deles seria uma definição clara e objetiva dos eventos que vão condicionar o pagamento do ornalt.
+1229 Então você colocar lá métricas numéricas de atingimento de receita, atingimento de resultados,
+1234 ao invés de você ter grandes princípios subjetivos que podem gerar um conflito no futuro com a interpretação deles.
+1241 A segunda delas seria a gente prever diretamente no contrato limites e responsabilidades para a atuação da administração,
+1248 porque se a administração não tiver vinculado a uma regra específica previsando esse contrato para o pagamento do ornalt,
+1254 ela vai seguir a regra do business judgment rule, tomando as decisões de forma informada e consciente para atingimento do interesse social do negócio,
+1263 e não vai ter uma obrigação em relação ao vendedor.
+1266 E o terceiro desses aspectos é que ele é muito relevante tanto para o vendedor quanto para a companhia, para evitar conflitos,
+1273 é que existe um mecanismo que o vendedor receba, tem a direito a informação e a fiscalizar o processo da empresa até o pagamento do ornalt,
+1281 para que o vendedor tenha ciência das práticas que estão sendo adotadas pela administração,
+1287 porque a administração não está tomando nenhum comportamento radical, unicamente relacionado para a frustração do atingimento do ornalt,
+1295 então isso facilita que você até mesmo consiga diversas provas de que a administração estava atuando de forma...
+1305 seguindo o business judgment rule, e estava atuando de forma a não prejudicar o atingimento do ornalt exclusivamente.
+1313 Essa acho que foi minha tentativa aqui de resumir o nosso artigo, ele está muito interessante porque ele traz diversas referências
+1322 doutrinárias de todas essas correntes de interpretação que a gente mencionou, e até mesmo sobre o uso desses conceitos de business judgment rule,
+1329 formas eficientes de estrutura a causa do jornalte, então acho que deixou nosso agradecimento para grandes fontes que a gente se debruçou,
+1336 para poder escrever esse artigo, e que nos ajudou a chegar nessas conclusões depois na parte concorrencial, que são Chico Musnick,
+1345 professor Isaac, professor Busquinelli, professor Mariana Parjendler, sobre a parte de business judgment rule,
+1352 então fica aí nosso agradecimento e eu deixo aí um pouco a palavra para os meus colegas coautores.
+1361 Espera só um pouquinho que eu já volto para falar com o nosso entrevistado.
+1364 Que você curte direito empresarial eu já sei, porque você está aqui ouvindo nosso podcast.
+1371 Agora, se você tem interesse em se especializar em alguma das sub-áreas do direito empresarial, como direito concorrencial,
+1378 comércio internacional ou mesmo os acordos de empresas com o poder público, não deixe de procurar no meu site amandataide.com.br a aba cursos online,
+1388 e você pode encontrar o curso perfeito para você. Eu elaborei com muito cuidado o curso de pós-graduação e outros cursos de especialização
+1397 que podem dar aquele empurrão na sua carreira jurídica. Eu já peguei a minha xícara de café com leite, vamos voltar então à nossa conversa com o entrevistado.
+1406 E agora, Luís, conta para a gente aqui um pouco dessa parte inicial do nosso capítulo 3, que é justamente começando a fazer o link entre as cláusulas de turnout e de não concorrência.
+1417 A gente apresenta inicialmente então considerações sobre o que é uma cláusula de não concorrência, como que o Cádio tradicionalmente entende as cláusulas de não concorrência
+1428 e também um julgado recente que a gente teve duas TJ sobre a cláusula de não concorrência.
+1435 Se você puder apresentar um pouquinho aqui para os nossos ouvintes do que a gente trouxe no nosso artigo, por favor.
+1441 Amanda, obrigado. Eu vou fazer um breve panorama da cláusula de não concorrência no Brasil.
+1447 O foco é o Cádio, mas vou fazer também menção a um julgado recente do STJ interessante que de alguma forma corrobora as discussões tidas aqui.
+1457 E no final eu vou contar um pouquinho também das razões pelas quais a gente decidiu escrever esse artigo, que tem quase que uma dose de provocação, mas que eu falo depois com mais calma.
+1469 Bom, para começar, a cláusula de não concorrência, ela está inserida em dois grandes mundos do direito concorrencial.
+1478 O primeiro deles é o controle de concentração. Então, determinadas transações que atingem critérios específicos previstos na Lei 12.529, que é a lei de defesa da concorrência.
+1491 Eu não vou entrar aqui no mérito de quais são esses critérios, mas vale a nota mental de que são três.

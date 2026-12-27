@@ -1,0 +1,124 @@
+{
+ "area": "COMÉRCIO INTERNACIONAL",
+ "num": "#009",
+ "selo": "Livro · Editora Fórum, 2021",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Partes relacionadas: o conceito da defesa comercial é o mesmo do direito societário?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "A lacuna",
+   "titulo": "Um conceito sem definição precisa",
+   "citacao": "A despeito de sua importância para as investigações antidumping, não há definição precisa para o conceito de partes relacionadas em defesa comercial",
+   "ref": "ATHAYDE et al., 2021, Introdução."
+  },
+  {
+   "tipo": "texto",
+   "rot": "As normas",
+   "titulo": "OMC e Brasil não dizem a mesma coisa",
+   "lista": [
+    [
+     "01",
+     "<b>Acordo Antidumping da OMC</b>: define relacionamento só para a indústria doméstica (art. 4.1.a, nota 11)."
+    ],
+    [
+     "02",
+     "<b>Decreto nº 8.058/2013</b>: vai além. Art. 14, § 10 (produtores e exportadores estrangeiros) e art. 35, § 1º (indústria doméstica)."
+    ]
+   ],
+   "nota": "As hipóteses para as empresas estrangeiras são mais amplas.",
+   "ref": "ATHAYDE et al., 2021, Introdução."
+  },
+  {
+   "tipo": "texto",
+   "rot": "No Decreto",
+   "titulo": "Quando há relacionamento entre as partes?",
+   "lista": [
+    [
+     "·",
+     "<b>Para o dumping</b> (art. 14, § 10): controle, associação, direção, dependência e relações pessoais e laborais."
+    ],
+    [
+     "·",
+     "<b>Para a indústria doméstica</b> (art. 35, § 1º): todas as hipóteses ligadas a controle."
+    ]
+   ],
+   "ref": "ATHAYDE et al., 2021, Considerações finais."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Pesquisa empírica",
+   "titulo": "O impacto nas investigações",
+   "nums": [
+    [
+     "85%",
+     "dos casos: o relacionamento influenciou o cálculo do valor normal"
+    ],
+    [
+     "58%",
+     "dos casos: partes relacionadas tratadas como um único produtor ou exportador"
+    ],
+    [
+     "11%",
+     "dos casos: repercussão em compromissos de preço"
+    ],
+    [
+     "1 caso",
+     "(4,3%): possível impacto na indústria doméstica, afastado"
+    ]
+   ],
+   "nota": "Investigações antidumping originais de 2013 a abril de 2020.",
+   "ref": "ATHAYDE et al., 2021, Considerações finais."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Atenção",
+   "titulo": "A régua dos 3%",
+   "citacao": "O mesmo não ocorre com operações de venda entre partes relacionadas, que serão inteiramente desconsideradas se for objetivamente identificado que o relacionamento resultou em distorção de 3% ou mais do preço de venda.",
+   "corpo": "Já os custos com insumos de partes relacionadas não são descartados: são ajustados.",
+   "ref": "ATHAYDE et al., 2021, Considerações finais."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A ponte com o societário",
+   "titulo": "O que o direito societário oferece",
+   "lista": [
+    [
+     "01",
+     "<b>Controle interno</b>: totalitário, majoritário, minoritário e gerencial (tipologia de Comparato)."
+    ],
+    [
+     "02",
+     "<b>Influência significativa</b>: como nas coligadas (art. 243 da Lei das S.A.)."
+    ],
+    [
+     "03",
+     "<b>Controle externo</b>: contratos, endividamento e sócio oculto, com dependência econômica."
+    ]
+   ],
+   "ref": "ATHAYDE et al., 2021, Considerações finais."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "O societário dá pistas, mas não responde sozinho",
+   "citacao": "as correlações entre o texto do decreto e as noções de controle interno, influência significativa e fragmentação de controle confirmaram a nossa hipótese de que a doutrina do direito societário poderia fornecer elementos relevantes",
+   "ref": "ATHAYDE et al., 2021, Considerações finais."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; MARSSOLA, Júlia; VIEGAS, Maria Augusta; LEITE, Victor. <i>Defesa comercial e direito societário</i>: partes relacionadas em investigações antidumping. Belo Horizonte: Fórum, 2021."
+  }
+ ],
+ "obra": {
+  "tipo": "Livro",
+  "titulo": "Defesa comercial e direito societário: partes relacionadas em investigações antidumping",
+  "linha": "Athayde, Marssola, Viegas e Leite · Fórum, 2021",
+  "capa": "capas/defesa_societario.png",
+  "capa_w": 420,
+  "fundo": "rosa"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "area": "REPARAÇÃO DE DANOS",
+ "num": "#008",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "Ressarcimento voluntário de danos e acordos no Cade",
+  "linha": "Amanda Athayde e Isabela Maiolino · JOTA, 10 dez. 2018",
+  "logo": "capas/jota.png",
+  "fs_titulo": 26,
+  "recorte": {
+   "secao": "Opinião & Análise · Cade",
+   "sub": "O que isso significa para as ações de reparação de dano por conduta anticompetitiva no Brasil?",
+   "linha": "Amanda Athayde e Isabela Maiolino · 10/12/2018",
+   "logo_h": 90
+  },
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Reparar o dano pode reduzir o valor pago ao Cade?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O contexto",
+   "titulo": "Resolução Cade 21/2018",
+   "corpo": "Em setembro de 2018, o Cade regulamentou o acesso a documentos de acordos de leniência e TCCs. O objetivo era estimular as ações de reparação de danos concorrenciais sem prejudicar os programas de acordo: o debate entre <i>public</i> e <i>private enforcement</i>.",
+   "ref": "ATHAYDE; MAIOLINO, JOTA, 2018."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Art. 12",
+   "titulo": "Reparação como atenuante",
+   "corpo": "O art. 12 da Resolução permite ao Cade considerar o ressarcimento, judicial ou extrajudicial e devidamente comprovado, como atenuante no cálculo da contribuição do TCC ou da multa.",
+   "nums": [
+    [
+     "até 20%",
+     "desconto previsto no Reino Unido"
+    ],
+    [
+     "até 15%",
+     "desconto previsto na Alemanha"
+    ]
+   ],
+   "nota": "A Resolução 21/2018 não fixou percentual mínimo nem máximo.",
+   "ref": "ATHAYDE; MAIOLINO, JOTA, 2018."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O primeiro caso",
+   "titulo": "Novembro de 2018: a regra sai do papel",
+   "nums": [
+    [
+     "16",
+     "TCCs homologados em investigações da Operação Lava Jato"
+    ],
+    [
+     "15%",
+     "de redução possível, se comprovada a reparação dos danos"
+    ]
+   ],
+   "corpo": "A contribuição total foi fixada em R$ 897,9 milhões.",
+   "ref": "ATHAYDE; MAIOLINO, JOTA, 2018."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Por que importa",
+   "titulo": "Um precedente",
+   "citacao": "A novidade, portanto, é a definição concreta, pela primeira vez, da redução de valor de uma contribuição pecuniária em TCC com base na reparação efetiva dos danos aos prejudicados.",
+   "ref": "ATHAYDE; MAIOLINO, JOTA, 2018."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Perguntas em aberto",
+   "titulo": "O que ainda precisava ser definido",
+   "lista": [
+    [
+     "01",
+     "A partir de qual valor reparado haverá redução?"
+    ],
+    [
+     "02",
+     "Reparação apenas parcial cumpre a condição?"
+    ],
+    [
+     "03",
+     "Guia próprio ou análise caso a caso?"
+    ]
+   ],
+   "corpo": "Nossa sugestão: atualizar o Guia de TCC e prever o desconto em um futuro Guia de Dosimetria.",
+   "nota": "Artigo de 2018. As regras de reparação de danos mudaram depois; vale conferir a legislação atual.",
+   "ref": "ATHAYDE; MAIOLINO, JOTA, 2018."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; MAIOLINO, Isabela. Ressarcimento voluntário de danos e acordos no Cade: o que isso significa para as ações de reparação de dano por conduta anticompetitiva no Brasil? <i>JOTA</i>, 10 dez. 2018."
+  }
+ ]
+}

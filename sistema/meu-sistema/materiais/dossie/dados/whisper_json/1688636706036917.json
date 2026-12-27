@@ -1,0 +1,167 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.98,
+ "duracao": 98.8,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "Um pedido de esclarecimentos, rejeitado integralmente, pode ampliar o prazo para uma ação anulatória"
+  },
+  {
+   "ini": 5.8,
+   "fim": 6.8,
+   "texto": "de uma sentença arbitral."
+  },
+  {
+   "ini": 6.8,
+   "fim": 9.0,
+   "texto": "Então, o STJ tem que entender o que sim."
+  },
+  {
+   "ini": 9.0,
+   "fim": 12.8,
+   "texto": "O caso envolvia uma sentença arbitral que teve, logo depois, um pedido de esclarecimentos apresentado"
+  },
+  {
+   "ini": 12.8,
+   "fim": 13.8,
+   "texto": "por uma das partes."
+  },
+  {
+   "ini": 13.8,
+   "fim": 17.5,
+   "texto": "Esse pedido foi julgado, mas não alterou em nada a decisão original."
+  },
+  {
+   "ini": 17.5,
+   "fim": 20.0,
+   "texto": "Mas tarde à outra parte, ajuizou uma ação anulatória."
+  },
+  {
+   "ini": 20.0,
+   "fim": 22.7,
+   "texto": "E a questão que chegou ao STJ era o seguinte."
+  },
+  {
+   "ini": 22.7,
+   "fim": 27.7,
+   "texto": "O prazo de 90 dias para anular a sentença começou a contar da notificação da sentência"
+  },
+  {
+   "ini": 27.7,
+   "fim": 31.7,
+   "texto": "original ou da notificação da decisão sobre o pedido de esclarecimentos."
+  },
+  {
+   "ini": 31.7,
+   "fim": 35.6,
+   "texto": "O argumento de quem recorria era de que se o pedido de esclarecimentos não mudou em nada"
+  },
+  {
+   "ini": 35.6,
+   "fim": 39.8,
+   "texto": "a sentença, porque que o prazo deveria começar a partir desse novo, dessa nova decisão."
+  },
+  {
+   "ini": 39.8,
+   "fim": 43.4,
+   "texto": "Só faria sentido reiniciar a contagem se o esclarecimento tivesse alterado substancialmente"
+  },
+  {
+   "ini": 43.4,
+   "fim": 44.4,
+   "texto": "a decisão."
+  },
+  {
+   "ini": 44.4,
+   "fim": 47.6,
+   "texto": "A relatura no STJ rejeitou, se arrastou assim, e entendeu que não existia exigência"
+  },
+  {
+   "ini": 47.6,
+   "fim": 51.4,
+   "texto": "de que o pedido de esclarecimentos seja acolhido para que o prazo seja interrompido."
+  },
+  {
+   "ini": 51.4,
+   "fim": 54.3,
+   "texto": "O fundamento, portanto, não é condicionado ao resultado."
+  },
+  {
+   "ini": 54.4,
+   "fim": 57.8,
+   "texto": "O esclarecimento complementa a sentença, então é a partir dessa notificação da decisão"
+  },
+  {
+   "ini": 57.8,
+   "fim": 61.7,
+   "texto": "complementar, seja o resultado dela qual for, que o prazo decadencial de 90 dias começa a"
+  },
+  {
+   "ini": 61.7,
+   "fim": 62.7,
+   "texto": "correr."
+  },
+  {
+   "ini": 62.7,
+   "fim": 65.7,
+   "texto": "Então isso tem um impacto super relevante para arbitragem, porque tecnicamente o term inicial"
+  },
+  {
+   "ini": 65.7,
+   "fim": 69.5,
+   "texto": "do prazo se desloga para data de decisão sobre o esclarecimento, independentemente"
+  },
+  {
+   "ini": 69.5,
+   "fim": 70.5,
+   "texto": "do conteúdo."
+  },
+  {
+   "ini": 70.5,
+   "fim": 76.1,
+   "texto": "Isso cria uma regra que fica, em tese, mais fácil de aplicar independentemente da"
+  },
+  {
+   "ini": 76.1,
+   "fim": 79.2,
+   "texto": "análise do mérito do esclarecimento, que a gente só vai saber o qual é"
+  },
+  {
+   "ini": 79.2,
+   "fim": 82.4,
+   "texto": "quando essa última decisão for preferida."
+  },
+  {
+   "ini": 82.4,
+   "fim": 85.8,
+   "texto": "E também é claro, pode significar que uma parte pode usar o pedido de esclarecimento,"
+  },
+  {
+   "ini": 85.8,
+   "fim": 88.7,
+   "texto": "mesmo sabendo que ela provavelmente será rejeitada como uma ferramenta de ganhar mais"
+  },
+  {
+   "ini": 88.7,
+   "fim": 92.0,
+   "texto": "tempo antes de decidir se vai ou não a justiação anulatória."
+  },
+  {
+   "ini": 92.0,
+   "fim": 95.0,
+   "texto": "Então se você é advogato do anteprofissional da área e quer continuar acompanhando esses"
+  },
+  {
+   "ini": 95.0,
+   "fim": 98.1,
+   "texto": "temas de direita empresaria e arbitragem, continua aqui me seguindo para acompanhar"
+  },
+  {
+   "ini": 98.1,
+   "fim": 98.8,
+   "texto": "os conteúdos de arrasto."
+  }
+ ]
+}

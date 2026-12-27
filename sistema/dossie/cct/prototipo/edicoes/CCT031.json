@@ -1,0 +1,127 @@
+{
+ "area": "EMPRESARIAL E DISPUTAS",
+ "num": "#031",
+ "cta_ler": "Leia a íntegra no Migalhas (em português) ou no SSRN (em inglês). Os links estão no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · Migalhas",
+  "rotulo": "Título do artigo",
+  "titulo": "Non-compete clauses ban in the US and its signal for Brazilian companies",
+  "linha": "Athayde, Cúrcio e Guidi · Migalhas, 3 maio 2024; SSRN, out. 2024",
+  "logo": "capas/migalhas.svg",
+  "fs_titulo": 24,
+  "recorte": {
+   "secao": "Depeso",
+   "sub": "Em português: O que regra que bane cláusula de não concorrência sinaliza no Brasil",
+   "linha": "03/05/2024",
+   "logo_h": 60,
+   "fs": 30
+  },
+  "fundo": "rosa",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Os EUA baniram a cláusula de não concorrência. E as empresas brasileiras?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "A regra",
+   "titulo": "O que a FTC aprovou",
+   "corpo": "Em 23/04/2024, a FTC votou, por 3 a 2, uma regra que considera as cláusulas de não concorrência com trabalhadores um método desleal de competição. Ela proíbe termos que impeçam ou penalizem o trabalhador por trabalhar depois de deixar o emprego.",
+   "nota": "“Trabalhador” é definido de forma ampla: inclui empregados, consultores e prestadores de serviço independentes.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 3 maio 2024, 1º a 4º parágrafos."
+  },
+  {
+   "tipo": "texto",
+   "rot": "As exceções",
+   "titulo": "O que fica de fora",
+   "lista": [
+    [
+     "1",
+     "<b>Executivos seniores</b>: cláusulas já existentes seguem válidas; novas, não"
+    ],
+    [
+     "2",
+     "<b>Venda de empresa</b> de boa-fé, sem participação mínima (a proposta exigia 25%)"
+    ],
+    [
+     "3",
+     "<b>NDAs, não solicitação e reembolso de treinamento</b>, se não impedirem um novo emprego"
+    ],
+    [
+     "4",
+     "<b><i>Garden leave</i></b>, em que o trabalhador segue empregado e remunerado"
+    ]
+   ],
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 4º, 5º, 6º e 8º parágrafos."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Nos EUA",
+   "titulo": "Contestada desde o início",
+   "nums": [
+    [
+     "3 a 2",
+     "placar da votação na FTC"
+    ],
+    [
+     "120 dias",
+     "para a regra ser implementada após a publicação"
+    ],
+    [
+     "US$ 151.164",
+     "remuneração anual mínima do executivo sênior excepcionado"
+    ],
+    [
+     "25%",
+     "participação exigida na proposta para a exceção de venda de empresa; a regra final não exige mínimo"
+    ]
+   ],
+   "nota": "Quando o artigo foi escrito, a Câmara de Comércio dos EUA e outras entidades já tinham ido à Justiça contra a regra.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 1º, 5º, 6º e 10º parágrafos."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O sinal para o Brasil",
+   "titulo": "A regra é americana",
+   "citacao": "Em termos pragmáticos, há que se reconhecer que a proibição se refere aos EUA, e não ao Brasil.",
+   "corpo": "Ainda assim, empresas brasileiras com empregados nos EUA devem olhar para os seus expatriados e acompanhar se haverá tentativa de aplicar a regra a contratos no Brasil quando o controlador tem sede nos EUA.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 11º parágrafo."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Cautelas",
+   "titulo": "Três cuidados mínimos",
+   "lista": [
+    [
+     "1",
+     "Ter um quadro global dos trabalhadores, atuais e passados, sujeitos a não concorrência"
+    ],
+    [
+     "2",
+     "Garantir que haja justificativa para cada cláusula"
+    ],
+    [
+     "3",
+     "Buscar assessoria jurídica em caso de dúvida"
+    ]
+   ],
+   "nota": "De forma indireta, o Cade pode considerar a decisão da FTC na sua política investigativa e em Acordos em Controle de Concentração (ACCs).",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 12º e 13º parágrafos."
+  },
+  {
+   "tipo": "tese",
+   "rot": "No Brasil",
+   "titulo": "Admitidas, com requisitos",
+   "citacao": "Assim, é necessário um olhar atento aos desenvolvimentos que esse tema vai ter no Brasil.",
+   "nota": "Aqui, a jurisprudência admite a cláusula com escopo limitado, prazo razoável (em geral, até dois anos entre empregador e empregado), abrangência e território, e remuneração condizente.",
+   "ref": "ATHAYDE; CÚRCIO; GUIDI, Migalhas, 2024, 14º e 15º parágrafos."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; CÚRCIO, André Peyneau; GUIDI, Maurício Fróes. O que regra que bane cláusula de não concorrência sinaliza no Brasil. <i>Migalhas</i>, 3 maio 2024. Versão em inglês: Non-compete clauses ban in the US and its signal for Brazilian companies. <i>SSRN</i>, out. 2024."
+  }
+ ],
+ "paleta": "mostarda"
+}

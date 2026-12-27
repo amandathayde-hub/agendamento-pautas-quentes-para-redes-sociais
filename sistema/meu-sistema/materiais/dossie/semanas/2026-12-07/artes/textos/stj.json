@@ -1,0 +1,9 @@
+{"tema":"E","selo":"JURISPRUDÊNCIA","cards":[
+{"tipo":"capa","titulo":"O sócio administrador pode votar a própria destituição?","sub":"O STJ respondeu."},
+{"tipo":"texto","rot":"O caso","titulo":"Uma limitada e uma destituição","corpo":["Os sócios aptos a votar (<b>100% das quotas aptas</b>) aprovaram a destituição do sócio administrador."]},
+{"tipo":"texto","rot":"A dúvida","titulo":"Para calcular o quórum, as quotas do próprio administrador contam?"},
+{"tipo":"texto","rot":"A resposta","titulo":"Não.","cit":"O sócio que está na condição de mandatário não pode votar matéria que lhe diga respeito diretamente.","corpo":["As quotas dele <b>saem do cálculo</b> do quórum."],"ref":"STJ, 2ª Turma, AREsp 2.462.266/RJ, Rel. Min. Mauro Campbell Marques, j. 13/08/2024, DJe 25/09/2024."},
+{"tipo":"texto","rot":"O fundamento","titulo":"Dois dispositivos lidos em conjunto","lista":[["01","<b>Art. 1.063, § 1º, CC:</b> quórum de destituição."],["02","<b>Art. 1.074, § 2º, CC:</b> nenhum sócio vota matéria que lhe diga respeito diretamente."]]},
+{"tipo":"texto","rot":"A lógica a fortiori","titulo":"Se vale para o mais grave, vale para o menos grave","corpo":["A 4ª Turma já excluía do quórum as quotas do sócio <b>a ser excluído</b> (REsp 1.459.190/SP).","Se vale para a exclusão da sociedade, vale para a destituição do cargo."]},
+{"tipo":"texto","rot":"Atenção","titulo":"Revise o seu contrato social","alerta":"Essa leitura vale quando o contrato social <b>não regula de forma específica</b> o cômputo dos votos.","ref":"Informativo de Jurisprudência do STJ, Edição Extraordinária n. 22, 14/01/2025."},
+{"tipo":"cta","pergunta":"o seu contrato social trata do cômputo dos votos?","curso":"Curso de Direito Empresarial / Societário"}]}

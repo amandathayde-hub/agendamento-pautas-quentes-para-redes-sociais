@@ -1,0 +1,122 @@
+{
+ "area": "CONCORRÊNCIA",
+ "num": "#029",
+ "cta_ler": "Leia a íntegra na Revista de Defesa da Concorrência. O link está no meu site, na aba <b>Artigos acadêmicos</b>.",
+ "obra": {
+  "tipo": "Artigo acadêmico",
+  "rotulo": "Título do artigo",
+  "titulo": "Se, quando e como aplicar a Lei nº 14.470/2022 nas ações reparatórias por danos concorrenciais?",
+  "linha": "Amanda Athayde e Carolina Pagotto Trevizo · RDC, 2023",
+  "fs_titulo": 21,
+  "recorte": {
+   "secao": "Revista de Defesa da Concorrência · v. 11, n. 2 · 2023",
+   "sub": "Uma análise sobre a aplicabilidade no tempo das normas de direito material e processual",
+   "linha": "Athayde e Trevizo · p. 172-191",
+   "fs": 28
+  },
+  "fundo": "roxo",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "A nova lei de danos concorrenciais vale para as ações que já estavam em curso?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "A pergunta",
+   "titulo": "Uma lei sem regra de transição",
+   "citacao": "como se dará a aplicabilidade imediata ou a retroatividade da Lei nº 14.470/2022?",
+   "corpo": "A lei entrou em vigor em 16/11/2022 e alterou a Lei 12.529/2011, mas não trouxe norma de direito intertemporal.",
+   "ref": "ATHAYDE; TREVIZO, RDC, v. 11, n. 2, 2023, p. 174-175."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A classificação",
+   "titulo": "Processual ou material?",
+   "diagrama": "duas",
+   "col1": [
+    "Processuais",
+    [
+     "Art. 47-A: decisão do Cade fundamenta tutela da evidência",
+     "Art. 47, § 4º: o repasse do sobrepreço não se presume; a prova é do réu"
+    ]
+   ],
+   "col2": [
+    "Materiais",
+    [
+     "Art. 46-A: prescrição de 5 anos, contada da publicação do julgamento final do Cade",
+     "Art. 47, § 1º: ressarcimento em dobro nos cartéis",
+     "Art. 47, § 3º: responsabilidade de signatários de acordos"
+    ]
+   ],
+   "ref": "ATHAYDE; TREVIZO, 2023, p. 175-176 (Tabela 1)."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A regra geral",
+   "titulo": "Simples só na aparência",
+   "citacao": "Note-se que a simplicidade da aplicação de novas normas processuais (e materiais, como ver-se-á a seguir) é apenas aparente.",
+   "nota": "A norma processual vale de imediato para os processos em curso, respeitados os atos já praticados. A material segue a lei do tempo dos fatos geradores.",
+   "ref": "ATHAYDE; TREVIZO, 2023, p. 176 e 180."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O método",
+   "titulo": "Três situações",
+   "lista": [
+    [
+     "1",
+     "<b>Ações extintas</b>: a lei não retroage, em razão da coisa julgada"
+    ],
+    [
+     "2",
+     "<b>Ações pendentes</b>: o foco das maiores controvérsias"
+    ],
+    [
+     "3",
+     "<b>Ações a iniciar</b>: as normas processuais incidem desde logo; as materiais dependem da data dos fatos geradores"
+    ]
+   ],
+   "ref": "ATHAYDE; TREVIZO, 2023, p. 173 e 188."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Prescrição",
+   "titulo": "De 3 para 5 anos",
+   "nums": [
+    [
+     "3 anos",
+     "prazo da lei antiga (art. 206, § 3º, V, do Código Civil)"
+    ],
+    [
+     "5 anos",
+     "novo prazo, a partir da publicação do julgamento final do Cade"
+    ],
+    [
+     "16/11/2022",
+     "entrada em vigor da Lei 14.470/2022"
+    ],
+    [
+     "15/11/2022",
+     "ações ajuizadas até essa data seguem o prazo antigo"
+    ]
+   ],
+   "nota": "Foi o que decidiu a Terceira Turma do STJ no REsp 2.095.107/SP, sobre uma ação de 2016.",
+   "ref": "ATHAYDE; TREVIZO, 2023, p. 174 e 181-182."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "O desafio está no direito material",
+   "citacao": "A maior dificuldade parece residir, como já se poderia esperar, nas normas de natureza material",
+   "nota": "Em especial nas ações em curso e nas que ainda serão ajuizadas sobre fatos anteriores à lei. Há que se acompanhar a aplicação concreta pelo Judiciário.",
+   "ref": "ATHAYDE; TREVIZO, 2023, p. 186 e 189-190."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; TREVIZO, Carolina Pagotto. Se, quando e como aplicar a Lei nº 14.470/2022 nas ações reparatórias por danos concorrenciais? Uma análise sobre a aplicabilidade no tempo das normas de direito material e processual. <i>Revista de Defesa da Concorrência</i>, Brasília, v. 11, n. 2, p. 172-191, 2023."
+  }
+ ],
+ "paleta": "oliva"
+}

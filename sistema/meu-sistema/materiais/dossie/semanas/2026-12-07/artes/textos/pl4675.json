@@ -1,0 +1,10 @@
+{"tema":"C","selo":"PAUTA DA SEMANA","cards":[
+{"tipo":"capa","titulo":"O Cade vai ganhar uma superintendência só para big techs?","sub":"PL 4.675/2025 aprovado na Câmara em 03/12"},
+{"tipo":"texto","rot":"O que aconteceu","titulo":"A Câmara aprovou o PL dos mercados digitais","corpo":["Em 03/12/2026, a Câmara aprovou o PL 4.675/2025, que cria regras de concorrência para mercados digitais."],"nums":[["311","votos a favor"],["Senado","próxima etapa"]]},
+{"tipo":"texto","rot":"A novidade","titulo":"Uma Superintendência Especial dentro do Cade","corpo":["Ela investiga e analisa as <b>obrigações especiais</b> das plataformas em mercados digitais."]},
+{"tipo":"texto","rot":"Quem decide","titulo":"O Tribunal continua com a palavra final","lista":[["01","A <b>decisão final</b> continua com o Tribunal do Cade."],["02","Os <b>atos de concentração</b>, inclusive em mercados digitais, seguem com a Superintendência-Geral."]]},
+{"tipo":"texto","rot":"Quem pode ser designado","titulo":"De quatro para seis critérios","corpo":["O substitutivo passou de <b>quatro para seis</b> os critérios para designar uma empresa.","E eles devem ser analisados <b>em conjunto</b>."]},
+{"tipo":"texto","rot":"Que obrigações","titulo":"O que pode ser exigido das plataformas","lista":[["·","Transparência"],["·","Portabilidade de dados"],["·","Interoperabilidade"]],"alerta":"O texto <b>proíbe</b> obrigações que violem a liberdade de expressão ou interfiram na moderação de conteúdo."},
+{"tipo":"texto","rot":"O debate","titulo":"Dois lados","lista":[["–","<b>Críticos:</b> a lista de intervenções do Cade fica aberta."],["+","<b>Defensores:</b> regulação prévia para mercados que mudam rápido."]]},
+{"tipo":"texto","rot":"E agora?","titulo":"O Senado ainda vai analisar","corpo":["O texto pode mudar no Senado. Acompanhe por aqui."]},
+{"tipo":"cta","pergunta":"o Cade deve ter regras específicas para plataformas digitais?","curso":"Curso Fundamentos e Interfaces do Direito da Concorrência"}]}

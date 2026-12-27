@@ -1,0 +1,217 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.98,
+ "duracao": 116.5,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.1,
+   "texto": "O Brasil dita uma entrevista de jornal por um executivo de uma empresa."
+  },
+  {
+   "ini": 3.1,
+   "fim": 5.9,
+   "texto": "Pode ser suficiente para o CADE abrir uma nova investigação?"
+  },
+  {
+   "ini": 5.9,
+   "fim": 9.0,
+   "texto": "Pois é, isso aconteceu no mercado de sema-glutida,"
+  },
+  {
+   "ini": 9.0,
+   "fim": 10.8,
+   "texto": "caneta de sema-glutida aqui no Brasil."
+  },
+  {
+   "ini": 10.8,
+   "fim": 12.7,
+   "texto": "Eu sou a Amanda Athayde, professora e advogada"
+  },
+  {
+   "ini": 12.7,
+   "fim": 15.2,
+   "texto": "e a Superentendência-Geral do CADE, então, abrir um procedimento preparatório"
+  },
+  {
+   "ini": 15.2,
+   "fim": 19.2,
+   "texto": "depois de declarações públicas unilaterais de um executivo sobre preços dos medicamentos."
+  },
+  {
+   "ini": 19.2,
+   "fim": 22.3,
+   "texto": "A frase que chamou a atenção foi uma afirmação de que,"
+  },
+  {
+   "ini": 22.3,
+   "fim": 25.2,
+   "texto": "mesmo com a entrada de novos concorrentes, o preço não iria desabar."
+  },
+  {
+   "ini": 25.2,
+   "fim": 27.8,
+   "texto": "A abertura do procedimento não significa que teve uma infração,"
+  },
+  {
+   "ini": 27.8,
+   "fim": 30.4,
+   "texto": "que tem uma conduta de competitiva, mas sim que o CADE vai verificar"
+  },
+  {
+   "ini": 30.4,
+   "fim": 32.0,
+   "texto": "se existe algum problema concorrencial."
+  },
+  {
+   "ini": 32.0,
+   "fim": 35.5,
+   "texto": "O que eu quero chamar a atenção sobre esse tema é um tema que eu já escrevi artigo recentemente,"
+  },
+  {
+   "ini": 35.5,
+   "fim": 39.8,
+   "texto": "de que anúncios públicos unilaterais de preços e de outras condições comerciais"
+  },
+  {
+   "ini": 39.8,
+   "fim": 41.8,
+   "texto": "podem ser conhecidos como price signaling."
+  },
+  {
+   "ini": 41.8,
+   "fim": 43.8,
+   "texto": "E isso pode trazer uma preocupação concorrencial."
+  },
+  {
+   "ini": 43.8,
+   "fim": 47.4,
+   "texto": "Empresas que precisam se comunicar com os consumidores, investidores e mercado, claro."
+  },
+  {
+   "ini": 47.4,
+   "fim": 49.6,
+   "texto": "E a transparência por si só não é um problema concorrencial."
+  },
+  {
+   "ini": 49.6,
+   "fim": 52.8,
+   "texto": "O negócio é que a preocupação surge quando a manifestação pública pode transmitir."
+  },
+  {
+   "ini": 52.8,
+   "fim": 56.4,
+   "texto": "Em tese, aos concorrentes, informações sobre apetite de preços, produção,"
+  },
+  {
+   "ini": 56.4,
+   "fim": 60.6,
+   "texto": "capacidade, estratégia futura, que eventualmente fossem capazes de reduzir uma incerteza competitiva"
+  },
+  {
+   "ini": 60.6,
+   "fim": 61.6,
+   "texto": "no mercado."
+  },
+  {
+   "ini": 61.6,
+   "fim": 65.3,
+   "texto": "Em outras palavras, mesmo sem uma conversa privada, uma declaração pública em tese pode, de"
+  },
+  {
+   "ini": 65.3,
+   "fim": 68.9,
+   "texto": "acordo com uma teoria do dano um pouco mais arrojada, funcionar como um sinal de um"
+  },
+  {
+   "ini": 68.9,
+   "fim": 72.3,
+   "texto": "convite aí para uma modificação no comportamento do competitivo."
+  },
+  {
+   "ini": 72.3,
+   "fim": 76.2,
+   "texto": "Então, no artigo que eu escrevi em qual a teoria com Leonardo e com Luiz, a gente mostra"
+  },
+  {
+   "ini": 76.2,
+   "fim": 78.1,
+   "texto": "que essa análise não deve ser automática."
+  },
+  {
+   "ini": 78.1,
+   "fim": 81.1,
+   "texto": "É preciso olhar para a estrutura de mercado, conteúdo da declaração, quem falou"
+  },
+  {
+   "ini": 81.1,
+   "fim": 84.2,
+   "texto": "para quem falou grau de detalhamento, momento da manifestação, se existe alguma"
+  },
+  {
+   "ini": 84.2,
+   "fim": 86.4,
+   "texto": "justificativa empresarial legítima para essa divulgação."
+  },
+  {
+   "ini": 86.4,
+   "fim": 89.8,
+   "texto": "Então, a lógica aqui se é por cima da nossa visão de uma regra da razão."
+  },
+  {
+   "ini": 89.8,
+   "fim": 92.7,
+   "texto": "Não basta identificar a fala, é preciso examinar o contexto, os efeitos e a racionalidade"
+  },
+  {
+   "ini": 92.7,
+   "fim": 93.7,
+   "texto": "econômica."
+  },
+  {
+   "ini": 93.7,
+   "fim": 96.7,
+   "texto": "E tem uma lição de complarença aqui muito importante, de que a pessoa que aporta a"
+  },
+  {
+   "ini": 96.7,
+   "fim": 99.3,
+   "texto": "voz de uma empresa tem que ter sempre treinamento concorrencial."
+  },
+  {
+   "ini": 99.3,
+   "fim": 102.5,
+   "texto": "É entrevista, com o Frees-Co, apresentação de investidores, comunicado público."
+  },
+  {
+   "ini": 102.5,
+   "fim": 105.6,
+   "texto": "Esses não são obientes juridicamente neutros e as palavras, claro, têm consequências"
+  },
+  {
+   "ini": 105.6,
+   "fim": 106.6,
+   "texto": "no teitrucho."
+  },
+  {
+   "ini": 106.6,
+   "fim": 110.0,
+   "texto": "E, às vezes, uma frase pode ser colocada indevidamente sob o escrutinho da"
+  },
+  {
+   "ini": 110.0,
+   "fim": 111.0,
+   "texto": "autoridade concorrencial."
+  },
+  {
+   "ini": 111.0,
+   "fim": 114.4,
+   "texto": "Se você tem interesse em continuar acompanhando temas de direito empresarial e concorrencial,"
+  },
+  {
+   "ini": 114.4,
+   "fim": 116.3,
+   "texto": "continua aqui me seguindo para acompanhar meus conteúdos diários."
+  }
+ ]
+}

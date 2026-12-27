@@ -1,0 +1,22 @@
+{
+ "idioma": "en",
+ "prob_idioma": 0.76,
+ "duracao": 18.5,
+ "segmentos": [
+  {
+   "ini": 1.5,
+   "fim": 4.5,
+   "texto": "On a homey-coast deeper than I've ever known."
+  },
+  {
+   "ini": 4.5,
+   "fim": 6.5,
+   "texto": "Who's got nose like on rodeo?"
+  },
+  {
+   "ini": 6.5,
+   "fim": 9.5,
+   "texto": "Nose just had it take control."
+  }
+ ]
+}

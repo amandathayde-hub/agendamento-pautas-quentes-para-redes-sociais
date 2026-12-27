@@ -1,0 +1,149 @@
+{
+ "area": "CONCORRÊNCIA",
+ "num": "#027",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+ "obra": {
+  "tipo": "Livro autoral",
+  "titulo": "Estudos em Direito da Concorrência",
+  "linha": "Amanda Athayde · 2024",
+  "capa": "capas/estudos_dc_2024.png",
+  "capa_w": 420,
+  "fs_titulo": 26,
+  "fundo": "branco",
+  "fs_h1": 50,
+  "rotulo": "Título do livro"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Mais de uma década de artigos sobre concorrência, reunidos em um livro"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O livro",
+   "titulo": "Uma coletânea dos meus estudos",
+   "citacao": "reúne análises da autora sobre temas centrais do antitruste no Brasil",
+   "corpo": "Reuni os artigos acadêmicos e de jornais que publiquei até 2023 e que considero os mais relevantes, organizados em seis blocos.",
+   "ref": "amandaathayde.com.br, aba Livros publicados (descrição do livro)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A estrutura",
+   "titulo": "Seis blocos",
+   "lista": [
+    [
+     "1",
+     "Política pública de defesa da concorrência"
+    ],
+    [
+     "2",
+     "Defesa da concorrência e interfaces jurídicas"
+    ],
+    [
+     "3",
+     "Atos de concentração"
+    ],
+    [
+     "4",
+     "Condutas unilaterais"
+    ],
+    [
+     "5",
+     "Condutas coordenadas"
+    ],
+    [
+     "6",
+     "Ações privadas de reparação civil"
+    ]
+   ],
+   "ref": "Estudos em Direito da Concorrência, 2024, Sumário (versão consolidada dos originais)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Interfaces",
+   "titulo": "Do gênero aos videogames",
+   "corpo": "O bloco de interfaces mostra como o antitruste conversa com outras áreas:",
+   "lista": [
+    [
+     "1",
+     "Gênero e antitruste"
+    ],
+    [
+     "2",
+     "Inteligência artificial"
+    ],
+    [
+     "3",
+     "Videogames, supermercados e futebol (SAF)"
+    ],
+    [
+     "4",
+     "Seguros D&amp;O e sanções antitruste não pecuniárias"
+    ]
+   ],
+   "ref": "Estudos em Direito da Concorrência, 2024, Sumário e quarta capa."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Estruturas e condutas",
+   "titulo": "Fusões, abusos e cartéis",
+   "diagrama": "duas",
+   "col1": [
+    "Concentrações",
+    [
+     "Fusões verticais e conglomerais",
+     "<i>Interlocking directorates</i>",
+     "Participações minoritárias de investidores institucionais",
+     "<i>Gun jumping</i>"
+    ]
+   ],
+   "col2": [
+    "Condutas",
+    [
+     "Preços predatórios e subsídios",
+     "Medidas preventivas",
+     "<i>Hub and spoke</i>, <i>no poach</i> e <i>wage fixing</i>",
+     "Leniência, TCC e <i>whistleblower</i>"
+    ]
+   ],
+   "ref": "Estudos em Direito da Concorrência, 2024, Sumário e quarta capa."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Um exemplo",
+   "titulo": "As três ondas do antitruste",
+   "citacao": "Nesse contexto, acredito que o Direito da Concorrência no Brasil é marcado por três “ondas”.",
+   "nota": "A primeira: a consolidação do Cade e o controle de estruturas. A segunda, a partir da Lei 12.529/2011: o foco em condutas, sobretudo cartéis. A terceira, que em 2017 eu via como ainda por vir: as condutas unilaterais.",
+   "ref": "Estudos em Direito da Concorrência, 2024, Bloco 1, “As três ondas do antitruste no Brasil” (publicado originalmente no JOTA, 2017)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Reparação de danos",
+   "titulo": "Quando a vítima vai ao Judiciário",
+   "lista": [
+    [
+     "1",
+     "A Lei 14.470/2022 no tempo: material e processual"
+    ],
+    [
+     "2",
+     "Ressarcimento voluntário de danos e acordos no Cade"
+    ],
+    [
+     "3",
+     "Acesso a documentos de leniência"
+    ],
+    [
+     "4",
+     "Acionistas contra administradores: a experiência japonesa"
+    ]
+   ],
+   "ref": "Estudos em Direito da Concorrência, 2024, Sumário, bloco 6."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. <i>Estudos em Direito da Concorrência</i>. Editora Expert, 2024."
+  }
+ ],
+ "paleta": "grafite"
+}

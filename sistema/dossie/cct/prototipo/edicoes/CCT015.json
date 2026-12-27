@@ -1,0 +1,123 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#015",
+ "selo": "Livro autoral · Fórum, 2019 e 2021",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+ "obra": {
+  "tipo": "Livro",
+  "titulo": "Manual dos Acordos de Leniência no Brasil: teoria e prática (Cade, BC, CVM, CGU, AGU, TCU, MP)",
+  "linha": "Amanda Athayde · Fórum, 1ª ed. 2019 · 2ª ed. 2021",
+  "capa": "capas/leniencia2.png",
+  "capa_w": 420,
+  "fs_titulo": 24,
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Leniência no Cade, no BC, na CVM, na CGU, no MP: é tudo a mesma coisa?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O conceito",
+   "titulo": "O que é um acordo de leniência",
+   "citacao": "o acordo celebrado entre uma autoridade pública investigadora e um agente privado (seja este uma pessoa jurídica ou física), por meio do qual aquela concede a extinção ou o abrandamento da penalidade aplicável a este, recebendo em troca provas e a colaboração material e processual ao longo das investigações",
+   "ref": "ATHAYDE, Manual dos Acordos de Leniência, 2019."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Como chegamos aqui",
+   "titulo": "Um programa puxou o outro",
+   "linha_tempo": [
+    [
+     "2000",
+     "Leniência antitruste no Cade (Lei 10.149/2000)"
+    ],
+    [
+     "2013",
+     "Leniência anticorrupção (Lei 12.846/2013)"
+    ],
+    [
+     "2017",
+     "Leniência no BC e na CVM (Lei 13.506/2017)"
+    ]
+   ],
+   "corpo": "Ao lado deles, o Ministério Público passou a celebrar acordos de leniência com pessoas jurídicas.",
+   "ref": "ATHAYDE, Manual dos Acordos de Leniência, 2019."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O problema",
+   "titulo": "Muitos programas, muita confusão",
+   "citacao": "nota-se, em diversas ocasiões, uma notória confusão sobre os contornos jurídicos de cada um dos institutos, especialmente nos casos em que mais de uma autoridade é competente para realizar acordos de Leniência",
+   "ref": "ATHAYDE, Manual dos Acordos de Leniência, 2019."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A parte teórica",
+   "titulo": "7 justificativas para um programa de leniência",
+   "lista": [
+    [
+     "1",
+     "Detecção de práticas ilícitas"
+    ],
+    [
+     "2",
+     "Obtenção de provas"
+    ],
+    [
+     "3",
+     "Eficiência e efetividade investigativa"
+    ],
+    [
+     "4",
+     "Cessação da infração"
+    ],
+    [
+     "5",
+     "Sanção dos demais infratores"
+    ],
+    [
+     "6",
+     "Reparação e ressarcimento dos danos"
+    ],
+    [
+     "7",
+     "Dissuasão de práticas ilícitas futuras"
+    ]
+   ],
+   "ref": "ATHAYDE, Manual dos Acordos de Leniência, 2019."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A parte prática",
+   "titulo": "Um capítulo para cada autoridade",
+   "lista": [
+    [
+     "2",
+     "Leniência antitruste (Cade)"
+    ],
+    [
+     "3",
+     "Leniência no Sistema Financeiro Nacional (BC e CVM)"
+    ],
+    [
+     "4",
+     "Leniência anticorrupção (CGU, AGU e TCU)"
+    ],
+    [
+     "5",
+     "Leniência do Ministério Público"
+    ]
+   ],
+   "corpo": "Todos com a mesma estrutura: histórico, requisitos, benefícios, passo a passo da negociação e quadro-resumo, para comparar os programas lado a lado.",
+   "ref": "ATHAYDE, Manual dos Acordos de Leniência, 2019.",
+   "nota": "Este livro foi citado nos mandados de segurança no STF que trataram de acordos de leniência no Brasil."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. <i>Manual dos Acordos de Leniência no Brasil</i>: teoria e prática – CADE, BC, CVM, CGU, AGU, TCU, MP. Belo Horizonte: Fórum, 2019 (1ª ed.) e 2021 (2ª ed.)."
+  }
+ ],
+ "paleta": "marinho"
+}

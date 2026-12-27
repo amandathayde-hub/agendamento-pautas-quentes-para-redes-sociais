@@ -1,0 +1,172 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.97,
+ "duracao": 179.5,
+ "segmentos": [
+  {
+   "ini": 0.8,
+   "fim": 7.8,
+   "texto": "Você se lembra daquele caso da compra da refinaria de passadina? Pois é, a CVM finalmente julgou esse caso e"
+  },
+  {
+   "ini": 7.8,
+   "fim": 14.3,
+   "texto": "aplicou sancão de multa e 15 anos de inabilitação. Eu sou Amanda Athayde, professora, advogada e"
+  },
+  {
+   "ini": 14.3,
+   "fim": 20.1,
+   "texto": "parecerista em direito empresarial e vou comentar com vocês esse caso. Em 2006, a Petrobrans comprou"
+  },
+  {
+   "ini": 20.1,
+   "fim": 26.5,
+   "texto": "50% de uma refinaria no Texas por 359 milhões de dólares. A diretoria aprovou num dia e o"
+  },
+  {
+   "ini": 26.5,
+   "fim": 31.1,
+   "texto": "Conselho de Administração no dia seguinte, com os documentos e entregues no próprio dia da reunião."
+  },
+  {
+   "ini": 31.1,
+   "fim": 37.4,
+   "texto": "O processo na CVM nasceu em 2014, com informações obtidas no bojo da Operação Lava Jato. As"
+  },
+  {
+   "ini": 37.4,
+   "fim": 42.3,
+   "texto": "colaborações premiadas de dois diretores viraram prova em um processo administrativo na autarquia."
+  },
+  {
+   "ini": 42.3,
+   "fim": 50.2,
+   "texto": "No dia 27 de outubro de 2026, por unanimidade, o colegiado da CVM coordenou o ex-diretor da"
+  },
+  {
+   "ini": 50.2,
+   "fim": 54.6,
+   "texto": "área internacional, da Petrobrans, por desvio de poder e violação do dever de lealdade."
+  },
+  {
+   "ini": 54.6,
+   "fim": 60.8,
+   "texto": "Ele teria então recebido vantagem indebido da vendedora e a pena foi a inabilitação por 15"
+  },
+  {
+   "ini": 60.8,
+   "fim": 67.6,
+   "texto": "anos e multa de R$16,1 milhões, três vezes a vantagem obtida. O dever de lealdade é bom a gente"
+  },
+  {
+   "ini": 67.6,
+   "fim": 72.6,
+   "texto": "lembrar que ele obriga o administrador a servir a companhia e não é ele mesmo, é claro. E a Lei de"
+  },
+  {
+   "ini": 72.6,
+   "fim": 77.6,
+   "texto": "ACA, Lei 6404, proíbe que ele receba de terceiros qualquer vantagem pessoal por causa do cargo."
+  },
+  {
+   "ini": 77.6,
+   "fim": 81.4,
+   "texto": "Um ponto que é importante nesse caso, a defesa alegou que o acordo de colaboração"
+  },
+  {
+   "ini": 81.4,
+   "fim": 87.8,
+   "texto": "premiada com o Ministério Público impediria novas sanções, porque esse mesmo administrador tinha"
+  },
+  {
+   "ini": 87.8,
+   "fim": 94.2,
+   "texto": "então celebrado esse acordo com o MP. Ou seja, nesse caso a colaboração na esfera penal não blindou o"
+  },
+  {
+   "ini": 94.2,
+   "fim": 99.2,
+   "texto": "administrador na esfera administrativa. Teria sido necessário, se fosse o caso, celebrar um acordo"
+  },
+  {
+   "ini": 99.2,
+   "fim": 104.7,
+   "texto": "paralelo na CVM, um acordo em processo de supervisão, APS ou um tempo de compromisso. Para outro"
+  },
+  {
+   "ini": 104.7,
+   "fim": 109.4,
+   "texto": "administrador a punibilidade foi extinta e para dez diretores e conselheiros da CVM reconheceu a"
+  },
+  {
+   "ini": 109.4,
+   "fim": 114.0,
+   "texto": "prescrição. Eles eram acusados de falta de diligência para aprovar a compra da refinaria de"
+  },
+  {
+   "ini": 114.0,
+   "fim": 119.3,
+   "texto": "passadinas sem as avaliações e sem conhecer cláusulas como por exemplo a de PUT Option. Mas a decisão"
+  },
+  {
+   "ini": 119.3,
+   "fim": 123.7,
+   "texto": "registrou que se a prescrição fosse superada esses administradores seriam absolvidos da acusação"
+  },
+  {
+   "ini": 123.7,
+   "fim": 128.4,
+   "texto": "de violar o dever de diligência no MED. O mesmo negócio, então, ele levou a resultados"
+  },
+  {
+   "ini": 128.4,
+   "fim": 133.5,
+   "texto": "diferentes para as pessoas, quem recebeu vantagem devido foi punido por uma falha, por"
+  },
+  {
+   "ini": 133.5,
+   "fim": 139.1,
+   "texto": "exemplo, de violação, portanto, do dever de lealdade. A falta de diligência dos que aprovaram"
+  },
+  {
+   "ini": 139.1,
+   "fim": 145.9,
+   "texto": "a operação não foi confirmado e a CVM então separou nesse caso, um momento interessante,"
+  },
+  {
+   "ini": 145.9,
+   "fim": 151.0,
+   "texto": "entre o administrador que traia a companhia daquele que toma uma decisão de negócio que depois"
+  },
+  {
+   "ini": 151.0,
+   "fim": 156.5,
+   "texto": "se mostra, efetivamente, um passo ruim. O caso ainda cabe, claro, o recurso ao conselho de"
+  },
+  {
+   "ini": 156.5,
+   "fim": 161.0,
+   "texto": "recursos do sistema financeiro nacional em 30 dias, o conselhinho. Então, a gente tem aí um"
+  },
+  {
+   "ini": 161.0,
+   "fim": 167.0,
+   "texto": "acordo de que conselheiros e diretores de companhias abertas devem exigir documentos com antecedência,"
+  },
+  {
+   "ini": 167.0,
+   "fim": 172.0,
+   "texto": "registrar o processo de decisão, declarar confitos e, claro, nunca aceitar vantagem devido, ligado ao cargo."
+  },
+  {
+   "ini": 172.0,
+   "fim": 176.3,
+   "texto": "Então, se você atua com o direito empresarial, com o mercado de capital,"
+  },
+  {
+   "ini": 176.3,
+   "fim": 179.4,
+   "texto": "direito societário, continua, então, me seguindo para acompanhar os conteúdos já."
+  }
+ ]
+}

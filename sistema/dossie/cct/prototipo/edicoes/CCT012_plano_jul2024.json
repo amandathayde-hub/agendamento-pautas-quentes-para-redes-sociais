@@ -1,0 +1,126 @@
+{
+ "area": "DIREITO CONCORRENCIAL",
+ "num": "#012",
+ "selo": "Livro organizado · 2024",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Futebol, basquete, beisebol, triatlo: o que o direito da concorrência tem a dizer sobre os esportes?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O livro",
+   "titulo": "Concorrência e Esportes",
+   "corpo": "Organizei esta coletânea inédita, com capítulos de autoras e autores convidados, sobre a interseção entre esportes e políticas antitruste. São quatro partes:",
+   "lista": [
+    [
+     "I",
+     "Esportes e política antitruste"
+    ],
+    [
+     "II",
+     "Esportes e atos de concentração"
+    ],
+    [
+     "III",
+     "Esportes e condutas unilaterais"
+    ],
+    [
+     "IV",
+     "Esportes e condutas coordenadas"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte I",
+   "titulo": "Esportes e política antitruste",
+   "lista": [
+    [
+     "·",
+     "A visão das autoridades brasileiras sobre concorrência e esportes"
+    ],
+    [
+     "·",
+     "Natureza econômica e não econômica das atividades esportivas"
+    ],
+    [
+     "·",
+     "Esportes coletivos e individuais: diferenças que mudam a dinâmica concorrencial"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte II",
+   "titulo": "Esportes e atos de concentração",
+   "lista": [
+    [
+     "?",
+     "Quando uma operação envolvendo SAF precisa ser notificada ao Cade?"
+    ],
+    [
+     "?",
+     "Jogadores podem ser tratados como “parte de empresa” para fins de notificação?"
+    ],
+    [
+     "?",
+     "Como a Lei da SAF trata o interlocking e a participação cruzada de acionistas?"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte III",
+   "titulo": "Esportes e condutas unilaterais",
+   "lista": [
+    [
+     "·",
+     "Exclusividade na transmissão de jogos"
+    ],
+    [
+     "·",
+     "Venda de ingressos, discriminação e exclusividade"
+    ],
+    [
+     "·",
+     "Organização de ligas e regras de transferência de jogadores"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte IV",
+   "titulo": "Esportes e condutas coordenadas",
+   "lista": [
+    [
+     "?",
+     "Acordos de não contratação (no-poach) entre clubes"
+    ],
+    [
+     "?",
+     "Combinação de resultados de jogos pode ser considerada cartel?"
+    ]
+   ],
+   "ref": "Concorrência e Esportes, 2024."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; FERNANDES, Victor Oliveira (org.). <i>Concorrência e Esportes</i>. Amanuense, 2024."
+  }
+ ],
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Concorrência e Esportes",
+  "linha": "Org. Amanda Athayde e Victor Oliveira Fernandes · Amanuense, 2024",
+  "capa": "capas/esportes.png",
+  "capa_w": 430,
+  "fs_titulo": 30,
+  "fundo": "rosa"
+ }
+}

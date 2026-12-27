@@ -1,0 +1,152 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.97,
+ "duracao": 103.9,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.9,
+   "texto": "Os casos envolvendo empresas de software usadas por administradores de móvel para recomendar"
+  },
+  {
+   "ini": 3.9,
+   "fim": 8.0,
+   "texto": "o valor de aluguel estão no centro dos debates do antitruste e da inteligência artificial lá"
+  },
+  {
+   "ini": 8.0,
+   "fim": 9.0,
+   "texto": "nos Estados Unidos."
+  },
+  {
+   "ini": 9.0,
+   "fim": 13.2,
+   "texto": "O Departamento de Justiça norte-americano alega que o sistema 1 dos casos recolhia dado de"
+  },
+  {
+   "ini": 13.2,
+   "fim": 16.6,
+   "texto": "preço que não era público de vários concorrentes e usava isso para gerar uma recomendação de"
+  },
+  {
+   "ini": 16.6,
+   "fim": 21.3,
+   "texto": "preço para todo mundo, o que na prática acabava por alinhar o valor cobrado entre as empresas"
+  },
+  {
+   "ini": 21.3,
+   "fim": 23.6,
+   "texto": "que deveriam competir entre si no mercado."
+  },
+  {
+   "ini": 23.6,
+   "fim": 28.0,
+   "texto": "O acordo firmado pela empresa com o Departamento de Justiça obrigou a empresa parar de usar"
+  },
+  {
+   "ini": 28.0,
+   "fim": 32.0,
+   "texto": "o dado de um concorrente em tempo real na hora de recomendar o seu preço."
+  },
+  {
+   "ini": 32.0,
+   "fim": 35.3,
+   "texto": "No outro caso, a gente teve uma empresa de dados que fazia um relatório de referência para"
+  },
+  {
+   "ini": 35.3,
+   "fim": 38.4,
+   "texto": "o mercado para um setor inteiro, cruzando informações de várias empresas concorrentes"
+  },
+  {
+   "ini": 38.4,
+   "fim": 40.8,
+   "texto": "para mostrar onde que cada um estava em relação às outras."
+  },
+  {
+   "ini": 40.8,
+   "fim": 45.0,
+   "texto": "O acordo firmado com o DEODE aqui também mirou um nível de detalhe que é superinteressante,"
+  },
+  {
+   "ini": 45.0,
+   "fim": 48.6,
+   "texto": "de que o dado que é muito granular, muito recente, que não é público, mesmo sem"
+  },
+  {
+   "ini": 48.6,
+   "fim": 52.0,
+   "texto": "ser um algoritmo automatizado, também pode gerar um risco de coordenação de"
+  },
+  {
+   "ini": 52.0,
+   "fim": 54.3,
+   "texto": "preço e de efeitos anti-competitivos no mercado."
+  },
+  {
+   "ini": 54.3,
+   "fim": 58.2,
+   "texto": "Então um ponto que unisse esses dois casos é que os órgãos reguladores estão sinalizando"
+  },
+  {
+   "ini": 58.2,
+   "fim": 63.5,
+   "texto": "que eles abandonam essa orientação antiga de que meramente compartilhar o dado de uma forma"
+  },
+  {
+   "ini": 63.5,
+   "fim": 67.6,
+   "texto": "hábil ser adequado e a gente passa a ter uma análise muito caso a caso."
+  },
+  {
+   "ini": 67.6,
+   "fim": 71.0,
+   "texto": "Não tem uma fórmula pronta de dizer se isso aquilo é permitido porque a gente precisa"
+  },
+  {
+   "ini": 71.0,
+   "fim": 75.4,
+   "texto": "ver com recente a informação, com a uma específica, com o sensível, com o atual,"
+  },
+  {
+   "ini": 75.4,
+   "fim": 79.6,
+   "texto": "como que é o mercado, quantas empresas existem naquele mercado, como que se"
+  },
+  {
+   "ini": 79.6,
+   "fim": 82.4,
+   "texto": "dá a influência de preço de quantidade na oferta."
+  },
+  {
+   "ini": 82.6,
+   "fim": 87.0,
+   "texto": "Isso é relevante para qualquer empresa, qualquer associação de classe que atua no mercado que tenha,"
+  },
+  {
+   "ini": 87.0,
+   "fim": 91.6,
+   "texto": "ferramentas de inteligência de mercado que tenha de algum modo a comunicações,"
+  },
+  {
+   "ini": 91.6,
+   "fim": 96.4,
+   "texto": "trocas de informações, a gente precisa ter muito cuidado do dado que é compartilhado no efeito que ele traz."
+  },
+  {
+   "ini": 96.4,
+   "fim": 98.7,
+   "texto": "Então se você é advogado estudante profissional e quer continuar acompanhando"
+  },
+  {
+   "ini": 98.7,
+   "fim": 101.6,
+   "texto": "temas no exterior e no Brasil que impactem as empresas,"
+  },
+  {
+   "ini": 101.6,
+   "fim": 103.6,
+   "texto": "continua me seguindo aqui para acompanhar meus conteúdos de aço."
+  }
+ ]
+}

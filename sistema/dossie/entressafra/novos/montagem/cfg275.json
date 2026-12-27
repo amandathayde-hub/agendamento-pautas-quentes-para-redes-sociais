@@ -1,0 +1,60 @@
+{
+ "audio": "/home/user/sistema/dossie/entressafra/novos/ep275.mp3",
+ "transcricao": "/home/user/sistema/dossie/entressafra/novos/ep275b_fix.json",
+ "shorts": [
+  {
+   "saida": "/home/user/sistema/dossie/entressafra/novos/ep275_earnout-nao-concorrencia.mp4",
+   "trechos": [
+    [
+     1670.15,
+     1685.4
+    ],
+    [
+     1695.75,
+     1705.45
+    ],
+    [
+     2244.9,
+     2257.52
+    ],
+    [
+     2263.5,
+     2273.7
+    ],
+    [
+     2311.3,
+     2332.62
+    ]
+   ],
+   "titulo": "Com earn-out, quando começa a contar a não concorrência?",
+   "subtitulo": "Episódio #275 com Luis Henrique Perroni Fernandes e Lucas Gabriel Walker: cláusulas de earn-out e não concorrência",
+   "rodape": "Episódio #275 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "cad": "Cade",
+    "earnout": "earn-out"
+   },
+   "correcoes_pontuais": [
+    [
+     1670.24,
+     "o",
+     "O"
+    ],
+    [
+     2245.04,
+     "mesmo",
+     "Mesmo"
+    ],
+    [
+     2313.74,
+     "informação",
+     "informações"
+    ],
+    [
+     2311.4,
+     "caso",
+     "Caso"
+    ]
+   ]
+  }
+ ]
+}

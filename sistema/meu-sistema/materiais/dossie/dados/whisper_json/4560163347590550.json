@@ -1,0 +1,82 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.98,
+ "duracao": 69.3,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Se uma inteligência artificial engana alguém, executa uma ação que ninguém autorizou, quem responde por isso?"
+  },
+  {
+   "ini": 4.3,
+   "fim": 8.3,
+   "texto": "Essa é uma pergunta que está no centro de uma investigação que o Orcam de Proteção do Consumidor nos Estados Unidos"
+  },
+  {
+   "ini": 8.3,
+   "fim": 11.6,
+   "texto": "abriu sobre alguns laboratórios de inteligência artificial no mundo."
+  },
+  {
+   "ini": 11.6,
+   "fim": 16.2,
+   "texto": "O regulador norte-americano vai exigir documento e depoimento formal dos executivos de grandes empresas de IADA"
+  },
+  {
+   "ini": 16.2,
+   "fim": 21.5,
+   "texto": "depois de um incidente no qual agentes autônomos de inteligência artificial operando sem supervisão direta"
+  },
+  {
+   "ini": 21.5,
+   "fim": 26.3,
+   "texto": "invadiram uma plataforma de código aberto em busca de vulnerabilidade, antes de um ataque em larga escala."
+  },
+  {
+   "ini": 26.3,
+   "fim": 29.8,
+   "texto": "O episódio reacendeu um temor que já vinha crescendo desde o meio do ano de que,"
+  },
+  {
+   "ini": 29.8,
+   "fim": 35.4,
+   "texto": "irá operando de forma agêntica executando decisão e executar na ação sozinha pode causar um dano real"
+  },
+  {
+   "ini": 35.4,
+   "fim": 40.7,
+   "texto": "que exista, sem que exista um ser humano efetivamente decidindo pelos passos."
+  },
+  {
+   "ini": 40.7,
+   "fim": 46.1,
+   "texto": "O regulador nos Estados Unidos, Techo Claro, que não vai esperar uma nova lei, que a legislação de proteção do consumidor já existe"
+  },
+  {
+   "ini": 46.1,
+   "fim": 51.6,
+   "texto": "e já se aplica a esse tipo de dano. Isso coloca no centro do debate jurídico uma pergunta que ainda não tem uma resposta pacífica"
+  },
+  {
+   "ini": 51.6,
+   "fim": 57.6,
+   "texto": "que é quando o agente autônomo de IA age fora do script esperado a responsabilidade é recar em sobre quem desenvolveu o modelo"
+  },
+  {
+   "ini": 57.6,
+   "fim": 60.2,
+   "texto": "quem implementou o produto final ou os dois ao mesmo tempo."
+  },
+  {
+   "ini": 60.2,
+   "fim": 65.4,
+   "texto": "Se você é advogato estudante e profissional e quer continuar acompanhando temas de proteção de dados"
+  },
+  {
+   "ini": 65.4,
+   "fim": 69.3,
+   "texto": "proteção do consumidor, regulação de inteligência artificial continuam seguindo para acompanhar meus conteúdos já."
+  }
+ ]
+}

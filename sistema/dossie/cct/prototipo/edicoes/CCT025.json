@@ -1,0 +1,144 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#025",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Estudos em arbitragem privada e pública, consensualidade e soluções alternativas de conflitos na administração pública",
+  "linha": "Org. Athayde, Rost, Arcuri e Veloso · UnB, 2026",
+  "capa": "capas/estudos_arbitragem_2026.png",
+  "capa_w": 380,
+  "fs_titulo": 21,
+  "fundo": "rosa",
+  "fs_h1": 50,
+  "rotulo": "Título do livro"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Arbitragem e consenso com o poder público: o que pesquisa a pós da UnB?"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O livro",
+   "titulo": "Da pós-graduação ao livro",
+   "citacao": "constitui uma obra coletiva abrangente que reúne artigos acadêmicos elaborados pelos alunos do Programa de Pós-graduação da Universidade de Brasília (UnB)",
+   "corpo": "Organizei o livro com Maria Augusta Rost, Arthur Romano Arcuri e Vitor Veloso. São três partes.",
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Apresentação (p. 3 do PDF)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte 1",
+   "titulo": "Arbitragem privada",
+   "lista": [
+    [
+     "1",
+     "<b>Societário e concorrencial</b>: o Estado-acionista e as cláusulas compromissórias em sociedades de economia mista"
+    ],
+    [
+     "2",
+     "<b>Insolvência</b>: recuperação judicial e insolvência transnacional"
+    ],
+    [
+     "3",
+     "<b>Esportes</b>: terceiros não signatários em contratos de transmissão de futebol"
+    ],
+    [
+     "4",
+     "<b>Terceiros</b>: desconsideração da personalidade jurídica na arbitragem"
+    ]
+   ],
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Apresentação (p. 3 do PDF) e Sumário."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte 2",
+   "titulo": "Arbitragem com a Administração Pública",
+   "lista": [
+    [
+     "1",
+     "Arbitrabilidade de sanções administrativas em concessões"
+    ],
+    [
+     "2",
+     "Arbitragem em concessões de saneamento"
+    ],
+    [
+     "3",
+     "Reequilíbrio contratual pós-COVID, em comparação entre Brasil e Peru"
+    ],
+    [
+     "4",
+     "Liminares judiciais anteriores ao tribunal arbitral em concessões rodoviárias"
+    ],
+    [
+     "5",
+     "Precatórios e sentenças arbitrais contra a Fazenda Pública"
+    ]
+   ],
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Apresentação (p. 3 do PDF) e Sumário."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Parte 3",
+   "titulo": "Consensualidade no TCU",
+   "corpo": "Na SecexConsenso, a secretaria de solução consensual do TCU:",
+   "nums": [
+    [
+     "< 3 anos",
+     "de existência da secretaria"
+    ],
+    [
+     "42",
+     "solicitações de solução consensual recebidas"
+    ],
+    [
+     "83%",
+     "delas no setor de infraestrutura"
+    ],
+    [
+     "19",
+     "acordos homologados"
+    ]
+   ],
+   "nota": "A parte trata também de <i>dispute boards</i> e da mediação no TCU.",
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Apresentação (p. 4 do PDF)."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Meus capítulos",
+   "titulo": "Concorrência, esportes e consenso",
+   "lista": [
+    [
+     "1",
+     "A arbitragem como remédio em disputas concorrenciais, a partir dos precedentes do Cade (com Vitor Veloso)"
+    ],
+    [
+     "2",
+     "Antitruste, esportes, fusões e aquisições (com Arthur Romano Arcuri)"
+    ],
+    [
+     "3",
+     "Arbitragem desportiva e direito da concorrência (com Arthur Romano Arcuri)"
+    ],
+    [
+     "4",
+     "O que dizem os acordos e os não acordos na SecexConsenso? (com Maria Augusta Viegas)"
+    ]
+   ],
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Sumário."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Por que importa",
+   "titulo": "Um novo modelo de gestão de conflitos",
+   "citacao": "a consolidação da SecexConsenso e a adoção de dispute boards representam a emergência de um novo modelo de gestão de conflitos na Administração Pública, orientado pela eficiência, pela segurança jurídica e pela redução da litigiosidade",
+   "ref": "Estudos em arbitragem privada e pública..., UnB, 2026, Apresentação (p. 4 do PDF)."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; ROST, Maria Augusta; ARCURI, Arthur Romano; VELOSO, Vitor (org.). <i>Estudos em arbitragem privada e pública, consensualidade e soluções alternativas de conflitos na administração pública</i>. Brasília: Universidade de Brasília, Faculdade de Direito, 2026."
+  }
+ ],
+ "paleta": "marinho"
+}

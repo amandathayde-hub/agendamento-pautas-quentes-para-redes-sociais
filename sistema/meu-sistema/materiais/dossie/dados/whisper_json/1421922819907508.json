@@ -1,0 +1,137 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.99,
+ "duracao": 73.9,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Os Estados Unidos, reguladores do setor financeiro ainda não criaram uma regra específica para dizer quais registros"
+  },
+  {
+   "ini": 4.3,
+   "fim": 7.9,
+   "texto": "uma empresa precisa guardar quando ela usa inteligência artificial e uma atividade regulada."
+  },
+  {
+   "ini": 7.9,
+   "fim": 11.2,
+   "texto": "Só que na ausência dessa regra não significa que não tem regra jurídica aplicada."
+  },
+  {
+   "ini": 11.2,
+   "fim": 14.3,
+   "texto": "As obrigações já existem para a Supervisão, Comunicação Com Cliente, Conflito de Interesse,"
+  },
+  {
+   "ini": 14.3,
+   "fim": 18.8,
+   "texto": "Diverto do Ciário, que continuam valendo, independentemente de terem sido criadas por"
+  },
+  {
+   "ini": 18.8,
+   "fim": 20.2,
+   "texto": "um humano ou um sistema de IA."
+  },
+  {
+   "ini": 20.2,
+   "fim": 23.1,
+   "texto": "A fiscalização já começou mesmo sem essa nova regra."
+  },
+  {
+   "ini": 23.1,
+   "fim": 27.7,
+   "texto": "Então já existem casos de empresa punida por exagerar sua capacidade real da IAC usava,"
+  },
+  {
+   "ini": 27.7,
+   "fim": 31.4,
+   "texto": "que até gerou um nome, de AIWASCHING."
+  },
+  {
+   "ini": 31.4,
+   "fim": 35.0,
+   "texto": "E casos de falha de processo automatizado, de verificação de identidade dentro de um programa"
+  },
+  {
+   "ini": 35.0,
+   "fim": 36.4,
+   "texto": "de prevenção e lavagem de dinheiro."
+  },
+  {
+   "ini": 36.4,
+   "fim": 39.4,
+   "texto": "Então a postura que se formou entre reguladores é na prática de mostrar o trabalho que foi"
+  },
+  {
+   "ini": 39.4,
+   "fim": 40.4,
+   "texto": "realizado."
+  },
+  {
+   "ini": 40.4,
+   "fim": 42.8,
+   "texto": "Ou seja, eles querem saber quem aprovou o uso da ferramenta, quais os dados que a"
+  },
+  {
+   "ini": 42.8,
+   "fim": 46.0,
+   "texto": "ferramenta acessa, o resultado, se o resultado é facilitado, o momento em que o humano"
+  },
+  {
+   "ini": 46.0,
+   "fim": 47.8,
+   "texto": "continua responsável pela decisão final."
+  },
+  {
+   "ini": 47.8,
+   "fim": 50.9,
+   "texto": "Isso cria um problema de registro, porque não existe hoje uma exigência oficial,"
+  },
+  {
+   "ini": 50.9,
+   "fim": 54.2,
+   "texto": "dizendo quanto tempo a empresa precisa guardar esse histórico operacional."
+  },
+  {
+   "ini": 54.2,
+   "fim": 57.5,
+   "texto": "Então fica aqui um recado prático, de que comunicação, recomendação, material"
+  },
+  {
+   "ini": 57.5,
+   "fim": 61.1,
+   "texto": "de marketing gerado por AIWASCHING deve seguir o mesmo prazo de guarda que seguiria se ele"
+  },
+  {
+   "ini": 61.1,
+   "fim": 62.5,
+   "texto": "tivesse produzido por outra pessoa."
+  },
+  {
+   "ini": 62.5,
+   "fim": 65.2,
+   "texto": "O time de compliance precisa participar do desenho desse sistema de AIWASCHING desde o início"
+  },
+  {
+   "ini": 65.2,
+   "fim": 67.8,
+   "texto": "pra não entrar só depois que a ferramenta já está em produção."
+  },
+  {
+   "ini": 67.8,
+   "fim": 70.0,
+   "texto": "Se você é advogado de estudar de profissional então é que é continuar acompanhando"
+  },
+  {
+   "ini": 70.0,
+   "fim": 73.0,
+   "texto": "temas de compliance de regulação de AIWASCHING, continua aqui me seguindo para acompanhar"
+  },
+  {
+   "ini": 73.0,
+   "fim": 73.8,
+   "texto": "os conteúdos já."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "area": "EMPRESARIAL E DISPUTAS",
+ "num": "#019",
+ "cta_ler": "Leia a íntegra no ConJur. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · ConJur",
+  "rotulo": "Título do artigo",
+  "titulo": "Cláusula de não concorrência: interfaces entre antitruste e Direito do Trabalho no Brasil e EUA",
+  "linha": "Athayde, Prata e Cúrcio · ConJur, 14 fev. 2024",
+  "logo": "capas/conjur.png",
+  "fs_titulo": 23,
+  "recorte": {
+   "secao": "Opinião · Concorrencial",
+   "sub": "",
+   "linha": "14/02/2024",
+   "logo_h": 70,
+   "fs": 32
+  },
+  "fundo": "rosa"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Não concorrência: a mesma régua para quem vende a empresa e para o empregado?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O conceito",
+   "titulo": "Uma cláusula, dois contextos",
+   "corpo": "A cláusula de não concorrência (<i>non-compete</i>) impede que um indivíduo ou uma empresa concorra com outra por certo período, escopo e local. Ela aparece em contratos empresariais e em contratos de trabalho. No ConJur, com Manuela Mendes Prata e André Peyneau Cúrcio, comparamos os dois contextos no Brasil e nos EUA.",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Contratos empresariais",
+   "titulo": "Os três limites do Cade",
+   "corpo": "O art. 1.147 do Código Civil já impede o alienante do estabelecimento de concorrer por cinco anos. Para o Cade, a cláusula deve ter:",
+   "lista": [
+    [
+     "1",
+     "<b>Escopo</b>: só os mercados em que o alienante atuava"
+    ],
+    [
+     "2",
+     "<b>Geografia</b>: só a área de atuação do alienante"
+    ],
+    [
+     "3",
+     "<b>Tempo</b>: em regra, até cinco anos (em <i>joint ventures</i>, contados do fim da JV)"
+    ]
+   ],
+   "nota": "Há exceções: dez anos no setor petroquímico (1998) e dois anos no hospitalar.",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Contratos de trabalho",
+   "titulo": "Depois do vínculo, com requisitos",
+   "corpo": "A doutrina e a jurisprudência admitem a cláusula após o fim da relação de emprego, mesmo sem previsão legal expressa, desde que haja legítimo interesse, delimitação material, razoabilidade temporal, compensação adequada e delimitação territorial. O mais seguro é incluí-la desde o início do contrato.",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "tese",
+   "rot": "E o Cade?",
+   "titulo": "Sem precedente específico",
+   "citacao": "o Cade não possui precedentes específicos no que se refere aos efeitos das cláusulas de não concorrência envolvendo contratos com trabalhadores",
+   "nota": "Há precedentes sobre <i>non-solicitation</i>, cujo escopo é diferente.",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Nos EUA",
+   "titulo": "A proposta da FTC",
+   "nums": [
+    [
+     "30 mi",
+     "trabalhadores com <i>non-compete</i>, cerca de 20% do total, segundo a FTC"
+    ],
+    [
+     "26.813",
+     "comentários na consulta pública, até 20/4/2023"
+    ],
+    [
+     "US$ 300 bi",
+     "de ganhos anuais previstos para os empregados"
+    ],
+    [
+     "US$ 148 bi",
+     "de economia anual em custos de saúde para os consumidores"
+    ]
+   ],
+   "alerta": "Na época do artigo (fev. 2024), a regra da FTC era uma proposta.",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "Cautela com o transplante",
+   "citacao": "Proibir uma cláusula contratual que possui racionalidade econômica, objetivo legítimo e razoabilidade pode impactar negativamente o desenvolvimento dos negócios no Brasil e representar um transplante açodado de discussões estrangeiras, cujos efeitos ainda são ambíguos",
+   "ref": "ATHAYDE; PRATA; CÚRCIO, ConJur, 2024."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; PRATA, Manuela Mendes; CÚRCIO, André Peyneau. Cláusula de não concorrência: interfaces entre antitruste e Direito do Trabalho no Brasil e EUA. <i>Consultor Jurídico (ConJur)</i>, 14 fev. 2024."
+  }
+ ],
+ "paleta": "grafite"
+}

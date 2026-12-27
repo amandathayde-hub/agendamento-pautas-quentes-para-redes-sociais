@@ -1,0 +1,37 @@
+{
+ "audio": "/home/user/sistema/dossie/entressafra/novos/ep258.mp3",
+ "transcricao": "/home/user/sistema/dossie/entressafra/novos/ep258_full.json",
+ "shorts": [
+  {
+   "saida": "/home/user/sistema/dossie/entressafra/novos/ep258_compliance-penal.mp4",
+   "trechos": [
+    [
+     1065.8,
+     1107.9
+    ],
+    [
+     1160.85,
+     1186.15
+    ]
+   ],
+   "titulo": "Compliance deveria reduzir a punição penal da empresa?",
+   "subtitulo": "Episódio #258 com Julia Flores Schütt: compliance e a privatização da tutela penal",
+   "rodape": "Episódio #258 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "juristicamente": "juridicamente"
+   },
+   "correcoes_pontuais": [
+    [
+     1160.9,
+     "se",
+     "Se"
+    ],
+    [
+     1065.86,
+     "como",
+     "Como"
+    ]
+   ]
+  }
+ ]
+}

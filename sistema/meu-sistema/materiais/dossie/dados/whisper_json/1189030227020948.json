@@ -1,0 +1,322 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.98,
+ "duracao": 163.4,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.0,
+   "texto": "O Brasil está regulamentando as salvaguardas bilaterais, que são um procedimento que pode"
+  },
+  {
+   "ini": 4.0,
+   "fim": 8.0,
+   "texto": "suspender temporariamente benefícios tarifários concedidos em acordos comerciais, inclusive,"
+  },
+  {
+   "ini": 8.0,
+   "fim": 11.0,
+   "texto": "por exemplo, no acordo o Mercosul, União Europeia, recentemente recompluído."
+  },
+  {
+   "ini": 11.0,
+   "fim": 14.0,
+   "texto": "Eu sou Amanda Athayde, professora, advogada e parecerista e vou contar pra vocês que a"
+  },
+  {
+   "ini": 14.0,
+   "fim": 17.4,
+   "texto": "SECEX, Secretaria de Comércio Exterior do MEDIC, abriu consulta pública sobre uma"
+  },
+  {
+   "ini": 17.4,
+   "fim": 21.9,
+   "texto": "minuto de portaria com quase 160 artigos pra regulamentar as salvaguardas bilaterais."
+  },
+  {
+   "ini": 21.9,
+   "fim": 27.0,
+   "texto": "E a consulta vai até 3 de dezembro de 2026 e você pode opinar sobre o que entende"
+  },
+  {
+   "ini": 27.0,
+   "fim": 28.0,
+   "texto": "que pode melhorar."
+  },
+  {
+   "ini": 28.0,
+   "fim": 30.0,
+   "texto": "Então vamos lá, o que é uma salvaguarda bilateral?"
+  },
+  {
+   "ini": 30.0,
+   "fim": 33.4,
+   "texto": "Imagina que o Brasil se lembra um acordo e reduz uma tarifa de importação de um produto"
+  },
+  {
+   "ini": 33.4,
+   "fim": 35.7,
+   "texto": "vindo de um determinado parceiro comercial."
+  },
+  {
+   "ini": 35.7,
+   "fim": 38.8,
+   "texto": "As importações crescem, mas crescem tanto que passam a causar uma ameaça, a causar"
+  },
+  {
+   "ini": 38.8,
+   "fim": 41.0,
+   "texto": "pra juízo grave a indústria aqui no Brasil."
+  },
+  {
+   "ini": 41.0,
+   "fim": 44.0,
+   "texto": "Então uma salvaguarda bilateral funciona como uma válvula de escape de segurança do próprio"
+  },
+  {
+   "ini": 44.0,
+   "fim": 45.0,
+   "texto": "acordo."
+  },
+  {
+   "ini": 45.0,
+   "fim": 47.4,
+   "texto": "Ela permite temporariamente, nas condições negociadas, suspender ou reduzir uma preferência"
+  },
+  {
+   "ini": 47.4,
+   "fim": 50.7,
+   "texto": "tarifar, estabelecer cotas ou adotar uma outra medida prevista nesse acordo"
+  },
+  {
+   "ini": 50.7,
+   "fim": 51.7,
+   "texto": "comercial."
+  },
+  {
+   "ini": 51.7,
+   "fim": 52.9,
+   "texto": "Isso é diferente de antidampe."
+  },
+  {
+   "ini": 52.9,
+   "fim": 55.7,
+   "texto": "Em antidampe a gente investiga se o produto estrangeiro está sendo exportado a um preço"
+  },
+  {
+   "ini": 55.7,
+   "fim": 57.9,
+   "texto": "de dampe, a baixo do valor normal."
+  },
+  {
+   "ini": 57.9,
+   "fim": 59.3,
+   "texto": "E que causa dano aqui no Brasil."
+  },
+  {
+   "ini": 59.3,
+   "fim": 61.9,
+   "texto": "A salvaguarda bilateral não é necessária provar uma prática de israel."
+  },
+  {
+   "ini": 61.9,
+   "fim": 63.6,
+   "texto": "Não precisa ter dampe."
+  },
+  {
+   "ini": 63.6,
+   "fim": 67.8,
+   "texto": "O que a gente tem, efetivamente, é um aumento dessas importações a partir da própria"
+  },
+  {
+   "ini": 67.8,
+   "fim": 69.8,
+   "texto": "liberalização comercial daquele acordo."
+  },
+  {
+   "ini": 69.8,
+   "fim": 72.4,
+   "texto": "O decreto 12.866 já criou as regras de águia."
+  },
+  {
+   "ini": 72.4,
+   "fim": 74.8,
+   "texto": "Essa minuta agora detalha como o instrumento funcionará."
+  },
+  {
+   "ini": 74.8,
+   "fim": 78.0,
+   "texto": "Então essa portaria cria então uma fase de prepleito em que a indústria pode discutir"
+  },
+  {
+   "ini": 78.0,
+   "fim": 81.1,
+   "texto": "que as tuas metodológicas com o Departamento de Defesa Comercial, o DECOM, antes de"
+  },
+  {
+   "ini": 81.1,
+   "fim": 82.1,
+   "texto": "protocolar a pedeção."
+  },
+  {
+   "ini": 82.1,
+   "fim": 84.6,
+   "texto": "Depois tem que apresentar dados sobre o produto, o NCEM, a produção, vendas"
+  },
+  {
+   "ini": 84.6,
+   "fim": 87.5,
+   "texto": "importação, preços, participação de mercados, indicadores, financeiros,"
+  },
+  {
+   "ini": 87.5,
+   "fim": 88.5,
+   "texto": "econômicos."
+  },
+  {
+   "ini": 88.5,
+   "fim": 90.4,
+   "texto": "Então é uma minuta de defesa comercial tradicional."
+  },
+  {
+   "ini": 90.4,
+   "fim": 93.7,
+   "texto": "Então não basta, claro, dizer que as importações aumentarem para fazer juz, né?"
+  },
+  {
+   "ini": 93.7,
+   "fim": 95.2,
+   "texto": "É uma investigação de salvaguarda bilateral."
+  },
+  {
+   "ini": 95.2,
+   "fim": 98.8,
+   "texto": "É necessário demonstrar, de fato, esse aumento relevante para a juízo grave e essa ameaça"
+  },
+  {
+   "ini": 98.8,
+   "fim": 99.9,
+   "texto": "para a juízo grave."
+  },
+  {
+   "ini": 99.9,
+   "fim": 103.9,
+   "texto": "E quando exigido pelo acordo, o nexo causal que já é comum em defesa comercial."
+  },
+  {
+   "ini": 103.9,
+   "fim": 106.4,
+   "texto": "A minuta também disciplina a participação das partes interessadas,"
+  },
+  {
+   "ini": 106.4,
+   "fim": 110.0,
+   "texto": "questionários, audiências, verificações louco, confidencialidade, medidas professores,"
+  },
+  {
+   "ini": 110.0,
+   "fim": 112.6,
+   "texto": "medidas definitivas, revisão para a prorrogação e até mesmo"
+  },
+  {
+   "ini": 112.6,
+   "fim": 113.6,
+   "texto": "a antirreconvenção."
+  },
+  {
+   "ini": 113.6,
+   "fim": 115.2,
+   "texto": "Então o que é antirreconvenção?"
+  },
+  {
+   "ini": 115.2,
+   "fim": 117.8,
+   "texto": "O mecanismo que visa impedir que a medida seja contornada artificialmente."
+  },
+  {
+   "ini": 117.8,
+   "fim": 120.7,
+   "texto": "Por exemplo, com pequenas alterações no produto, montagem no Brasil a partir de partes"
+  },
+  {
+   "ini": 120.7,
+   "fim": 123.1,
+   "texto": "importadas ou uso de terceiro país."
+  },
+  {
+   "ini": 123.1,
+   "fim": 126.6,
+   "texto": "Então isso importa muito, porque o próprio medir que afirma que essas regras serão aplicáveis"
+  },
+  {
+   "ini": 126.6,
+   "fim": 127.6,
+   "texto": "aos acordos em vigor."
+  },
+  {
+   "ini": 127.6,
+   "fim": 128.6,
+   "texto": "Citando expressamente, né?"
+  },
+  {
+   "ini": 128.6,
+   "fim": 132.6,
+   "texto": "Então o acordo Mercoson Europeia com EFT, outros futuros acordos que venham a ser celebrados."
+  },
+  {
+   "ini": 132.6,
+   "fim": 135.8,
+   "texto": "Então na prática a gente está definindo uma das principais válvulas de S.C.A.P."
+  },
+  {
+   "ini": 135.8,
+   "fim": 139.2,
+   "texto": "que assegura a abertura comercial brasileira por meio de acordos bilaterais de comércio"
+  },
+  {
+   "ini": 139.2,
+   "fim": 140.2,
+   "texto": "pode implementar."
+  },
+  {
+   "ini": 140.2,
+   "fim": 143.0,
+   "texto": "Um de um lado os acordos reduzem tarifas e ampliam essa concorrência, mas por"
+  },
+  {
+   "ini": 143.0,
+   "fim": 146.3,
+   "texto": "outro lado a salvaguarda bilateral cria uma proteção temporária quando necessário,"
+  },
+  {
+   "ini": 146.3,
+   "fim": 149.1,
+   "texto": "quando essa abertura provoca um choque grave de importações."
+  },
+  {
+   "ini": 149.1,
+   "fim": 152.4,
+   "texto": "A consulta pública então vai até 3 de dezembro para indústria, importadores, exportadores,"
+  },
+  {
+   "ini": 152.4,
+   "fim": 155.8,
+   "texto": "associações e esse é o momento de discutir critérios para as garantias processuais."
+  },
+  {
+   "ini": 155.8,
+   "fim": 159.4,
+   "texto": "Então se você quer continuar acompanhando diretamente conteúdos que impactam o mercado,"
+  },
+  {
+   "ini": 159.4,
+   "fim": 162.2,
+   "texto": "comece o nacional, o defesa comercial, o político tarifário, continua seguindo para acompanhar"
+  },
+  {
+   "ini": 162.2,
+   "fim": 162.9,
+   "texto": "os conteúdos diários."
+  }
+ ]
+}

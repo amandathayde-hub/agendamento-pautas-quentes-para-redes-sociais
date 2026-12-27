@@ -1,0 +1,126 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#030",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+ "obra": {
+  "tipo": "Livro organizado",
+  "titulo": "Estudos em Consensualismo e Acordos com o Poder Público",
+  "linha": "Org. Athayde, Ros e Monferrari · Amanuense, 2025",
+  "capa": "capas/estudos_consensualismo_2025.png",
+  "capa_w": 340,
+  "fs_titulo": 23,
+  "fundo": "branco",
+  "fs_h1": 50,
+  "rotulo": "Título do livro"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Leniência, ANPP, TCC, bets: os acordos com o poder público em um só livro"
+  },
+  {
+   "tipo": "tese",
+   "rot": "O livro",
+   "titulo": "Da sala de aula da UnB ao livro",
+   "citacao": "resultado do esforço coletivo de exímios pesquisadores que cursaram a disciplina que ofertei no Programa de Pós-Graduação na Universidade de Brasília (UnB), em 2024.1",
+   "corpo": "Organizei o livro com Luiz Ros e Camila Monferrari, monitores da disciplina.",
+   "ref": "Estudos em Consensualismo e Acordos com o Poder Público, Amanuense, 2025, Apresentação, p. 9."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O objetivo",
+   "titulo": "Uma análise abrangente e crítica",
+   "citacao": "oferecer uma análise abrangente, crítica e atualizada sobre os instrumentos consensuais no âmbito do Poder Público",
+   "ref": "Estudos em Consensualismo..., 2025, Apresentação, p. 9."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Os temas",
+   "titulo": "Do Cade às bets",
+   "lista": [
+    [
+     "1",
+     "Temas gerais e leniência anticorrupção (CGU e AGU), com interfaces com TCU, Receita e Carf"
+    ],
+    [
+     "2",
+     "<i>Whistleblowing</i>, SecexConsenso no TCU e leniência do Ministério Público"
+    ],
+    [
+     "3",
+     "Leniência e TCC no Cade; APS e termo de compromisso no BC e na CVM"
+    ],
+    [
+     "4",
+     "ANPP, ANPC, colaboração premiada e termo de compromisso nas bets"
+    ]
+   ],
+   "ref": "Estudos em Consensualismo..., 2025, Sumário e Apresentação, p. 9-12."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Meu capítulo de abertura",
+   "titulo": "Acordos dúplices e singulares",
+   "diagrama": "duas",
+   "col1": [
+    "Natureza dúplice",
+    [
+     "Colaboração do investigado e alavancagem investigativa",
+     "E encerramento ou suspensão do processo",
+     "Ex.: leniências, APS, colaboração premiada"
+    ]
+   ],
+   "col2": [
+    "Natureza singular",
+    [
+     "Só o encerramento, a suspensão ou o não ajuizamento",
+     "Em regra, sem exigir colaboração",
+     "Ex.: TC, TAC, TCC, ANPC, ANPP"
+    ]
+   ],
+   "ref": "ATHAYDE, Evolução histórica normativa dos acordos com o poder público no Brasil, in Estudos em Consensualismo..., 2025, p. 17-21."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Duas ondas",
+   "titulo": "O que os dados mostram",
+   "linha_tempo": [
+    [
+     "até 2011",
+     "relativa estabilidade das normas"
+    ],
+    [
+     "2013-2016",
+     "1ª onda: acordos dúplices"
+    ],
+    [
+     "2017-2021",
+     "2ª onda: acordos singulares"
+    ]
+   ],
+   "nota": "O capítulo mapeia as normas sobre acordos com o poder público publicadas entre 1987 e 2025.",
+   "ref": "ATHAYDE, in Estudos em Consensualismo..., 2025, Resumo, p. 17."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Meus outros capítulos",
+   "titulo": "<i>Whistleblowing</i> e bets",
+   "lista": [
+    [
+     "1",
+     "<i>Whistleblowing</i>: como surgiu, as melhores práticas, aspectos polêmicos e perspectivas regulatórias no Brasil (com Lucas Santos de Sousa)"
+    ],
+    [
+     "2",
+     "Termo de compromisso na lei das bets (com André Santa Ritta e Lucas Santos de Sousa)"
+    ]
+   ],
+   "ref": "Estudos em Consensualismo..., 2025, Sumário (p. 261 e 553)."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; ROS, Luiz; MONFERRARI, Camila (org.). <i>Estudos em Consensualismo e Acordos com o Poder Público</i>. 1. ed. São Paulo: Amanuense, 2025."
+  }
+ ],
+ "paleta": "vinho"
+}

@@ -1,0 +1,582 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.96,
+ "duracao": 422.7,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.4,
+   "texto": "A gente estava aqui estudando um caso recente que foi muito divulgado esses dias, que é basicamente"
+  },
+  {
+   "ini": 6.4,
+   "fim": 11.5,
+   "texto": "a American Airlines comprando 8% de participação societária da Azul."
+  },
+  {
+   "ini": 11.5,
+   "fim": 16.0,
+   "texto": "Isso pode parecer inicialmente apenas uma operação societária, apenas, mas esse caso é super"
+  },
+  {
+   "ini": 16.0,
+   "fim": 19.3,
+   "texto": "interessante, o que ele envolve, bônus de inscrição, Chapter 11, que é a recuperação"
+  },
+  {
+   "ini": 19.3,
+   "fim": 20.8,
+   "texto": "judicial nos Estados Unidos."
+  },
+  {
+   "ini": 20.8,
+   "fim": 26.3,
+   "texto": "Os slots que são essas autorizações para os voos em rotas internacionais, trocas de"
+  },
+  {
+   "ini": 26.3,
+   "fim": 30.1,
+   "texto": "informações concorrencialmente sensíveis entre concorrentes, a notificação ao CADE, o"
+  },
+  {
+   "ini": 30.1,
+   "fim": 35.1,
+   "texto": "acordo que foi a uma legada ao CADE, obrigações de compliance, os impactos que isso pode ter"
+  },
+  {
+   "ini": 35.1,
+   "fim": 38.8,
+   "texto": "na gente enquanto consumidor, enquanto passageiro, que compra uma passagem a ele."
+  },
+  {
+   "ini": 38.8,
+   "fim": 41.8,
+   "texto": "Então vou fazer aqui um vídeo um pouquinho mais longa detalhado para vocês sobre esse"
+  },
+  {
+   "ini": 41.8,
+   "fim": 43.7,
+   "texto": "caso que impacta, acho que é a vida de todos nós."
+  },
+  {
+   "ini": 43.7,
+   "fim": 47.1,
+   "texto": "Eu sou a Amanda Athayde, professora da Universidade de Brasília, de Bogada,"
+  },
+  {
+   "ini": 47.1,
+   "fim": 52.2,
+   "texto": "atuante nas áreas de direito concorrencial, empresarial, comércio nacional e compliance,"
+  },
+  {
+   "ini": 52.2,
+   "fim": 54.2,
+   "texto": "e vou comentar esse caso aqui recente com vocês."
+  },
+  {
+   "ini": 54.2,
+   "fim": 55.2,
+   "texto": "Então vamos lá."
+  },
+  {
+   "ini": 55.2,
+   "fim": 56.2,
+   "texto": "O direito empresarial."
+  },
+  {
+   "ini": 56.2,
+   "fim": 60.6,
+   "texto": "A American Airlines investiu 100 milhões de dólares no contexto de uma reestruturação"
+  },
+  {
+   "ini": 60.6,
+   "fim": 65.2,
+   "texto": "financeira da Azul pelo Chapter 11, que é a RJ lá nos Estados Unidos."
+  },
+  {
+   "ini": 65.2,
+   "fim": 70.3,
+   "texto": "E a gente teve então o recebimento de um bônus de inscrição, que quando exercidos"
+  },
+  {
+   "ini": 70.3,
+   "fim": 74.6,
+   "texto": "conferiria um direito de subscrever ações, portanto correspondentes aproximadamente 8%"
+  },
+  {
+   "ini": 74.6,
+   "fim": 77.0,
+   "texto": "do capital social da companhia da Azul."
+  },
+  {
+   "ini": 77.0,
+   "fim": 78.6,
+   "texto": "Então o que é um bônus de inscrição?"
+  },
+  {
+   "ini": 78.6,
+   "fim": 79.6,
+   "texto": "Vamos lá."
+  },
+  {
+   "ini": 79.6,
+   "fim": 83.5,
+   "texto": "É basicamente um valor mobiliário que dá ao titular o direito de adquirir ações"
+  },
+  {
+   "ini": 83.5,
+   "fim": 86.8,
+   "texto": "da companhia futuramente nos termos que forem previamente definidos."
+  },
+  {
+   "ini": 86.8,
+   "fim": 90.7,
+   "texto": "Ele não é por si só a ação, ele é um direito de subscrevação."
+  },
+  {
+   "ini": 90.7,
+   "fim": 95.5,
+   "texto": "Eu brinco com meus alunos que é como se eu tivesse comprado o direito para ficar na"
+  },
+  {
+   "ini": 95.5,
+   "fim": 99.5,
+   "texto": "fila para comprar o ingresso do show da Taylor Swift."
+  },
+  {
+   "ini": 99.5,
+   "fim": 103.3,
+   "texto": "Então o show da Taylor Swift, entrar o ingresso da Taylor Swift é basicamente a aquisição"
+  },
+  {
+   "ini": 103.3,
+   "fim": 109.1,
+   "texto": "da ação, mas eu comprar minha posição na fila aqui com muitas aspas, para ir"
+  },
+  {
+   "ini": 109.1,
+   "fim": 112.2,
+   "texto": "pro show da Taylor Swift, poderia ser visto aqui de uma alegoria como bônus de"
+  },
+  {
+   "ini": 112.2,
+   "fim": 113.2,
+   "texto": "subscrição."
+  },
+  {
+   "ini": 113.2,
+   "fim": 122.7,
+   "texto": "E aí, no caso da Azul, o instrumento foi basicamente um instrumento para viabilizar essa"
+  },
+  {
+   "ini": 122.7,
+   "fim": 127.6,
+   "texto": "recapitalização, essa necessidade de aporte de investimentos e a própria Azul informou"
+  },
+  {
+   "ini": 127.6,
+   "fim": 131.2,
+   "texto": "a mercado essa emissão de bônus de subscrição no âmbito do Chapter 11."
+  },
+  {
+   "ini": 131.2,
+   "fim": 133.4,
+   "texto": "Só que essa é uma operação que é puramente financeira."
+  },
+  {
+   "ini": 133.4,
+   "fim": 137.3,
+   "texto": "A Mary Kanell-Linds também passou a ter um assento no Conselho de Administração"
+  },
+  {
+   "ini": 137.3,
+   "fim": 139.9,
+   "texto": "e um assento no Comitê Estratégico da Azul."
+  },
+  {
+   "ini": 139.9,
+   "fim": 147.8,
+   "texto": "E não tinha poder de veto para as decisões, mas teria acesso a esses órgãos em que a circulação"
+  },
+  {
+   "ini": 147.8,
+   "fim": 149.3,
+   "texto": "de informações estratégicas."
+  },
+  {
+   "ini": 149.3,
+   "fim": 153.0,
+   "texto": "A gente passa para o segundo ponto, que é basicamente regulação e estrutura do mercado"
+  },
+  {
+   "ini": 153.0,
+   "fim": 154.0,
+   "texto": "aéreo."
+  },
+  {
+   "ini": 154.0,
+   "fim": 159.8,
+   "texto": "Então, a aviação, como a gente sabe, é um mercado que a gente tem poucas empresas,"
+  },
+  {
+   "ini": 159.8,
+   "fim": 162.0,
+   "texto": "é um mercado concentrado e mais."
+  },
+  {
+   "ini": 162.0,
+   "fim": 166.6,
+   "texto": "Não é apenas concentrado, a gente tem uma questão que impacta muito na concorrência,"
+  },
+  {
+   "ini": 166.6,
+   "fim": 172.3,
+   "texto": "que é a existência das rotas que as companhias atuam, quais são os aeroportos que são utilizados,"
+  },
+  {
+   "ini": 172.3,
+   "fim": 177.1,
+   "texto": "qual é essa capacidade de entrada, de expansão para uma estrutura que é bastante escassa."
+  },
+  {
+   "ini": 177.1,
+   "fim": 181.3,
+   "texto": "E aí a gente tem, portanto, nessa operação uma análise que impacta sobretudo algumas"
+  },
+  {
+   "ini": 181.3,
+   "fim": 185.9,
+   "texto": "rotas como São Paulo, Miami, São Paulo, Orlando, Rio Miami e Rio Orlando."
+  },
+  {
+   "ini": 185.9,
+   "fim": 192.5,
+   "texto": "Inclusive considerando a diferença das rotas envolvendo, quais que foram, arulhos"
+  },
+  {
+   "ini": 192.5,
+   "fim": 193.5,
+   "texto": "e viracopos."
+  },
+  {
+   "ini": 193.5,
+   "fim": 195.8,
+   "texto": "Então, o que é que o aeroporto importa tanto?"
+  },
+  {
+   "ini": 196.4,
+   "fim": 201.6,
+   "texto": "É que em aeroportos coordenados os slot que são esses horários, que são autorizados"
+  },
+  {
+   "ini": 201.6,
+   "fim": 203.6,
+   "texto": "a entrar a partir dos recursos super escassos."
+  },
+  {
+   "ini": 203.6,
+   "fim": 208.5,
+   "texto": "Então, a ANAC acaba coordenando essa alocação dos slot justamente para compatibilizar essa"
+  },
+  {
+   "ini": 208.5,
+   "fim": 213.0,
+   "texto": "demanda das companhias com a capacidade da pista, com o pátio, com o terminal."
+  },
+  {
+   "ini": 213.0,
+   "fim": 215.7,
+   "texto": "Não dá para ter tanta gente no avião, senão a gente não consegue subir e descer."
+  },
+  {
+   "ini": 215.7,
+   "fim": 219.5,
+   "texto": "Então, quando a gente tem essa análise de concentração e aviação, a gente tem"
+  },
+  {
+   "ini": 219.5,
+   "fim": 222.6,
+   "texto": "que olhar não só essa participação de mercado, mas também o acesso à infraestrutura,"
+  },
+  {
+   "ini": 222.6,
+   "fim": 226.6,
+   "texto": "a possibilidade real de abertura de novas rotas, a capacidade dos concorrentes de expandir"
+  },
+  {
+   "ini": 226.6,
+   "fim": 227.6,
+   "texto": "a sua oferta."
+  },
+  {
+   "ini": 227.6,
+   "fim": 230.1,
+   "texto": "E aí entra um terceiro eixo, que é o direito concorrencial."
+  },
+  {
+   "ini": 230.1,
+   "fim": 234.3,
+   "texto": "Porque a gente tem uma análise no CARD dessa operação, então inicialmente a superintendência"
+  },
+  {
+   "ini": 234.3,
+   "fim": 237.1,
+   "texto": "geral, que é quem faz a análise inicial das operações."
+  },
+  {
+   "ini": 237.1,
+   "fim": 238.1,
+   "texto": "Entendeu?"
+  },
+  {
+   "ini": 238.1,
+   "fim": 243.4,
+   "texto": "Ali que a gente não teria um problema, a provou a operação sem restrições, mas o tribunal"
+  },
+  {
+   "ini": 243.4,
+   "fim": 247.9,
+   "texto": "acabou, sugeriu a aprovação sem restrições e o tribunal na sua análise entendeu"
+  },
+  {
+   "ini": 247.9,
+   "fim": 248.9,
+   "texto": "que tinha riscos."
+  },
+  {
+   "ini": 248.9,
+   "fim": 253.2,
+   "texto": "E aí esse é um termo concorrencial de efeitos coordenados dessas relações entre as duas empresas"
+  },
+  {
+   "ini": 253.2,
+   "fim": 254.2,
+   "texto": "American Airlines e AZU."
+  },
+  {
+   "ini": 254.2,
+   "fim": 255.2,
+   "texto": "Então, por que?"
+  },
+  {
+   "ini": 255.2,
+   "fim": 258.4,
+   "texto": "Porque a American Airlines, como a gente mencionou, ela teria não apenas interesses financeiras,"
+  },
+  {
+   "ini": 258.4,
+   "fim": 263.9,
+   "texto": "enquanto sósimas, ela teria participação nos órgãos, no Conselho de Administração,"
+  },
+  {
+   "ini": 263.9,
+   "fim": 266.0,
+   "texto": "em órgãos, portanto, da gestão."
+  },
+  {
+   "ini": 266.0,
+   "fim": 271.8,
+   "texto": "E a gente teria, portanto, a gente tem também um adicional que foi trazido nesse caso,"
+  },
+  {
+   "ini": 271.8,
+   "fim": 276.0,
+   "texto": "que é o fato de que a American Airlines, além de ter essa relação societária"
+  },
+  {
+   "ini": 276.0,
+   "fim": 280.8,
+   "texto": "com AZU, ela também tem uma relação comercial com a GOL, por meio dos co-tears."
+  },
+  {
+   "ini": 280.8,
+   "fim": 285.5,
+   "texto": "Então a gente teria uma rede de vínculos societários e comerciais entre as empresas que concorrem."
+  },
+  {
+   "ini": 285.5,
+   "fim": 291.6,
+   "texto": "E aí a preocupação pela ótica do Cádio ficou justamente com o acesso a informações"
+  },
+  {
+   "ini": 291.6,
+   "fim": 293.1,
+   "texto": "que sejam concorrencialmente sensíveis."
+  },
+  {
+   "ini": 293.1,
+   "fim": 299.8,
+   "texto": "Então, um representante, a Teoria do Dano, um representante sentado no Conselho de"
+  },
+  {
+   "ini": 299.8,
+   "fim": 304.1,
+   "texto": "Administração, ele poderia ter acesso a dados prospectivos sobre preço, capacidade,"
+  },
+  {
+   "ini": 304.1,
+   "fim": 309.0,
+   "texto": "frequência de voo, planejamento da malha, e essa informação poderia reduzir uma incerteza"
+  },
+  {
+   "ini": 309.0,
+   "fim": 312.9,
+   "texto": "estratégica do mercado que deveria presunir se que deve existir entre concorrentes."
+  },
+  {
+   "ini": 312.9,
+   "fim": 317.0,
+   "texto": "E aí vem um ponto interessante, que é o compliance aqui dessa operação."
+  },
+  {
+   "ini": 317.0,
+   "fim": 321.1,
+   "texto": "Então a operação foi aprovada essa semana pelo Cádio com a obrigação, portanto,"
+  },
+  {
+   "ini": 321.1,
+   "fim": 326.5,
+   "texto": "um acordo em controle de concentrações foi celebrado, um ACC, que criou barreiras"
+  },
+  {
+   "ini": 326.5,
+   "fim": 329.1,
+   "texto": "de compliance para essa informação circular."
+  },
+  {
+   "ini": 329.1,
+   "fim": 333.6,
+   "texto": "Então, quando forem discutidas em matérias sensíveis relacionadas às rotas da AZU,"
+  },
+  {
+   "ini": 333.6,
+   "fim": 338.7,
+   "texto": "que se sobrepõem, portanto, a rotas com a American, com a Gol, o representante da"
+  },
+  {
+   "ini": 338.7,
+   "fim": 342.2,
+   "texto": "American não poderá receber alguns materiais, participar da discussão, nem votar."
+  },
+  {
+   "ini": 342.2,
+   "fim": 346.1,
+   "texto": "Em alguns casos ele tem até que se retirar antes da reunião, e os documentos e os registros"
+  },
+  {
+   "ini": 346.1,
+   "fim": 349.8,
+   "texto": "devem ser preservados por 5 anos e poderão ser requisitados pelo Cádio."
+  },
+  {
+   "ini": 349.8,
+   "fim": 353.0,
+   "texto": "E aí a gente tem também outras obrigações que foram impostas nesse ACC."
+  },
+  {
+   "ini": 353.0,
+   "fim": 356.4,
+   "texto": "A American Airlines vai ter que notificar previamente o Cádio, determinadas aquisições"
+  },
+  {
+   "ini": 356.4,
+   "fim": 361.0,
+   "texto": "futuras de participação em companhias aéreas que operem entre Brasil e Estados Unidos,"
+  },
+  {
+   "ini": 361.0,
+   "fim": 365.4,
+   "texto": "como quando a operação não preenche os critérios de notificação obrigatória."
+  },
+  {
+   "ini": 365.4,
+   "fim": 369.8,
+   "texto": "Então, uma obrigação de notificação está sendo criada por meio desse acudo."
+  },
+  {
+   "ini": 369.8,
+   "fim": 373.9,
+   "texto": "A ZULA também tem que comunicar alterações em instrumentos societais que ampliem os direitos"
+  },
+  {
+   "ini": 373.9,
+   "fim": 377.8,
+   "texto": "políticos ou de influência da American nela e informar essas mudanças representadas"
+  },
+  {
+   "ini": 377.8,
+   "fim": 379.6,
+   "texto": "nos seus órgãos de governança."
+  },
+  {
+   "ini": 379.6,
+   "fim": 383.8,
+   "texto": "Então, aqui a gente vê que tem um arca-bolso de temas."
+  },
+  {
+   "ini": 383.8,
+   "fim": 388.1,
+   "texto": "Olha que interessante, um direito societário, a gente tem recuperação judicial, a gente"
+  },
+  {
+   "ini": 388.1,
+   "fim": 393.5,
+   "texto": "tem temas relacionados à aviação e regulação, portanto a gente tem tema concorrencial,"
+  },
+  {
+   "ini": 393.5,
+   "fim": 394.5,
+   "texto": "a gente tem compliance."
+  },
+  {
+   "ini": 394.5,
+   "fim": 399.1,
+   "texto": "Então, esse é um caso, esse vídeo aqui mais longo é justamente para mostrar o quanto"
+  },
+  {
+   "ini": 399.1,
+   "fim": 404.5,
+   "texto": "que o mundo é muito mais completo do que as meras caixinhas que a gente eventualmente"
+  },
+  {
+   "ini": 404.5,
+   "fim": 409.7,
+   "texto": "pode tentar ser instigado a selecionar, por isso que cada vez mais as respostas"
+  },
+  {
+   "ini": 409.7,
+   "fim": 414.6,
+   "texto": "estão justamente nessa análise combinada do direito empresarial, do direito mais"
+  },
+  {
+   "ini": 414.6,
+   "fim": 416.7,
+   "texto": "amplo aqui em todas as suas vertentes."
+  },
+  {
+   "ini": 416.7,
+   "fim": 417.7,
+   "texto": "Tá bom?"
+  },
+  {
+   "ini": 417.7,
+   "fim": 418.7,
+   "texto": "Acho que é isso."
+  },
+  {
+   "ini": 418.7,
+   "fim": 421.1,
+   "texto": "Espero que vocês tenham gostado desse conteúdo um pouco mais dentso, um pouco mais completo,"
+  },
+  {
+   "ini": 421.1,
+   "fim": 422.1,
+   "texto": "mas eu achei que valia a pena."
+  },
+  {
+   "ini": 422.1,
+   "fim": 422.6,
+   "texto": "Até mais."
+  }
+ ]
+}

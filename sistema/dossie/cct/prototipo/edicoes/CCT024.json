@@ -1,0 +1,126 @@
+{
+ "area": "EMPRESARIAL E DISPUTAS",
+ "num": "#024",
+ "cta_ler": "Leia a íntegra no ConJur. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · ConJur",
+  "rotulo": "Título do artigo",
+  "titulo": "Dispute boards na forma como o país lida com disputas contratuais",
+  "linha": "Athayde, Ruas e Rost · ConJur, 6 ago. 2024",
+  "logo": "capas/conjur.png",
+  "fs_titulo": 25,
+  "recorte": {
+   "secao": "Opinião · Arbitragem",
+   "sub": "",
+   "linha": "06/08/2024",
+   "logo_h": 70,
+   "fs": 34
+  },
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Dispute boards: uma disputa contratual precisa parar a obra?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O contexto",
+   "titulo": "Do consenso aos dispute boards",
+   "linha_tempo": [
+    [
+     "1987",
+     "Decreto 94.764: compromisso ambiental"
+    ],
+    [
+     "1990",
+     "Lei 8.078: ajuste de conduta na ação civil pública"
+    ],
+    [
+     "2018",
+     "LINDB, art. 26: acordos"
+    ],
+    [
+     "2021",
+     "Lei 14.133: comitê de disputas"
+    ]
+   ],
+   "corpo": "O consensualismo passa a ser visto como um poder-dever do administrador público. O artigo trata de uma vertente ainda mais nova: os <i>dispute boards</i> (DBs).",
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024, introdução e notas 1, 2, 4 e 8."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O que são",
+   "titulo": "Quando o comitê compensa",
+   "citacao": "Sua atuação é justificada sempre que os custos de transação para a sua instituição e manutenção forem menores do que o prejuízo decorrente da paralisação dos projetos",
+   "corpo": "Os DBs acompanham a execução de contratos complexos, de alto vulto e de longa duração. Em regra, têm três especialistas. Em projetos menores, pode haver um só membro.",
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024, seção “O que são os dispute boards?”."
+  },
+  {
+   "tipo": "texto",
+   "rot": "As diferenças",
+   "titulo": "Nem mediação, nem arbitragem",
+   "diagrama": "duas",
+   "col1": [
+    "Mediação",
+    [
+     "O DB pode usar técnicas de mediação",
+     "Mas não o método: reuniões privadas com uma parte, em regra, são vedadas aos membros"
+    ]
+   ],
+   "col2": [
+    "Arbitragem",
+    [
+     "A decisão do DB pode ser revista por árbitros ou juízes",
+     "Sentença arbitral e judicial fazem coisa julgada"
+    ]
+   ],
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A função",
+   "titulo": "A obra continua",
+   "citacao": "são instrumentos para que a execução do contrato seja preservada durante seu curso, sem interrupções de obras, com a resolução ágil de disputas, deixando para a arbitragem e/ou para o judiciário apenas questões residuais",
+   "corpo": "Mesmo que uma parte discorde da decisão do DB, a obra segue. O tema volta depois, em arbitragem ou no Judiciário, como perdas e danos.",
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Histórico e base legal",
+   "titulo": "De obras nos EUA à lei brasileira",
+   "nums": [
+    [
+     "Anos 1970",
+     "DBs começam a ser usados em grandes obras nos EUA"
+    ],
+    [
+     "US$ 10 mi",
+     "acima disso, o Banco Mundial passou a exigir DB nos contratos que financia (1995)"
+    ],
+    [
+     "2 leis",
+     "autorizam DBs no setor público: 14.133/2021 e 8.987/1995"
+    ],
+    [
+     "3%",
+     "pouco mais disso: decisões de DBs revertidas, segundo as estatísticas citadas"
+    ]
+   ],
+   "nota": "Parte dos gestores e controladores públicos ainda entende que o instituto precisa ser regulamentado antes de ser usado.",
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024, seção “Histórico e implementação e previsão legal”."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Considerações finais",
+   "titulo": "Uma evolução",
+   "citacao": "Em suma, os DBs representam uma evolução na forma como o Brasil lida com disputas contratuais, oferecendo um caminho promissor para a resolução de controvérsias de maneira eficiente e técnica",
+   "ref": "ATHAYDE, RUAS e ROST, ConJur, 6 ago. 2024, Considerações finais."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; RUAS, Cynthia; ROST, Maria Augusta. Dispute boards na forma como o país lida com disputas contratuais. <i>Consultor Jurídico (ConJur)</i>, 6 ago. 2024."
+  }
+ ],
+ "paleta": "oliva"
+}

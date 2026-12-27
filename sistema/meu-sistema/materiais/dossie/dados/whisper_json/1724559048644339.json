@@ -1,0 +1,482 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.99,
+ "duracao": 558.8,
+ "segmentos": [
+  {
+   "ini": 0.7,
+   "fim": 9.3,
+   "texto": "Vamos lá, eu recebi aqui um pedido para explicar um pouquinho mais de detalhes a operação entre a Paramount e a Warner Bros."
+  },
+  {
+   "ini": 9.3,
+   "fim": 16.9,
+   "texto": "Aqui então, tiveram uma operação bem grande com impactos no mundo todo e aqui no Brasil, então vou tentar trazer,"
+  },
+  {
+   "ini": 16.9,
+   "fim": 22.9,
+   "texto": "da mesma forma como eu tenho feito aí em outros vídeos um pouquinho mais longos, essa discussão, essa apresentação"
+  },
+  {
+   "ini": 22.9,
+   "fim": 30.6,
+   "texto": "dos temas sobre a WIT, de societário, regulatório, concorrencial, compliance, com que essas operações"
+  },
+  {
+   "ini": 30.6,
+   "fim": 35.8,
+   "texto": "multi-uridicionais podem acabar sendo analisadas. Então vamos lá, eu sou a Amanda Athayde, professora,"
+  },
+  {
+   "ini": 35.8,
+   "fim": 42.3,
+   "texto": "pareceria esteada e bogada e eu vou trazer aqui essa operação que praticamente é uma operação de"
+  },
+  {
+   "ini": 42.3,
+   "fim": 49.3,
+   "texto": "aproximadamente 110 bilhões de dólares e é considerado uma das grandes operações mundiais desse ano."
+  },
+  {
+   "ini": 49.3,
+   "fim": 53.7,
+   "texto": "Então vamos lá, primeiro passo aqui, entender essa operação pela ótica de direito empresarial e"
+  },
+  {
+   "ini": 53.7,
+   "fim": 62.5,
+   "texto": "societária. Então a Paramount ela adquiriu então 100% das ações da Warner Bros. É uma operação"
+  },
+  {
+   "ini": 62.5,
+   "fim": 69.6,
+   "texto": "então que foi classificada como operação de aquisição integral, então o adquirente compra"
+  },
+  {
+   "ini": 69.6,
+   "fim": 76.3,
+   "texto": "basicamente a totalidade da participação societária, então lembrando aí de capital social e as"
+  },
+  {
+   "ini": 76.3,
+   "fim": 82.0,
+   "texto": "ações daquele capital social de uma sociedade, então essa participação societária foi toda adquirida"
+  },
+  {
+   "ini": 82.0,
+   "fim": 90.7,
+   "texto": "portanto pela Paramount de modo que ela passa a ter esse controle exclusivo sobre essa outra"
+  },
+  {
+   "ini": 90.7,
+   "fim": 98.5,
+   "texto": "sociedade que é a Warner Bros. Então isso não significa que a Warner Bros. vai ser extinta"
+  },
+  {
+   "ini": 98.5,
+   "fim": 103.7,
+   "texto": "necessariamente, então a Warner passou a ser o que a gente chama de uma subsidiária integral"
+  },
+  {
+   "ini": 103.7,
+   "fim": 110.0,
+   "texto": "da nova controladora que é a Paramount. Então em termos societários a gente vai ter pessoas jurídicas"
+  },
+  {
+   "ini": 110.0,
+   "fim": 116.7,
+   "texto": "autônomas com patrimônios, com contratos, com direitos, com obrigações diferentes, mas a sociedade"
+  },
+  {
+   "ini": 116.7,
+   "fim": 123.7,
+   "texto": "de baixo ela tem apenas um acionista em cima que vai ter 100% do capital social. Então é diferente,"
+  },
+  {
+   "ini": 123.7,
+   "fim": 128.7,
+   "texto": "por exemplo, de um caso de uma incorporação em gente destrito em que a sociedade seria"
+  },
+  {
+   "ini": 128.7,
+   "fim": 135.2,
+   "texto": "absorvida pela outra sociedade e essa sociedade de baixo hoje ela eventualmente poderia deixar de"
+  },
+  {
+   "ini": 135.2,
+   "fim": 143.6,
+   "texto": "existir. Então acho que esse é o ponto interessante sobre concorrenciar o societário aqui, a gente tem"
+  },
+  {
+   "ini": 143.6,
+   "fim": 149.7,
+   "texto": "um ponto interessante também sobre regulação. Então esse negócio ele envolve não só estúdios"
+  },
+  {
+   "ini": 149.7,
+   "fim": 156.4,
+   "texto": "de cinema, né? Para a Mount Warner elas atuam em TV aberta, TV por assinatura, streaming,"
+  },
+  {
+   "ini": 156.4,
+   "fim": 163.2,
+   "texto": "jornalismo, produção audiovisual, distribuição cinematográfica, esportes, publicidades,"
+  },
+  {
+   "ini": 163.2,
+   "fim": 169.6,
+   "texto": "jogos e exploração de IPI. Então nos Estados Unidos, por exemplo, essa operação foi levada"
+  },
+  {
+   "ini": 169.6,
+   "fim": 176.4,
+   "texto": "para o FCC que autoridade regulatória de comunicação e análise incluiu questões de"
+  },
+  {
+   "ini": 176.4,
+   "fim": 182.0,
+   "texto": "propriedade estrangeira, influência sobre empresas de mídia, né? E autorização lá no âmbito"
+  },
+  {
+   "ini": 182.0,
+   "fim": 188.4,
+   "texto": "da FCC, acompanhada de algumas limitações para o exercício de poderes por investidores"
+  },
+  {
+   "ini": 188.4,
+   "fim": 194.5,
+   "texto": "e estrangeiros que tivessem direito de volta, influência, subgestão ou acesso a determinados"
+  },
+  {
+   "ini": 194.5,
+   "fim": 200.8,
+   "texto": "dados. Então ela foi, ela precisou superar determinados entraves ali, regulatórios relacionados"
+  },
+  {
+   "ini": 200.8,
+   "fim": 206.3,
+   "texto": "à mídia, telecom, segurança nacional, governança e proteção de dados. Então já passamos"
+  },
+  {
+   "ini": 206.4,
+   "fim": 211.9,
+   "texto": "com o empresarial, o societário, regulatório e agora a gente entra no concorrencial que é"
+  },
+  {
+   "ini": 211.9,
+   "fim": 216.4,
+   "texto": "super interessante, tá? Então lá nos Estados Unidos, por exemplo, inicialmente o Departamento"
+  },
+  {
+   "ini": 216.4,
+   "fim": 221.7,
+   "texto": "Justiço, DOJ fez uma investigação de 8 meses e avaliou basicamente 3 grandes"
+  },
+  {
+   "ini": 221.7,
+   "fim": 227.6,
+   "texto": "frentes dessa operação, o streaming por assinatura, a televisão e a produção e"
+  },
+  {
+   "ini": 227.6,
+   "fim": 232.6,
+   "texto": "distribuição cinematográfica. O streaming, o DOJ concluiu que a empresa combinada,"
+  },
+  {
+   "ini": 233.1,
+   "fim": 238.4,
+   "texto": "para a Multi Warner, poderia tornar-se uma concorrente mais forte diante de outras"
+  },
+  {
+   "ini": 238.4,
+   "fim": 244.8,
+   "texto": "plataformas já estabelecidas. Então, por exemplo, a Netflix também investigou uma"
+  },
+  {
+   "ini": 245.4,
+   "fim": 254.5,
+   "texto": "teoria do dano dessa integração vertical, de riscos verticais pós integração,"
+  },
+  {
+   "ini": 254.5,
+   "fim": 259.6,
+   "texto": "que seria se essas empresas para a Multi Warner elas poderiam juntas eventualmente deixar"
+  },
+  {
+   "ini": 259.6,
+   "fim": 265.0,
+   "texto": "de licenciar um conteúdo para plataformas concorrentes e manter, portanto, alguns"
+  },
+  {
+   "ini": 265.0,
+   "fim": 269.5,
+   "texto": "filmes e séries exclusivamente dentro dos seus próprios serviços. E a conclusão foi"
+  },
+  {
+   "ini": 269.5,
+   "fim": 273.9,
+   "texto": "que as evidências elas não indicavam uma probabilidade suficiente de fechamento"
+  },
+  {
+   "ini": 273.9,
+   "fim": 278.4,
+   "texto": "de mercado decorrente dessa possível prática de restrição vertical."
+  },
+  {
+   "ini": 280.4,
+   "fim": 284.5,
+   "texto": "Agora, tem uma peculiaridade, porque nos Estados Unidos a gente também tem"
+  },
+  {
+   "ini": 284.5,
+   "fim": 289.9,
+   "texto": "uma processo judicial que trata dessas questões de concorrência. Então,"
+  },
+  {
+   "ini": 290.6,
+   "fim": 296.4,
+   "texto": "uma coalizão de 12 estados questionou judicialmente essa operação e levantou"
+  },
+  {
+   "ini": 297.2,
+   "fim": 302.1,
+   "texto": "preocupações sobre redução de preço, redução de produção, preços, negociação"
+  },
+  {
+   "ini": 302.1,
+   "fim": 306.7,
+   "texto": "com distribuidores e impacto nos trabalhadores que são contratados pela Paramount e a Warner."
+  },
+  {
+   "ini": 306.7,
+   "fim": 310.1,
+   "texto": "E aí foi celebrado, então, um acordo para encerrar essa disputa que criou uma"
+  },
+  {
+   "ini": 310.1,
+   "fim": 316.4,
+   "texto": "obrigação de número mínimo de filmes lançados anualmente, aumento de investimentos"
+  },
+  {
+   "ini": 316.4,
+   "fim": 322.7,
+   "texto": "em produção doméstico, regras sobre negociação de canais, proteção à independência editorial"
+  },
+  {
+   "ini": 322.7,
+   "fim": 330.0,
+   "texto": "da CNN e da CBS e outros compromissos trabalhistas. Esse comprimento vai ser acompanhado"
+  },
+  {
+   "ini": 330.0,
+   "fim": 336.1,
+   "texto": "por um trustee independente, um monitor de compliance e um comitê formado por cinco estados."
+  },
+  {
+   "ini": 337.1,
+   "fim": 342.3,
+   "texto": "Agora vamos comparar esse tema do DOJ com a União Europeia, antes de chegar aqui no Brasil."
+  },
+  {
+   "ini": 342.3,
+   "fim": 348.4,
+   "texto": "Então, a Comissão Europeia chegou a uma conclusão de que ela analisou toda a cadeia audiovisual,"
+  },
+  {
+   "ini": 348.4,
+   "fim": 353.4,
+   "texto": "então, partindo ali de produção cinematográfica, distribuição de filmes,"
+  },
+  {
+   "ini": 353.4,
+   "fim": 357.6,
+   "texto": "produção, licenciamento de conteúdo audiovisual, fornecimento de atacadista"
+  },
+  {
+   "ini": 357.6,
+   "fim": 362.4,
+   "texto": "de canais de TV e serviços audiovisuais ao consumidor. E na parte de produção de filmes,"
+  },
+  {
+   "ini": 362.4,
+   "fim": 367.1,
+   "texto": "a Comissão Europeia entendeu que tinha outros concorrentes super relevantes, então, como Disney,"
+  },
+  {
+   "ini": 367.1,
+   "fim": 375.0,
+   "texto": "Universal, Sony, Amazon, Lionsgate. Encontrou um problema concorrencial, porém, no mercado de"
+  },
+  {
+   "ini": 375.0,
+   "fim": 378.6,
+   "texto": "distribuição cinematográfica. Olha que interessante como é que a análise concorrencial, né?"
+  },
+  {
+   "ini": 378.6,
+   "fim": 384.3,
+   "texto": "Ela chega a pontos super específicos. Então, o que a Comissão Europeia identificou? Que a"
+  },
+  {
+   "ini": 384.3,
+   "fim": 391.0,
+   "texto": "paramalto já tinha com a Universal uma joint venture chamada United International Pictures,"
+  },
+  {
+   "ini": 391.0,
+   "fim": 398.2,
+   "texto": "o IP, que é utilizada para distribuir os filmes em vários países europeus. E com a aquisição da"
+  },
+  {
+   "ini": 398.2,
+   "fim": 402.9,
+   "texto": "Warner, o catálogo da Warner também poderia ser incorporado a essa estrutura e para a Comissão"
+  },
+  {
+   "ini": 402.9,
+   "fim": 408.4,
+   "texto": "isso elevaria, de modo excessivo, essa concentração de mercado e a transparência do mercado de"
+  },
+  {
+   "ini": 408.4,
+   "fim": 413.2,
+   "texto": "distribuição cinematográfica, que poderia, em tese, piorar as condições comerciais oferecidas"
+  },
+  {
+   "ini": 413.2,
+   "fim": 419.1,
+   "texto": "aos cinemas. Então, foi celebrado, então, um acordo estrutural e comportamental em que a"
+  },
+  {
+   "ini": 419.1,
+   "fim": 425.6,
+   "texto": "apontia ela vai ter que sair da UIP no espaço econômico europeu em até 13 meses e além,"
+  },
+  {
+   "ini": 425.6,
+   "fim": 430.7,
+   "texto": "durante 10 anos, ela não pode celebrar determinados acordos de cor-distribuição com a Universal,"
+  },
+  {
+   "ini": 430.7,
+   "fim": 435.6,
+   "texto": "nem reorganizar a distribuição dos filmes de forma que recrie essa preocupação concorrencial."
+  },
+  {
+   "ini": 435.6,
+   "fim": 440.4,
+   "texto": "Também vai ter um trustee independente para monitorar o comprimento dessas obrigações."
+  },
+  {
+   "ini": 440.4,
+   "fim": 446.4,
+   "texto": "E, beleza, e aqui no Brasil, a Mandelkart também analisou essa operação, também analisou"
+  },
+  {
+   "ini": 446.4,
+   "fim": 452.1,
+   "texto": "as reposições e a maior atenção também foi nesse mercado de distribuição de filmes"
+  },
+  {
+   "ini": 452.1,
+   "fim": 457.0,
+   "texto": "para a exidição cinematográfica. Então, o Cade identificou uma concentração relevante"
+  },
+  {
+   "ini": 457.0,
+   "fim": 462.1,
+   "texto": "de mercado, mas concluiu que permaneciam concorrentes importantes, como aqueles que a gente já mencionou,"
+  },
+  {
+   "ini": 462.1,
+   "fim": 466.7,
+   "texto": "que as participações de mercado são super voláteis nesse mercado, de acordo com"
+  },
+  {
+   "ini": 466.7,
+   "fim": 472.2,
+   "texto": "desempenho de cada filme, de cada lançamento, que grandes redes de cinema têm um poder"
+  },
+  {
+   "ini": 472.2,
+   "fim": 478.1,
+   "texto": "significativo, então que, e aí o Cade aprovou a operação sem qualquer restrição, sem exigir"
+  },
+  {
+   "ini": 478.1,
+   "fim": 484.3,
+   "texto": "acordos ou obrigações específicas. Então, aqui a gente percebe três reisições,"
+  },
+  {
+   "ini": 484.3,
+   "fim": 489.8,
+   "texto": "três decisões bem diferentes e um eixo interessante aqui final para chamar atenção, que é de compliance,"
+  },
+  {
+   "ini": 489.8,
+   "fim": 497.4,
+   "texto": "que a operação foi aprovada em várias reisições com compromissos, então o trabalho dos"
+  },
+  {
+   "ini": 497.4,
+   "fim": 501.5,
+   "texto": "advogados não termina com closing. As obrigações vão ter que ser traduzidas efetivamente"
+  },
+  {
+   "ini": 501.5,
+   "fim": 506.5,
+   "texto": "e o maior não se interna nessas empresas. Quem pode participar de condiçizão, quem pode decidir"
+  },
+  {
+   "ini": 506.5,
+   "fim": 511.9,
+   "texto": "o que, como documentar essas decisões, como separar informações com aquelas obrigações de não ter"
+  },
+  {
+   "ini": 511.9,
+   "fim": 518.3,
+   "texto": "acesso a dados, para quais áreas têm que se reportar esse monitor, esse trustee externo,"
+  },
+  {
+   "ini": 518.3,
+   "fim": 523.9,
+   "texto": "como comprovar esses investimentos e evitar que essas integrações violem essas"
+  },
+  {
+   "ini": 523.9,
+   "fim": 529.3,
+   "texto": "condições estruturais e comportamentais que foram definidos. Então, aqui esse caso é super"
+  },
+  {
+   "ini": 529.3,
+   "fim": 534.5,
+   "texto": "importante, mostra uma integração, uma aquisição integral com a formação de uma"
+  },
+  {
+   "ini": 534.5,
+   "fim": 540.8,
+   "texto": "subsidiária integral no direito societário, regulação de mídia de tecnologia, um caso com"
+  },
+  {
+   "ini": 540.8,
+   "fim": 545.4,
+   "texto": "concentração horizontal e integração vertical no antitruste com mecanismos de"
+  },
+  {
+   "ini": 545.4,
+   "fim": 550.9,
+   "texto": "monitoramento e de compliance post closing também. Então, se você quer continuar acompanhando"
+  },
+  {
+   "ini": 550.9,
+   "fim": 557.2,
+   "texto": "esses temas de direito empresarial que impactam tantos temas aqui, continua me seguindo"
+  },
+  {
+   "ini": 557.2,
+   "fim": 559.2,
+   "texto": "nos conteúdos. Já!"
+  }
+ ]
+}

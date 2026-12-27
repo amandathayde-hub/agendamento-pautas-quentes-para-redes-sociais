@@ -1,0 +1,132 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.99,
+ "duracao": 73.9,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Os Estados Unidos, reguladores do setor financeiro, ainda não criaram uma regra específica para dizer quais registros"
+  },
+  {
+   "ini": 4.3,
+   "fim": 8.0,
+   "texto": "uma empresa precisa guardar quando ela usa inteligência artificial e uma atividade regulada."
+  },
+  {
+   "ini": 8.0,
+   "fim": 11.3,
+   "texto": "Só que na ausência dessa regra não significa que não tem regra jurídica aplicada."
+  },
+  {
+   "ini": 11.3,
+   "fim": 14.3,
+   "texto": "As obrigações já existem para a Supervisão, Comunicação Compreente, Conflito de Interesse,"
+  },
+  {
+   "ini": 14.3,
+   "fim": 17.9,
+   "texto": "dever fiduciário, que continuam valendo, independente de, independentemente de terem"
+  },
+  {
+   "ini": 17.9,
+   "fim": 20.2,
+   "texto": "sido criadas por um humano ou um sistema de IA."
+  },
+  {
+   "ini": 20.2,
+   "fim": 23.1,
+   "texto": "A fiscalização já começou mesmo sem essa nova regra."
+  },
+  {
+   "ini": 23.1,
+   "fim": 27.7,
+   "texto": "Então já existem casos de empresa punida por exagerar sua capacidade real da IA que usava,"
+  },
+  {
+   "ini": 27.7,
+   "fim": 31.3,
+   "texto": "que até gerou um nome, de AIWASCHING."
+  },
+  {
+   "ini": 31.3,
+   "fim": 35.0,
+   "texto": "E casos de falha de processo automatizado, de verificação de identidade dentro de um programa"
+  },
+  {
+   "ini": 35.0,
+   "fim": 36.5,
+   "texto": "de prevenção e lavagem de dinheiro."
+  },
+  {
+   "ini": 36.5,
+   "fim": 40.0,
+   "texto": "E uma postura que se formou em reguladores é na prática de mostrar o trabalho que foi realizado."
+  },
+  {
+   "ini": 40.0,
+   "fim": 43.0,
+   "texto": "Ou seja, eles querem saber quem aprovou o uso da ferramenta, quais os dados que a ferramenta"
+  },
+  {
+   "ini": 43.0,
+   "fim": 46.7,
+   "texto": "acesse, o resultado, se o resultado é facilitado, o momento em que o humano continua responsável"
+  },
+  {
+   "ini": 46.7,
+   "fim": 47.7,
+   "texto": "pela decisão final."
+  },
+  {
+   "ini": 47.7,
+   "fim": 50.8,
+   "texto": "Isso cria um problema de registro, porque não existe hoje uma exigência oficial,"
+  },
+  {
+   "ini": 50.8,
+   "fim": 53.9,
+   "texto": "dizendo quanto tempo a empresa precisa guardar esse histórico operacional."
+  },
+  {
+   "ini": 53.9,
+   "fim": 57.4,
+   "texto": "Então fica aqui um recado prático, de que comunicação, recomendação,"
+  },
+  {
+   "ini": 57.4,
+   "fim": 60.9,
+   "texto": "material de marketing gerado por IA, deve seguir o mesmo prazo de guarda que seguiria"
+  },
+  {
+   "ini": 60.9,
+   "fim": 62.6,
+   "texto": "se ele tivesse produzido por outra pessoa."
+  },
+  {
+   "ini": 62.6,
+   "fim": 65.4,
+   "texto": "O time de complies precisa participar do desenho desse sistema de AI desde o início,"
+  },
+  {
+   "ini": 65.4,
+   "fim": 67.8,
+   "texto": "para não entrar só depois que a ferramenta já está em produção."
+  },
+  {
+   "ini": 67.8,
+   "fim": 70.0,
+   "texto": "Se você é advogado de estudar de profissional, então, é que é continuar acompanhando"
+  },
+  {
+   "ini": 70.0,
+   "fim": 73.0,
+   "texto": "temas de complies de regulação de IA, continua aqui no me seguindo para acompanhar"
+  },
+  {
+   "ini": 73.0,
+   "fim": 73.8,
+   "texto": "os conteúdos de aço."
+  }
+ ]
+}

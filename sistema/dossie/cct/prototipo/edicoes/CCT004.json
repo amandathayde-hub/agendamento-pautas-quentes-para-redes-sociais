@@ -1,0 +1,105 @@
+{
+ "area": "CARTÉIS E LENIÊNCIA",
+ "num": "#004",
+ "cta_ler": "Saiba mais sobre o artigo no meu site, na aba <b>Artigos acadêmicos</b>.",
+ "obra": {
+  "tipo": "Artigo acadêmico",
+  "titulo": "Cartéis internacionais e defesa da concorrência no Brasil",
+  "linha": "Carvalho, Athayde e Fontana · Revista do IBRAC, v. 20, 2011",
+  "capa": "capas/carteis2011_p1.png",
+  "capa_w": 420,
+  "fs_titulo": 28,
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Um cartel formado lá fora pode ser punido no Brasil?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O contexto",
+   "titulo": "2011: a lei do novo Cade acabava de ser sancionada",
+   "corpo": "Escrevi este artigo com Vinícius Marques de Carvalho e Bernardo Becker Fontana quando eu era coordenadora na antiga SDE, do Ministério da Justiça. A Lei 12.529/2011, sancionada em 30/11/2011, reestruturou o Sistema Brasileiro de Defesa da Concorrência.",
+   "nota": "Artigo de 2011: as atribuições da SDE passaram à Superintendência-Geral do Cade.",
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Teoria dos efeitos",
+   "titulo": "Não importa onde o acordo foi feito",
+   "citacao": "Em se tratando, portanto, de um cartel que cause impactos negativos ao mercado interno, ainda que os atores não sejam brasileiros ou a prática não seja diretamente perpetrada no Brasil, com fundamento na Teoria dos Efeitos (…) possui competência para, e dever de, perseguir os cartéis internacionais que causem danos à sociedade brasileira.",
+   "nota": "Base legal: art. 2º da Lei 12.529/2011.",
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Política industrial e concorrência",
+   "titulo": "Proteger o mercado é também proteger o consumidor",
+   "citacao": "a proteção do mercado interno não se faz apenas com a proteção da indústria vítima de prática predatória, mas também com a proteção do mercado interno de consumo.",
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O primeiro caso",
+   "titulo": "O Cartel Internacional das Vitaminas",
+   "corpo": "Foi o primeiro cartel internacional investigado e punido no Brasil. A diferença entre a multa e o dano estimado mostra como é difícil medir o prejuízo causado à sociedade brasileira.",
+   "nums": [
+    [
+     "R$ 15 mi",
+     "multa aplicada pelo Cade em 2007 (mais de)"
+    ],
+    [
+     "US$ 183 mi",
+     "sobrepreço estimado no Brasil, 1990–1999 (estudo de 2003)"
+    ]
+   ],
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "texto",
+   "rot": "O peso da leniência",
+   "titulo": "Quase 80% das leniências eram de cartéis internacionais",
+   "nums": [
+    [
+     "18 de 23",
+     "leniências firmadas tratavam de cartéis internacionais"
+    ],
+    [
+     "23 de 209",
+     "processos de cartel em instrução na SDE eram internacionais (dez. 2011)"
+    ]
+   ],
+   "nota": "Números de 2011, registrados no artigo.",
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A caixa de ferramentas",
+   "titulo": "Como perseguir um cartel que cruza fronteiras",
+   "lista": [
+    [
+     "01",
+     "Acordo de leniência"
+    ],
+    [
+     "02",
+     "Base de dados de cartéis internacionais (mais de 600 casos)"
+    ],
+    [
+     "03",
+     "Articulação com Polícia Federal, AGU, Ministério Público e outros órgãos (ENACC, 2009)"
+    ],
+    [
+     "04",
+     "Cooperação internacional: OCDE, UNCTAD, ICN, Mercosul e acordos bilaterais"
+    ]
+   ],
+   "ref": "CARVALHO; MARTINS; FONTANA, RIBRAC, 2011."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "CARVALHO, Vinícius Marques de; MARTINS, Amanda Athayde Linhares; FONTANA, Bernardo Becker. Cartéis internacionais e defesa da concorrência no Brasil. <i>Revista do IBRAC</i>, São Paulo, v. 20, p. 149 e ss., jul.-dez. 2011."
+  }
+ ]
+}

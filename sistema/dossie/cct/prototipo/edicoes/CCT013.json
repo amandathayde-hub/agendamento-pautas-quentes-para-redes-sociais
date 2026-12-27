@@ -1,0 +1,118 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#013",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "Idas e vindas na abordagem de crimes corporativos nos EUA: há repercussões para os colaboradores em crimes corporativos no Brasil?",
+  "linha": "Amanda Athayde e Oscar Oliveira · JOTA, 1º fev. 2022",
+  "logo": "capas/jota.png",
+  "fs_titulo": 22,
+  "recorte": {
+   "secao": "Acordos de leniência",
+   "sub": "",
+   "linha": "Amanda Athayde e Oscar Oliveira · 01/02/2022",
+   "logo_h": 90
+  },
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Para fechar acordo, a empresa precisa entregar todos os envolvidos?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O ponto de partida",
+   "titulo": "Três viradas em seis anos",
+   "corpo": "Entre 2015 e 2021, o Departamento de Justiça dos EUA (DoJ) mudou mais de uma vez a forma de tratar crimes corporativos e os acordos com empresas e pessoas investigadas. No JOTA, com Oscar Oliveira, reconstruí essa linha do tempo.",
+   "linha_tempo": [
+    [
+     "2015",
+     "Memorando Yates: foco nos indivíduos"
+    ],
+    [
+     "2018",
+     "Rosenstein: um recuo pragmático"
+    ],
+    [
+     "2021",
+     "Memorando Monaco: a volta ao rigor"
+    ]
+   ],
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "tese",
+   "rot": "2015 · Memorando Yates",
+   "titulo": "Entregar os indivíduos é condição para o acordo",
+   "citacao": "revelação de todos os fatos relevantes que dissessem respeito a indivíduos responsáveis pela conduta para que a empresa se qualificasse para celebração de acordos com o DoJ",
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "texto",
+   "rot": "2018 · Rod Rosenstein",
+   "titulo": "Um recuo pragmático",
+   "corpo": "Rosenstein manteve a ideia de punir os indivíduos, mas a empresa passou a ter de identificar quem estava <b>substancialmente envolvido</b> na conduta, e não todo e qualquer empregado. Propôs presumir a boa-fé de quem busca acordo e criticou a abordagem de “tudo ou nada” do memorando Yates, que, para ele, atrapalhava as investigações na esfera civil.",
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "texto",
+   "rot": "2021 · Memorando Monaco",
+   "titulo": "A volta ao rigor",
+   "lista": [
+    [
+     "1",
+     "Informar ao DoJ os dados de todos os indivíduos envolvidos, independentemente do vínculo com a empresa"
+    ],
+    [
+     "2",
+     "Considerar todo o histórico de infrações da empresa, e não só condutas parecidas"
+    ],
+    [
+     "3",
+     "Mais espaço para monitores externos"
+    ]
+   ],
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Toda escolha tem um custo",
+   "titulo": "Mais rigor pode significar menos acordos",
+   "citacao": "não dá para se querer uma política pública mais restritiva e exigente, como a dos memorandos Yates e Monaco, sem se arcar com as consequências de uma possível redução na propositura de acordos",
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "texto",
+   "rot": "E no Brasil?",
+   "titulo": "Perguntas para Cade, CGU, AGU e MPs",
+   "lista": [
+    [
+     "?",
+     "Qual o grau de colaboração exigido para a celebração de um acordo de leniência?"
+    ],
+    [
+     "?",
+     "É preciso reportar todas as infrações da vida da empresa, ou dá para “recortar” trechos?"
+    ],
+    [
+     "?",
+     "Todos os envolvidos precisam ser identificados já na assinatura?"
+    ],
+    [
+     "?",
+     "Compliance basta, ou é preciso monitoramento externo?"
+    ]
+   ],
+   "nota": "Artigo de fev. 2022. As orientações do DoJ podem ter mudado desde então.",
+   "ref": "ATHAYDE; OLIVEIRA, JOTA, 2022."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; OLIVEIRA, Oscar. Idas e vindas na abordagem de crimes corporativos nos EUA: há repercussões para os colaboradores em crimes corporativos no Brasil? <i>JOTA</i>, 1º fev. 2022."
+  }
+ ],
+ "paleta": "petroleo"
+}

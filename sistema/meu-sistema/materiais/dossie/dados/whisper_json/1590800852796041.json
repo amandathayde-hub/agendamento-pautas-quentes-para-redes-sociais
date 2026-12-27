@@ -1,0 +1,102 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.97,
+ "duracao": 89.3,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.5,
+   "texto": "Uma empresa contrata um time de uma startup sem comprar formalmente a empresa."
+  },
+  {
+   "ini": 4.5,
+   "fim": 7.2,
+   "texto": "Isso tem uma preocupação antitruste?"
+  },
+  {
+   "ini": 7.2,
+   "fim": 14.2,
+   "texto": "Essa questão que está atrasa e de grandes discussões a respeito de inteligência artificial e do antitruste."
+  },
+  {
+   "ini": 14.2,
+   "fim": 19.2,
+   "texto": "Tem um caso recente que uma fabricante de chips está em conversa preliminar para ampliar o investimento"
+  },
+  {
+   "ini": 19.2,
+   "fim": 24.6,
+   "texto": "em uma startup de ar de código aberto que ela já apoia financeiramente ou para adquirir por completo."
+  },
+  {
+   "ini": 24.6,
+   "fim": 28.3,
+   "texto": "Mas uma terceira opção também está na mesa, que é o chamado Acquihire."
+  },
+  {
+   "ini": 28.3,
+   "fim": 35.9,
+   "texto": "Quando a compradora contrata um time, as pessoas basicamente daquela startup licenciam a tecnologia dessa empresa"
+  },
+  {
+   "ini": 35.9,
+   "fim": 38.9,
+   "texto": "sem tecnicamente comprar o controle societário."
+  },
+  {
+   "ini": 38.9,
+   "fim": 44.0,
+   "texto": "O motivo para considerar essa última opção é que quando a gente tem o Acquihire,"
+  },
+  {
+   "ini": 44.0,
+   "fim": 48.7,
+   "texto": "tem de se a evitar uma análise antitruste tradicional do ato de concentração."
+  },
+  {
+   "ini": 48.7,
+   "fim": 51.6,
+   "texto": "A lógica é que se não existe mudança de controle societário formal,"
+  },
+  {
+   "ini": 51.6,
+   "fim": 55.7,
+   "texto": "boa parte da análise antitruste tradicional de concentração de mercado simplesmente não se aplica."
+  },
+  {
+   "ini": 55.7,
+   "fim": 61.5,
+   "texto": "Então essas discussões de Acquihire, elas expõem um ponto que tem tido debates,"
+  },
+  {
+   "ini": 61.5,
+   "fim": 66.8,
+   "texto": "de que as regras de concorrência foram desenhadas para fiscalizar a compra de empresas ideativas."
+  },
+  {
+   "ini": 66.8,
+   "fim": 71.3,
+   "texto": "Mas tem dificuldade, é claro, de captar a concentração de talento de tecnologia quando a estrutura contra a atual é desenhada,"
+  },
+  {
+   "ini": 71.3,
+   "fim": 77.3,
+   "texto": "justamente para endereçar uma preocupação daquela empresa, um determinado propósito da empresa"
+  },
+  {
+   "ini": 77.3,
+   "fim": 82.4,
+   "texto": "e eventualmente escapando da definição clássica de uma operação sujeita à notificação obrigatória."
+  },
+  {
+   "ini": 82.6,
+   "fim": 86.2,
+   "texto": "Se você é advogado estudante profissional e quer continuar acompanhando temas aqui de concorrência,"
+  },
+  {
+   "ini": 86.2,
+   "fim": 89.2,
+   "texto": "tecnologia, continue acompanhando para seguir os conteúdos diários."
+  }
+ ]
+}

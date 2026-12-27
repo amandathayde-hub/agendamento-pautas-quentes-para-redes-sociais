@@ -1,0 +1,66 @@
+{
+ "area": "CARTÉIS E ACORDOS",
+ "num": "#011",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Capítulos de livros</b>.",
+ "obra": {
+  "tipo": "Capítulo de livro",
+  "titulo": "Compromisso de Cessação de Prática em casos de cartel: requisitos de efetividade",
+  "linha": "Athayde e Andrade · In: Remédios Antitruste (Singular, 2011), p. 179–210",
+  "capa": "capas/remedios_antitruste.png",
+  "capa_w": 400,
+  "fs_titulo": 25,
+  "fundo": "branco"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Em 2011, eu já escrevia sobre acordos com o Cade em casos de cartel"
+  },
+  {
+   "tipo": "texto",
+   "rot": "Onde tudo começou",
+   "titulo": "Um texto de 2011",
+   "corpo": "Escrevi este capítulo com Fernanda Rodrigues Guimarães Andrade quando eu estava me formando na UFMG. A pergunta era: o Termo de Compromisso de Cessação (TCC) funciona em casos de cartel?",
+   "ref": "ATHAYDE; ANDRADE, 2011."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A tese",
+   "titulo": "Depende dos requisitos",
+   "citacao": "demonstramos que os TCCs celebrados em casos de cartel podem ser (e têm se mostrado) um importante remédio antitruste, desde que seus requisitos garantidores de eficácia sejam exigidos pelo CADE.",
+   "ref": "ATHAYDE; ANDRADE, 2011, conclusão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A ideia central",
+   "titulo": "Uma pirâmide de requisitos",
+   "lista": [
+    [
+     "01",
+     "<b>Base:</b> Cessação da prática, multa por descumprimento e recolhimento ao FDD (mínimo de 1%)"
+    ],
+    [
+     "02",
+     "<b>Corpo:</b> Colaboração, compliance e reconhecimento de culpa, conforme o caso"
+    ],
+    [
+     "03",
+     "<b>Topo:</b> Redução da pena eventualmente aplicada"
+    ]
+   ],
+   "ref": "ATHAYDE; ANDRADE, 2011, conclusão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "E hoje?",
+   "titulo": "O tema cresceu e virou Tratado",
+   "corpo": "Quinze anos depois, os acordos com o Estado, incluindo os termos de compromisso, estão no meu <b>Tratado de Direito dos Acordos Sancionadores no Brasil</b> (Marcial Pons, 2026).",
+   "ref": "ATHAYDE, 2026."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "MARTINS, Amanda Athayde Linhares; ANDRADE, Fernanda Rodrigues Guimarães. Compromisso de cessação de prática em casos de cartel: requisitos de efetividade. In: OLIVEIRA, Amanda Flávio de; RUIZ, Ricardo Machado (org.). <i>Remédios antitruste</i>. São Paulo: Singular, 2011. p. 179–210."
+  }
+ ],
+ "paleta": "oliva"
+}

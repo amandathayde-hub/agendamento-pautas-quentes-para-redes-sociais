@@ -1,0 +1,177 @@
+{
+ "audio": "ep339.m4a",
+ "transcricao": "ep339_full.json",
+ "shorts": [
+  {
+   "saida": "short_01_no-poach.mp4",
+   "trechos": [
+    [
+     566.16,
+     612.3
+    ]
+   ],
+   "titulo": "Combinar não contratar o funcionário do outro é um problema concorrencial?",
+   "subtitulo": "No-poach: o 1º dos cinco tons do antitruste no mercado de trabalho",
+   "rodape": "Episódio #339 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes_pontuais": [
+    [
+     600.58,
+     "elas",
+     ""
+    ]
+   ]
+  },
+  {
+   "saida": "short_02_wage-fixing.mp4",
+   "trechos": [
+    [
+     881.8,
+     950.2
+    ]
+   ],
+   "titulo": "Combinar salários com outras empresas é um problema concorrencial?",
+   "subtitulo": "Wage-fixing: o 2º dos cinco tons do antitruste no mercado de trabalho",
+   "rodape": "Episódio #339 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "faxas": "faixas",
+    "bonos": "bônus",
+    "ótico": "ótica",
+    "produtas": "produtos"
+   },
+   "correcoes_pontuais": [
+    [
+     887.18,
+     "do",
+     "da"
+    ],
+    [
+     891.0,
+     "se",
+     "no"
+    ],
+    [
+     891.18,
+     "não",
+     ""
+    ],
+    [
+     891.32,
+     "pôte",
+     "no-poach,"
+    ],
+    [
+     896.06,
+     "8",
+     "wage-fixing,"
+    ],
+    [
+     896.22,
+     "fixin",
+     ""
+    ],
+    [
+     922.22,
+     "pelo",
+     "pela"
+    ],
+    [
+     936.08,
+     "uma",
+     ""
+    ],
+    [
+     937.14,
+     "essas",
+     "esses"
+    ],
+    [
+     920.7,
+     "uma",
+     "um"
+    ]
+   ]
+  },
+  {
+   "saida": "short_03_troca-de-informacoes.mp4",
+   "trechos": [
+    [
+     1204.0,
+     1239.2
+    ],
+    [
+     1291.68,
+     1325.0
+    ]
+   ],
+   "titulo": "Trocar dados de salário com o RH do concorrente é um problema concorrencial?",
+   "subtitulo": "Troca de informações sensíveis: o 3º dos cinco tons do antitruste no mercado de trabalho",
+   "rodape": "Episódio #339 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "bonos": "bônus",
+    "lista": "ilícita"
+   }
+  },
+  {
+   "saida": "short_04_non-compete.mp4",
+   "trechos": [
+    [
+     1468.12,
+     1499.9
+    ],
+    [
+     1542.5,
+     1582.6
+    ]
+   ],
+   "titulo": "Proibir o ex-empregado de trabalhar no concorrente é um problema concorrencial?",
+   "subtitulo": "Não concorrência (non-compete): o 4º dos cinco tons do antitruste no mercado de trabalho",
+   "rodape": "Episódio #339 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "termino": "término",
+    "dupinculo": "vínculo",
+    "aproficionais": "a profissionais"
+   },
+   "correcoes_pontuais": [
+    [
+     1471.12,
+     "não",
+     ""
+    ],
+    [
+     1471.3,
+     "compete",
+     "non-compete"
+    ],
+    [
+     1555.36,
+     "entrada",
+     "à entrada"
+    ]
+   ]
+  },
+  {
+   "saida": "short_05_non-solicitation.mp4",
+   "trechos": [
+    [
+     1785.4,
+     1860.3
+    ]
+   ],
+   "titulo": "Proibir o ex-empregado de abordar clientes e colegas é um problema concorrencial?",
+   "subtitulo": "Não aliciamento (non-solicitation): o 5º dos cinco tons do antitruste no mercado de trabalho",
+   "rodape": "Episódio #339 · Direito Empresarial Café com Leite · completo no Spotify e no YouTube",
+   "correcoes": {
+    "-solicid": "-solicitation",
+    "excecissivamente": "excessivamente",
+    "cinsa": "cinza"
+   },
+   "correcoes_pontuais": [
+    [
+     1850.76,
+     "do",
+     "de"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#028",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "Novos ventos no combate à corrupção no Brasil: o que há de novo no Decreto Federal nº 11.129/2022, que regulamenta a Lei Anticorrupção?",
+  "linha": "Buaiz Neto, Rebello, Athayde, Sobrinho e Fernandes · JOTA, 13 jul. 2022",
+  "logo": "capas/jota.png",
+  "fs_titulo": 20,
+  "recorte": {
+   "secao": "Lei Anticorrupção",
+   "sub": "",
+   "linha": "13/07/2022",
+   "logo_h": 90,
+   "fs": 26
+  },
+  "fundo": "rosa",
+  "fs_h1": 50
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Lei Anticorrupção: o que mudou com o Decreto 11.129/2022?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O contexto",
+   "titulo": "Sete anos depois, um novo decreto",
+   "corpo": "Publicado em 12/07/2022, o novo decreto revogou o anterior e incorporou regras que estavam em portarias, instruções normativas e entendimentos da CGU e da AGU.",
+   "linha_tempo": [
+    [
+     "2013",
+     "Lei 12.846, a Lei Anticorrupção"
+    ],
+    [
+     "2015",
+     "Decreto 8.420"
+    ],
+    [
+     "2022",
+     "Decreto 11.129"
+    ]
+   ],
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 1 da impressão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Investigação",
+   "titulo": "Mais tempo e mais ferramentas",
+   "lista": [
+    [
+     "1",
+     "A corregedoria escolhe entre <b>investigação preliminar</b>, instauração de PAR ou arquivamento (art. 3º, § 1º)"
+    ],
+    [
+     "2",
+     "Prazo de <b>180 dias</b>, com prorrogação indefinida; antes, 60 dias e uma prorrogação (art. 3º, § 4º)"
+    ],
+    [
+     "3",
+     "Pedido de medidas judiciais, inclusive <b>busca e apreensão</b>, já na investigação preliminar (art. 3º, § 3º)"
+    ]
+   ],
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 2-3 da impressão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "A multa",
+   "titulo": "Novos percentuais",
+   "nums": [
+    [
+     "até 5%",
+     "de redução por programa de integridade; antes, de 1% a 4%"
+    ],
+    [
+     "até 2%",
+     "de redução por admissão voluntária da responsabilidade objetiva"
+    ],
+    [
+     "3%",
+     "de agravante por reincidência; antes, 5%"
+    ],
+    [
+     "até 4%",
+     "de agravante em caso de concurso de atos lesivos"
+    ]
+   ],
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 4-5 da impressão (arts. 22 e 23)."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O custo",
+   "titulo": "Discricionariedade versus previsibilidade",
+   "citacao": "conferindo, em tese, maior discricionariedade às autoridades, mas menor previsibilidade para os administrados",
+   "nota": "Em vários incisos, o decreto revogado tinha percentuais mínimos e máximos. O novo indica só o máximo.",
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 4 da impressão."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Acordos de leniência",
+   "titulo": "O que entrou no decreto",
+   "lista": [
+    [
+     "1",
+     "<b>Objetivos</b>: capacidade investigativa, recuperação de ativos e cultura de integridade (art. 32)"
+    ],
+    [
+     "2",
+     "<b>Reparação integral da parcela incontroversa</b> do dano como requisito, que a lei não prevê (art. 37)"
+    ],
+    [
+     "3",
+     "<b>Prescrição suspensa</b> por até 360 dias com o memorando de entendimentos (art. 39, § 3º)"
+    ],
+    [
+     "4",
+     "<b>Monitoramento</b> do programa de integridade (arts. 45 e 51)"
+    ]
+   ],
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 6-7 da impressão."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Segurança jurídica",
+   "titulo": "Parâmetros para reduzir a multa",
+   "citacao": "Trata-se, a nosso ver, de iniciativa importante, no sentido de dar maior segurança jurídica às partes na negociação dos acordos",
+   "nota": "O art. 47 considera a tempestividade da autodenúncia, a efetividade da colaboração e o compromisso com condições relevantes. Na Lei Anticorrupção não há imunidade total: a redução da multa é de até 2/3.",
+   "ref": "BUAIZ NETO et al., JOTA, 2022, p. 8 da impressão."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "BUAIZ NETO, José Alexandre; REBELLO, Daniel Costa; ATHAYDE, Amanda; SOBRINHO, Camila; FERNANDES, Luana Graziela Alves. Novos ventos no combate à corrupção no Brasil: o que há de novo no Decreto Federal nº 11.129/2022, que regulamenta a Lei Anticorrupção? <i>JOTA</i>, 13 jul. 2022."
+  }
+ ],
+ "paleta": "terracota"
+}

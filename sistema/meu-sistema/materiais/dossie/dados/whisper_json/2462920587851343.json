@@ -1,0 +1,107 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.99,
+ "duracao": 98.2,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.0,
+   "texto": "Uma empresa dominante, ela pode violar o direito antitruste mudando o design do seu produto?"
+  },
+  {
+   "ini": 4.0,
+   "fim": 8.5,
+   "texto": "Esse é um dos temas super difíceis do direito concorrencial em mercados de tecnologia."
+  },
+  {
+   "ini": 8.5,
+   "fim": 12.0,
+   "texto": "Eu sou Amanda Athayde, professora e advogada, e o professor Herbert Hovinkamp"
+  },
+  {
+   "ini": 12.0,
+   "fim": 17.0,
+   "texto": "chama a atenção para esse problema cada vez mais importante, chamado Anticompetitive Prode Design."
+  },
+  {
+   "ini": 17.0,
+   "fim": 22.2,
+   "texto": "A regra é de que as empresas devem ter liberdade para melhorar seus produtos, é claro que o antitruste não pode se transformar em um juiz,"
+  },
+  {
+   "ini": 22.2,
+   "fim": 28.7,
+   "texto": "ou uma autoridade concorrencial, transformar as autoridades em um engenheiro, ou definição de produto."
+  },
+  {
+   "ini": 28.7,
+   "fim": 34.3,
+   "texto": "Então, escolher esse melhor design não seria uma capacidade da própria autoridade concorrencial"
+  },
+  {
+   "ini": 34.3,
+   "fim": 38.7,
+   "texto": "sob risco de desincentivar uma inovação. Mas existe uma exceção relevante, né?"
+  },
+  {
+   "ini": 38.7,
+   "fim": 45.2,
+   "texto": "Quando uma mudança de produto, ela poderia ser problemática quando não busca melhorar a qualidade, a eficiência ou a experiência do consumidor,"
+  },
+  {
+   "ini": 45.2,
+   "fim": 52.2,
+   "texto": "mas sem criar uma incompatibilidade, desagradar, degradar a interoperabilidade, dificultar artificialmente a vida dos concorrentes."
+  },
+  {
+   "ini": 52.2,
+   "fim": 58.5,
+   "texto": "Então, a gente teve aí já alguns casos mais antigos e o professor Hovinkamp ressalta que esse problema ainda mais delicado em software,"
+  },
+  {
+   "ini": 58.5,
+   "fim": 64.0,
+   "texto": "porque poucas linhas de código podem mudar completamente a capacidade de um produto rival funcionar dentro de um ecossistema."
+  },
+  {
+   "ini": 64.0,
+   "fim": 69.7,
+   "texto": "Então, o teste não é simplesmente o concorrente foi prejudicado, porque concorrentes prejudicados por inovação teve que ter acontecido."
+  },
+  {
+   "ini": 69.7,
+   "fim": 71.7,
+   "texto": "Isso se chama concorrência, que é o objeto central."
+  },
+  {
+   "ini": 71.7,
+   "fim": 74.2,
+   "texto": "Mas a pergunta então que o professor Hovinkamp seria correda é,"
+  },
+  {
+   "ini": 74.2,
+   "fim": 81.1,
+   "texto": "houve uma inovação genuína como a justificativa econômica, tecnológica ou redesenho serviu essencialmente como um mecanismo de exclusão de outros concorrentes."
+  },
+  {
+   "ini": 81.1,
+   "fim": 85.0,
+   "texto": "O debate se entraram então para plataformas digitais, sistemas operacionais, inteligência artificial,"
+  },
+  {
+   "ini": 85.0,
+   "fim": 90.5,
+   "texto": "qualquer outro mercado em que a interoperabilidade e a arquitetura tecnológica sejam instrumentos então de competição."
+  },
+  {
+   "ini": 90.5,
+   "fim": 96.1,
+   "texto": "Então, se você quer continuar acompanhando, temos aí de direito empresarial, concorrencial e as repercussões também das novas tecnologias,"
+  },
+  {
+   "ini": 96.1,
+   "fim": 98.1,
+   "texto": "continue seguindo para acompanhar meus conteúdos diários."
+  }
+ ]
+}

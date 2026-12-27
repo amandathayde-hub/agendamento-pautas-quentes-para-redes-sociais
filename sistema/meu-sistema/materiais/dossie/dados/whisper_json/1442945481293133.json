@@ -1,0 +1,87 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.97,
+ "duracao": 80.9,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.0,
+   "texto": "Um banco pode assumir o controle de outro banco, mesmo contra a vontade da administração dele?"
+  },
+  {
+   "ini": 6.0,
+   "fim": 13.0,
+   "texto": "A resposta é sim. E o caso que está em andamento entre dois grandes bancos europeus mostra um pouco como que isso funciona."
+  },
+  {
+   "ini": 13.0,
+   "fim": 18.0,
+   "texto": "Um banco italiano vem ampliando ao longo de dois anos, a participação acionária no banco alemão,"
+  },
+  {
+   "ini": 18.0,
+   "fim": 22.0,
+   "texto": "mesmo com resistência pública da administração do banco alvo e do próprio governo alemão,"
+  },
+  {
+   "ini": 22.0,
+   "fim": 25.0,
+   "texto": "que chegou a chamar essa movimentação de uma aquisição hostil de controle."
+  },
+  {
+   "ini": 25.0,
+   "fim": 28.0,
+   "texto": "A operação passa por dois tipos de análise em paralelo."
+  },
+  {
+   "ini": 28.0,
+   "fim": 34.0,
+   "texto": "A regulação prudencial, feita pelo Banco Central Europeu, que avalia se o investidor é adequado para deter participação relevante no outro banco,"
+  },
+  {
+   "ini": 34.0,
+   "fim": 39.0,
+   "texto": "e a análise antitruste, que avalia o grau de concentração de mercado e seus impactos competitivos."
+  },
+  {
+   "ini": 39.0,
+   "fim": 45.0,
+   "texto": "O banco comprador já ultrapassou a marca de 47% de participação no outro banco,"
+  },
+  {
+   "ini": 45.0,
+   "fim": 51.0,
+   "texto": "o que já supere o limiar que, em regra, obrigaria a oferta formal aos acionistas remanescentes."
+  },
+  {
+   "ini": 51.0,
+   "fim": 55.0,
+   "texto": "A análise antitruste da Comissão Europeia tem prazo para sair meados de novembro,"
+  },
+  {
+   "ini": 55.0,
+   "fim": 60.0,
+   "texto": "e esse caso mostra como uma aquisição de controle societário no setor bancário nunca é uma questão apenas de concorrência."
+  },
+  {
+   "ini": 60.0,
+   "fim": 65.0,
+   "texto": "Ela envolve estabilidade financeira, preocupação prudencial, soberania econômica e política regulatória,"
+  },
+  {
+   "ini": 65.0,
+   "fim": 71.0,
+   "texto": "motivo pelo qual o processo social arrasta por eventualmente até mesmo por anos, antes de uma decisão final."
+  },
+  {
+   "ini": 71.0,
+   "fim": 75.0,
+   "texto": "Se você é advogado, estudante profissional da Ari, que é continuar acompanhando o tema de concorrência"
+  },
+  {
+   "ini": 75.0,
+   "fim": 80.0,
+   "texto": "e mercados regulados como o mercado financeiro, me segue para continuar acompanhando meus conteúdos diários."
+  }
+ ]
+}

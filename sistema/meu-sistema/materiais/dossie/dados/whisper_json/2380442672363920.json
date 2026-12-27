@@ -1,0 +1,217 @@
+{
+ "idioma": "pt",
+ "prob_idioma": 0.99,
+ "duracao": 367.0,
+ "segmentos": [
+  {
+   "ini": 0.3,
+   "fim": 7.7,
+   "texto": "Lá vem eu aqui, mais uma vez, para comentar um que foi um áudio livre, então vou poder mostrar aqui para vocês."
+  },
+  {
+   "ini": 7.7,
+   "fim": 19.1,
+   "texto": "Mas basicamente foi o livro, o Cadê Reimproibido da Alba de Céspedes, que quando eu fui ver era um livro de 1950 e que é muito atual."
+  },
+  {
+   "ini": 19.1,
+   "fim": 21.1,
+   "texto": "Eu estou super impactada com ele."
+  },
+  {
+   "ini": 21.8,
+   "fim": 34.4,
+   "texto": "Terminei ontem de ouvir como áudio livre, um livro de, sei lá, suas 200 e poucas páginas, 250 páginas, daí umas 10 horas de leitura, 10 ou 8 horas de leitura de audição."
+  },
+  {
+   "ini": 34.4,
+   "fim": 45.9,
+   "texto": "E basicamente esse livro retrata a vida de uma mulher que é a Valeria, que é casada, tem dois filhos lá na Itália."
+  },
+  {
+   "ini": 46.0,
+   "fim": 59.4,
+   "texto": "E ela acaba se dando conta em um dado momento que ela não tem nenhum espaço na própria vida que seja só para ela."
+  },
+  {
+   "ini": 60.4,
+   "fim": 73.9,
+   "texto": "E ela compra um caderno, que é um caderno de capa preta, que ele se torna basicamente o caderno proibido, porque é o caderno em que ela começa a escrever sobre a própria vida,"
+  },
+  {
+   "ini": 73.9,
+   "fim": 93.2,
+   "texto": "sobre o dia a dia dela e ela começa, por meio da escrita, a encontrar as suas próprias angústias, começa a encontrar a percepção, e essa percepção é implícita ali,"
+  },
+  {
+   "ini": 94.0,
+   "fim": 108.6,
+   "texto": "mas da própria inconsistência, da própria hipocrisia, ela é uma mulher criada no momento, aí tem um trecho, que eu peguei aqui, que é interessante,"
+  },
+  {
+   "ini": 108.6,
+   "fim": 116.1,
+   "texto": "que é considerar que em toda casa não tinha mais um escaninho, uma gaveta que fosse minha."
+  },
+  {
+   "ini": 117.1,
+   "fim": 127.3,
+   "texto": "E aí a gente vai vendo as relações dela, a longo desse livro, o marido que chama ela o tempo inteiro de mamãe,"
+  },
+  {
+   "ini": 127.3,
+   "fim": 136.4,
+   "texto": "ela deixou de ser chamada até pelo próprio nome, e ela fala, ele era a única pessoa para quem eu ainda era Valeria."
+  },
+  {
+   "ini": 137.2,
+   "fim": 148.2,
+   "texto": "Então, os dois filhos mostrando a relação com o marido, os papéis que a mulher e que o homem são obrigados a desempenhar dentro e fora da casa,"
+  },
+  {
+   "ini": 148.2,
+   "fim": 160.9,
+   "texto": "como que o trabalho foi se tornando uma válvula de escape, no início era uma obrigação, mas depois se tornou uma válvula de escape, ali para ela,"
+  },
+  {
+   "ini": 161.7,
+   "fim": 170.4,
+   "texto": "e aí ela vai se dando conta nas relações, que eu acho que é interessante, tem um trecho que é,"
+  },
+  {
+   "ini": 170.4,
+   "fim": 178.6,
+   "texto": "daí me dei conta de que não é apenas pelo dinheiro que gosta de trabalhar, olha aí, imagine isso, para 1950, né,"
+  },
+  {
+   "ini": 178.6,
+   "fim": 186.0,
+   "texto": "e ela vai mostrando um pouco dessa evolução da relação com os próprios filhos,"
+  },
+  {
+   "ini": 186.0,
+   "fim": 193.3,
+   "texto": "e ela vai ter muito embate com a filha, que é uma filha super progressista,"
+  },
+  {
+   "ini": 193.3,
+   "fim": 202.7,
+   "texto": "e ela tem uma posição de, vamos dizer, de super proteção com o filho,"
+  },
+  {
+   "ini": 202.7,
+   "fim": 212.4,
+   "texto": "que tem uma posição extremamente tradicional, retrógrada, assim, do papel do homem, do papel da mulher,"
+  },
+  {
+   "ini": 213.2,
+   "fim": 221.3,
+   "texto": "e a filha tem vários diálogos lindos com ela, ela fala, mas é porque você não pode, você não consegue admitir,"
+  },
+  {
+   "ini": 221.3,
+   "fim": 231.3,
+   "texto": "que eu seja feliz a minha própria maneira, e aí ela vai tendo alguns diálogos, né, que com o chefe dela,"
+  },
+  {
+   "ini": 231.3,
+   "fim": 237.3,
+   "texto": "que o chefe fala numa determinada edade, tudo aquilo que fizemos não nos é mais suficiente,"
+  },
+  {
+   "ini": 237.6,
+   "fim": 245.0,
+   "texto": "e do modo como somos agora, que somos verdadeiramente nós, aqueles que quisemos ou conseguimos ser,"
+  },
+  {
+   "ini": 245.0,
+   "fim": 251.2,
+   "texto": "gostaríamos de começar a viver novamente, conscientemente, segundo nossos gostos, hoje,"
+  },
+  {
+   "ini": 251.2,
+   "fim": 256.6,
+   "texto": "e no entanto devemos continuar vivendo a vida que escolhemos quando éramos outros,"
+  },
+  {
+   "ini": 256.6,
+   "fim": 262.7,
+   "texto": "então um pouco dessa nossa mudança ao longo da vida, quem a gente era, quem a gente trabalhou para ser,"
+  },
+  {
+   "ini": 262.7,
+   "fim": 272.7,
+   "texto": "que a gente é hoje, essa questão intergeneracional, como que uma experiência da mãe dela,"
+  },
+  {
+   "ini": 272.7,
+   "fim": 287.4,
+   "texto": "a experiência que ela conseguiu ter, e ela, como que ela vai repercutindo a visão para os filhos,"
+  },
+  {
+   "ini": 287.4,
+   "fim": 291.9,
+   "texto": "ela vê pessoas completamente diferentes, então por mais que ela tenha muito embate com a filha,"
+  },
+  {
+   "ini": 291.9,
+   "fim": 296.9,
+   "texto": "ela tem aquela admiração, porque a filha está conseguindo realizar tudo que ela não sabe nem verbalizar,"
+  },
+  {
+   "ini": 296.9,
+   "fim": 303.1,
+   "texto": "e por mais que ela superprotège o filho, ela tem uma ogeriza, aquele papel que ele ocupa,"
+  },
+  {
+   "ini": 303.1,
+   "fim": 309.3,
+   "texto": "e como que ele está começando a agir com a nova Nora, né, e aí ela vai mostrando essa dicotomia,"
+  },
+  {
+   "ini": 309.3,
+   "fim": 316.4,
+   "texto": "o que ela pensa no caderno, e o que ela viu, o que ela está fazendo, né,"
+  },
+  {
+   "ini": 316.4,
+   "fim": 322.6,
+   "texto": "e ela fala, eu estou mais familiarizada com o pecado do que com a coragem e a liberdade,"
+  },
+  {
+   "ini": 322.6,
+   "fim": 329.4,
+   "texto": "então assim, cara, eu estou apaixonada com esse livro, assim, já estou pensando em"
+  },
+  {
+   "ini": 329.4,
+   "fim": 335.4,
+   "texto": "quantas pessoas que eu vou presentear assim, porque é um livro muito importante sobre"
+  },
+  {
+   "ini": 335.4,
+   "fim": 342.6,
+   "texto": "o papel da mulher do homem, os papéis ocupados ao longo da história, sobre relações familiares"
+  },
+  {
+   "ini": 342.6,
+   "fim": 350.3,
+   "texto": "intergeracionais, sobre as próprias dicotomias internas de cada um de nós, nossa, assim, é lindo,"
+  },
+  {
+   "ini": 350.3,
+   "fim": 354.8,
+   "texto": "eu quero ouvir com o Maldi Livro, agora eu quero é comprar ele físico para ler de novo,"
+  },
+  {
+   "ini": 354.8,
+   "fim": 361.8,
+   "texto": "rabiscando, mas eu também, como os trechos são muito lindos assim, acabei tomando notas aqui,"
+  },
+  {
+   "ini": 361.8,
+   "fim": 364.9,
+   "texto": "espero que vocês curtam também essa resenha, beijo."
+  }
+ ]
+}

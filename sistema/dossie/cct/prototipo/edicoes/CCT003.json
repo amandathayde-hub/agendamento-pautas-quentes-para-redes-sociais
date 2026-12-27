@@ -1,0 +1,143 @@
+{
+ "area": "COMPLIANCE E ACORDOS",
+ "num": "#003",
+ "selo": "Livro autoral · 2026",
+ "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Por que uma empresa procura o Estado para negociar um acordo? E por que o Estado aceita?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O ponto de partida",
+   "titulo": "Duas perguntas diferentes",
+   "lista": [
+    [
+     "01",
+     "<b>Pilares</b>: uma pergunta “para fora” da autoridade. Por que o infrator vai procurá-la para negociar?"
+    ],
+    [
+     "02",
+     "<b>Justificativas</b>: uma pergunta “para dentro”. Por que a autoridade abre mão de punir para conceder benefícios?"
+    ]
+   ],
+   "ref": "ATHAYDE, 2026, caps. 6 e 7."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Os 5 pilares",
+   "titulo": "O que leva o infrator até a mesa de negociação",
+   "lista": [
+    [
+     "01",
+     "Alto risco de detecção (credibilidade investigativa)"
+    ],
+    [
+     "02",
+     "Receio de severas punições (credibilidade sancionatória)"
+    ],
+    [
+     "03",
+     "Transparência e clareza da negociação"
+    ],
+    [
+     "04",
+     "Previsibilidade dos benefícios e garantia da regra de ouro"
+    ],
+    [
+     "05",
+     "Segurança jurídica quanto à cooperação institucional"
+    ]
+   ],
+   "ref": "ATHAYDE, 2026, cap. 6."
+  },
+  {
+   "tipo": "tese",
+   "rot": "1ª tese",
+   "titulo": "Pilares se fortalecem todos os dias",
+   "citacao": "Serão descritos os 5 (cinco) pilares essenciais que a autoridade pública deve fortalecer diariamente para atrair os agentes privados a procurarem seu Programa de Acordos Sancionadores.",
+   "corpo": "Sem eles, o programa corre o risco de virar letra morta.",
+   "ref": "ATHAYDE, 2026, cap. 6."
+  },
+  {
+   "tipo": "tese",
+   "rot": "2ª tese",
+   "titulo": "A regra de ouro dos acordos",
+   "citacao": "quem celebra acordo com as autoridades públicas não deve ficar em posição jurídica pior do que quem não celebra",
+   "ref": "ATHAYDE, 2026, item 6.4."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Justificativas gerais",
+   "titulo": "Valem para todos os acordos sancionadores",
+   "lista": [
+    [
+     "01",
+     "Cessação imediata da prática ilícita"
+    ],
+    [
+     "02",
+     "Assunção de obrigações (de não fazer, de fazer e de pagar)"
+    ],
+    [
+     "03",
+     "Dissuasão de práticas ilícitas futuras"
+    ],
+    [
+     "04",
+     "Aprimoramento das leis e das regras infralegais"
+    ],
+    [
+     "05",
+     "Eficiência e efetividade das investigações e dos processos"
+    ],
+    [
+     "06",
+     "Sanção aos demais infratores (se houver)"
+    ]
+   ],
+   "ref": "ATHAYDE, 2026, item 7.1."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Justificativas específicas",
+   "titulo": "Só nos acordos de conformidade e cooperação",
+   "lista": [
+    [
+     "01",
+     "Detecção de práticas ilícitas de difícil detecção"
+    ],
+    [
+     "02",
+     "Obtenção de provas documentais e informações"
+    ],
+    [
+     "03",
+     "Alavancagem investigativa: “como um novelo de lã sendo desfeito pelas autoridades públicas”"
+    ]
+   ],
+   "ref": "ATHAYDE, 2026, item 7.2."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Conclusão",
+   "titulo": "Uma visão ampla, não míope",
+   "citacao": "Essas justificativas devem ser analisadas conjuntamente, sem dar peso demasiado a uma em detrimento da outra.",
+   "ref": "ATHAYDE, 2026, cap. 7."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda. <i>Tratado de Direito dos Acordos Sancionadores no Brasil</i>: teoria geral, acordos em espécie e guia prático de negociação. Marcial Pons, 2026."
+  }
+ ],
+ "obra": {
+  "tipo": "Livro",
+  "titulo": "Tratado de Direito dos Acordos Sancionadores no Brasil: teoria geral, acordos em espécie e guia prático de negociação",
+  "linha": "Amanda Athayde · Marcial Pons, 2026",
+  "capa": "capas/tratado.jpg",
+  "capa_w": 440,
+  "fs_h1": 50,
+  "fundo": "rosa"
+ }
+}

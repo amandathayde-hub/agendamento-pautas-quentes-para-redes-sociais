@@ -1,0 +1,105 @@
+{
+ "area": "COMÉRCIO INTERNACIONAL",
+ "num": "#017",
+ "cta_ler": "Saiba mais no meu site, na aba <b>Outras publicações</b>.",
+ "obra": {
+  "tipo": "Guia oficial · SDCOM",
+  "rotulo": "Título do guia",
+  "titulo": "Guias Processual e Material de Interesse Público em Defesa Comercial (versão consolidada)",
+  "linha": "Coordenação geral: Amanda Athayde · SDCOM/Ministério da Economia, 2019-2020",
+  "capa": "capas/guia_ip_2020.png",
+  "capa_w": 390,
+  "fs_titulo": 23,
+  "fundo": "roxo"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Uma medida antidumping pode deixar de ser aplicada por interesse público?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "De onde falo",
+   "titulo": "Coordenei e redigi este guia",
+   "corpo": "Como Subsecretária de Defesa Comercial e Interesse Público (SDCOM), fiz a coordenação geral e integrei a redação das versões preliminar (abr. 2019) e consolidada (jan. 2020). O guia reúne num só documento o Guia Processual e o Guia Material de avaliação de interesse público em defesa comercial, com um novo Questionário de Interesse Público.",
+   "ref": "SDCOM, Guia de Interesse Público, 2020, p. 2-3 e 8-9."
+  },
+  {
+   "tipo": "tese",
+   "rot": "A pergunta central",
+   "titulo": "O que a avaliação quer responder",
+   "citacao": "a imposição da medida de defesa comercial impacta a oferta do produto sob análise no mercado interno, de modo a prejudicar significativamente a dinâmica do mercado nacional?",
+   "nota": "A análise considera preço, quantidade, qualidade e variedade, e os elos a montante, a jusante e a própria indústria.",
+   "ref": "SDCOM, Guia de Interesse Público, 2020, p. 10."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Como chegamos aqui",
+   "titulo": "De interesse nacional a interesse público",
+   "linha_tempo": [
+    [
+     "1995",
+     "Decretos 1.602 e 1.751: cláusula de “interesse nacional”"
+    ],
+    [
+     "2012",
+     "Resolução CAMEX 13 cria o GTIP"
+    ],
+    [
+     "2019",
+     "Avaliação passa à SDCOM"
+    ],
+    [
+     "Out. 2019",
+     "Decisão final passa ao GECEX"
+    ]
+   ],
+   "ref": "SDCOM, Guia de Interesse Público, 2020, p. 7-8."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Os dados do guia",
+   "titulo": "135 avaliações, de 1995 a nov. 2019",
+   "nums": [
+    [
+     "121",
+     "avaliações concluídas, e 14 em curso"
+    ],
+    [
+     "99",
+     "avaliações de 2012 a nov. 2019, contra 33 até 2011"
+    ],
+    [
+     "90,4%",
+     "dos casos envolviam direito antidumping definitivo"
+    ],
+    [
+     "26,7%",
+     "dos casos tinham a China como origem (36 casos)"
+    ]
+   ],
+   "ref": "SDCOM, Guia de Interesse Público, 2020, p. 71-77."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O resultado",
+   "titulo": "Em mais da metade dos casos, a medida mudou",
+   "citacao": "em 57,9% houve a alteração, extinção, não aplicação ou suspensão da medida de defesa comercial por razões de interesse público",
+   "nota": "Nos outros 42,1% das 121 avaliações concluídas, a medida foi mantida, prorrogada ou reaplicada.",
+   "ref": "SDCOM, Guia de Interesse Público, 2020, p. 74."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Para ler hoje",
+   "titulo": "Um documento histórico",
+   "corpo": "O guia mostra como a avaliação de interesse público foi estruturada no Brasil. O próprio texto avisa: o Guia Material e o Questionário “não são vinculativos e não possuem caráter de norma” (p. 11).",
+   "alerta": "Este guia foi substituído. O MDIC o mantém no site como versão antiga, e há normas posteriores, como a Portaria SECEX 282/2023. Para casos atuais, consulte as regras vigentes.",
+   "ref": "SDCOM, Guia de Interesse Público, 2020."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "BRASIL. Ministério da Economia. SECINT. SECEX. Subsecretaria de Defesa Comercial e Interesse Público. <i>Guias processual e material de interesse público em defesa comercial</i>. 2. ed. (versão consolidada). Brasília: SDCOM, 2020. Coordenação geral: Amanda Athayde Linhares Martins Rivera."
+  }
+ ],
+ "paleta": "petroleo"
+}

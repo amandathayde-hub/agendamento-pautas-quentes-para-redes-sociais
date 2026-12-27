@@ -1,0 +1,262 @@
+==== 258 261
+2 Direito Empresarial Café com Leite, um gole de conhecimento jurídico na sua rotina.
+10 Olá, eu sou Amanda Athayde, mineira, formada na UFMG e cruzeirense na origem, com passagem
+16 em São Paulo, no Largo São Francisco, USP e hoje, Candanga, Fluminense e UNB de
+22 coração.
+23 Eu sou casada, mãe do Pedro de 7 anos.
+25 Pedro Athayde, livre para o Real Madrid, Paris, Chelsea e Fluminense.
+30 E do Lucas de 5 anos.
+32 Lucas Athayde, eu, o Pedro, o chefinho, Greasy, Spider e seus amigos espetaculares e pronto.
+38 Além de tutora do Vira Lata Farofa.
+41 A proposta do Direito Empresarial Café com Leite é simples.
+44 Torna o Direito Empresarial mais leve, acessível e presente no seu dia a dia, como um bom
+50 café com leite que te acompanha na rotina diária.
+53 Seja no caminho para o trabalho, na volta para casa, durante o café ou até na hora
+56 de fazer o exercício físico.
+58 O podcast está aqui para trazer um gole de conhecimento jurídico sem complicação.
+63 Se quiser navegar pelos episódios, não deixe de acessar o nosso site podcast.direitempresarialcafeconleite.
+69 E também nas nossas redes sociais.
+71 Instagram, arroba direitempresarialcafeconleite, no YouTube, professor Amanda Athayde e no
+76 LinkedIn Amanda Athayde.
+78 Vamos comigo então para a próxima xícara de café com leite?
+82 A nossa xícara de café com leite de Direito Empresarial de hoje vai tratar
+85 da teste doutorado agora livre também da autora Júlia Flores Chute, intitulada Compliance
+92 instrumento de privatização da tutela do Direito Penal levado a processo que foi
+98 escrita em espanhol fruto da doutorado da Júlia em Salamanca.
+104 E para isso a gente vai ter a alegria de contar com a participação da própria autora
+108 para comentar a sua pesquisa e o seu livro.
+111 A Júlia é formada em Direito pela PUC Rio Grande do Sul, mestre e doutora pela Universidade
+116 de Salamanca na Espanha.
+118 Ela é promotora de justiça do MP do Rio Grande do Sul e membro auxiliar na presidência
+123 do CNMP.
+124 Júlia é uma alegria enorme você ter aceitado o convite para participar do nosso
+127 podcast por apresentar de um modo simples curto e gostoso esse tema da sua visão
+133 portanto sobre os crimes empresariais e sobre o complexo.
+138 Oi Amanda tudo bem?
+139 Bom primeiramente quero dizer o quanto eu estou feliz de poder estar no seu podcast
+147 e mais do que isso posso dizer que até um pouco emocionada porque sou um ouvinte fiel
+153 do direito empresarial café com leite há mais de ano com certeza e com muita
+160 sinceridade eu posso dizer que esse podcast ele se trata de verdadeira sala de aula
+164 uma sala de aula um tanto móvel porque eu sou promotora de justiça ainda não cheguei
+170 a capital do meu estado então ainda estava no Rio Grande do Sul estava
+177 trabalhando na comarca de Rio Grande que fica a 350 km de Porto Alegre
+183 então eu ouvindo o podcast para lá e voltava ouvindo para cá, para Porto Alegre.
+190 Então é muito muito satisfatório para mim hoje estar aqui porque definitivamente
+197 o que está conseguindo a partir desse podcast é algo muito raro.
+203 Você acaba iluminando temas muito densos do direito empresarial com uma abordagem
+208 de fato leve, acessível e ao mesmo tempo muito profundo.
+215 Então não se trata apenas de democratizar o acesso ao conhecimento mas
+219 também de fomentar uma cultura jurídica dando aos convidados, aos nossos
+226 ouvintes a possibilidade de revisitar uma bibliografia que às vezes até mesmo
+233 natureza clássica internacional, nacional e também ao mesmo tempo ter a capacidade
+240 de acompanhar temas muito contemporâneos que passam quase que na imediatividade
+248 dos seus comentários aqui no podcast. Então de verdade é um privilégio muito grande
+254 mas acima de tudo além de me transformar nesse momento de aluna e entrevistada
+262 é muito muito muito satisfatório poder dar uma visão de Ministério Público
+271 nesse espaço que trabalha o direito empresarial.
+274 Então é bem simbólico daqui a pouco estar aqui hoje, confesso que eu não
+279 recordo se já tivemos nesse podcast um promotor de justiça mas hoje
+284 especialmente por integrar um grupo de trabalho no Conselho Nacional do
+288 Ministério Público voltado à construção e disseminação de
+293 diretrizes nacionais sobre a atuação do parquet brasileiro na temática da
+299 resolvência é muito muito especial para mim também poder estar aqui e também
+305 colocar essa visão do Ministério Público mas no dia de hoje voltado à
+311 questão de crimes empresariais então muito obrigado espero poder contribuir
+317 com a análise mais da minha tese mesmo e que seja enriquecedora também
+323 esse esse podcast. Então Júlia conta para a gente aqui qual que foi a sua
+328 motivação para escrever sobre esse tema que trata portanto de compliance
+332 e direito penal como que você entende né chegou a esse tema da função do
+338 processo penal diante desses contextos de crimes empresariais.
+344 Bom Amanda, com relação a minha motivação faz bem.
+349 O tema da responsabilidade penal da pessoa jurídica por incrível que pareça
+353 ele acaba por me entregar desde os bancos da faculdade.
+357 Eu sou a igreja da PUC do Rio Grande do Sul e eu graduei em direito no ano de 2011
+363 e lembro com muita nitidez de uma prova de direito penal foi ministrada a
+369 época pelo professor Marcelo Bertoguti em que a gente poderia escolher
+374 um dos temas propostos para redigir uma dissertação. Eu não te u-tubei, eu
+379 escrevi uma defesa veemente da capacidade ativa da pessoa jurídica
+383 em termos de arra penal. A época era um fascínio estritamente acadêmico com
+389 certeza e talvez um pouco provocativo até mesmo do professor que era era
+395 advogado da área criminal. Então diante desse cenário dogmático ainda
+401 reticente a responsabilização criminal dos entes coletivos eu busquei
+405 defender o meu ponto de vista. Pois bem, esse fascínio entretanto
+410 se transformou e ganhou um corpo praticamente institucional quando
+415 ingressei no Ministério Público. Eu apesar de ser já promotora de justiça
+420 desde 2014 eu já era concursada como assessora do Ministério Público do
+424 Rio Grande do Sul desde 2012. Então eu enfrento querendo ou não essa
+430 criminalidade aqui no âmbito estadual. Esse tipo de enfrentamento ele
+436 deixou de ser um ideal teórico para passar de fato a ser parte da minha vida
+442 cotidiana. Então foi a partir dali no exercício prático então da função
+448 especialmente durante a minha época como coordenadora do grupo de
+455 atuação de combate a criminalidade organizada que é o nosso GAECO,
+460 voltado esteticamente a combate a lavagem de dinheiro que emergiu o que
+465 chamar de verdadeira dor institucional quando a temática é criminalidade
+471 empresarial. Então o que eu posso dizer é que foram várias as vezes que a
+478 gente acabou diante da minha coordenação se deparando com esquemas
+482 bem sofisticados ocultação patrimonial, movimentação de valores ilícitos,
+488 fraude sistêmica contra o estado e contra o mercado, operados sempre por
+494 pessoas jurídicas, às vezes de fachada, mas às vezes não de fachada mas
+499 simplesmente por intermédio desse véu da pessoa jurídica para tornar a fraude
+504 muito mais difícil elucidação. Então não rara vez acabávamos nos vendo
+512 impedidos de dar continuidade às investigações ou de alcançar
+516 efetivamente a responsabilização esse caso criminal simplesmente porque a
+522 investigação brasileira não reconhecia, se não de forma muito tímida, a legitimidade
+527 ativa da pessoa jurídica para crimes que não sejam contra o bem jurídico
+532 meio ambiente. Então, em razão desse véu, muitas vezes a gente não tinha
+538 a capacidade investigativa de chegar à pessoa física responsável. Então foi
+546 essa lacuna normativa muito mais que uma falha técnica, pode dizer até
+551 mesmo que é uma opção legislativa que representa uma oportunidade desperdiçada
+557 que foi o tema, o título do meu livro. A minha tese traduzida para o português
+565 eu transformei nesse livro que é o desperdício do compliance criminal do
+569 Brasil. Então foi exatamente esse sentimento que me levou a investigar
+574 academicamente o tema no meu mestrado e no meu doutorado, uma frustração
+579 com a impotência legal diante dessas estruturas empresariais arquitetadas para
+585 delinquir e nesse contexto que vim então me mergulhar nesse doutorado com
+592 foco comparado na experiência espanhola, especialmente como eles lá articulam
+598 a responsabilidade penal da pessoa jurídica com o instituto do compliance,
+604 dentro de uma racionalidade que combina evidentemente uma política
+607 criminal e a análise econômica do direito. Então concluindo aqui a premissa
+614 que moveu a construção da tese é simplesmente a impunidade custa caro,
+621 custa o Estado que investiga sem alcançar resultado, custa a sociedade
+625 que assiste a corrosão das instituições e custa também ao mercado
+631 que opere em ambiente de assimetria e concorrência desleal. Sobre a lente
+636 da análise econômica do direito, eu defendo que a ausência da responsabilidade
+641 penal dessa pessoa jurídica representa um desincentivo à integridade e mais
+646 do que isso, um incentivo perverso à externalização de riscos ilícitos
+651 por parte de organizações que sabem que não serão alcançadas pelo sistema
+655 penal. É claro que eu não pretendi em nenhum momento da minha tese
+661 criticar qualquer instituição ou quaisquer agentes, mais do que isso,
+667 pretendi jogar holofotes para esse desperdício brasileiro de energia
+671 investigativa, recursos públicos que são tanto escassos diante dessa
+677 falta de potencial normativo. O modelo espanhol por outro lado com todos
+683 os limites e críticas que o seu povo tem, apresenta como um referencial
+689 importante, especialmente para alinhar esses incentivos legais que depois eu
+694 falarei com um pouquinho de mais calma e a responsabilidade penal da pessoa
+699 jurídica, incentivando de fato a disseminação desses mecanismos
+704 internos de autorregulação empresarial. A gente não precisa ir até a
+709 legislação espanhola para identificar a nossa própria lei de
+713 lavagem de dinheiro quando ela fala ali na sua área da prevenção à
+718 lavagem, ela estipula que um dos deveres administrativos das pessoas
+723 obrigadas é a manutenção desses controles internos buscando e fomentando
+730 a governança. Então não precisamos ir até a legislação espanhola para ver
+737 o fomento do nosso legislador à governança empresarial, mas sim como
+743 a gente vai alocar os incentivos vinculados ao compliance e essa seara
+750 de responsabilização que é a criminal. Pois bem, em outras palavras, na Espanha
+755 o compliance não é visto simplesmente como um feite institucional, mas
+760 verdadeiro instrumento de defesa penal da organização e ao mesmo tempo
+765 verdadeiro critério de prevenção e seletividade estatal no que se refere
+770 ao seu híbrido puniente. Portanto, escrever essa tese foi essa dor concreta que eu
+776 vivi no chão do MP, como promotora de justiça de base, reconhecendo que o
+782 Estado sozinho não dá conta da criminalidade econômica quando ela se
+786 esconde por trás de pessoas jurídicas complexas e muitas vezes
+792 internacionalizadas. E mais do que isso, a convicção de que não basta
+797 narrar a falência dessas ferramentas tradicionais, é preciso sim propor
+802 alternativas jurídicas sólidas e economicamente viáveis e, además,
+809 institucionalmente maduras, ainda que essa maturidade seja identificada em
+813 outro país. Então, o Brasil ele não pode, do meu
+818 ponto de vista, adiar mais esse debate. A responsabilidade penal da pessoa
+822 jurídica e da forma como ela vier ou poderá vir a ser articulada com o compliance
+828 não é um tema de vanguarda acadêmica, mas verdadeiramente uma necessidade
+833 concreta de governança democrática e de integridade sistêmica. A pergunta que
+839 me moveu é direta. O que nos impede de encarar a realidade e, com base nela,
+845 adotar as medidas capazes de restaurar, ainda que parcialmente, a
+851 estabilizar o progresso em termos de segurança pública, equidade de mercado e
+856 justiça penal efetiva? Pois bem, isso na prática foi a pergunta que me levou a
+862 estudar esse tema com mais afim. Então, vamos começar. Sua tese aborda o
+867 compliance na tutela do direito penal e como que isso se manifesta no
+872 contexto empresarial. Conta pra gente aí essa perspectiva, sua vinda, portanto,
+877 do penal? É muito importante que essa análise de risco seja casuística, porque
+882 de nada adianta um protocolo de compliance que venha a ser simplesmente
+890 adaptado no caso concreto. A gente precisa que seja feito um
+897 diagnóstico muito bem elaborado de cada empresa que pretenda estar dentro
+903 dessa cultura de integridade. Então, voltando aqui a essa colaboração, é
+911 importante alocar como ponto central dessa necessidade a verdadeira
+917 incapacidade por parte do Estado de controlar de uma maneira eficiente
+922 todos os espaços de criminalidade econômica e empresarial, passando aí,
+928 evidentemente, fazer sentido uma busca na iniciativa privada de uma
+933 espécie de corresponsabilidade por esse cumprimento das sinalidades do
+938 direito penal, sobretudo nessa área da prevenção e até mesmo na contenção
+944 de dados. Não vai se estar, como eu disse, substituindo o Estado, mas fazendo
+949 essa verdadeira complementação funcional. A gente sabe, acima de tudo, além da
+955 escassez de recursos humanos e materiais do Estado, que quando a gente fala de
+961 atividade empresarial, a gente tem uma gama de possíveis atividades que seria,
+968 é basicamente impossível pretender que o Estado tenha tecnicamente a
+972 capacidade de investigar cada ramo de atividade empresarial, até mesmo agora
+979 alvo de tanta celeuma no nosso país, o próprio agro. Então, o Estado ele
+985 não dispõe de expertos de todas as áreas para poder alocar dentro de
+990 GAECOS, do Ministério Público, ou de Forças Tarefas da Polícia Civil, ou seja,
+996 então, faça imprescindível, de fato, essa colaboração público e privada.
+1002 Então, buscando, evidentemente, o compliance, por assim privatizar de
+1008 alguma medida essa função de garantir a legalidade e a própria integridade
+1013 das práticas empresariais. Esse raciocínio, evidentemente, ele está alinhado a lógica
+1021 daquilo que se entende por direito penal premial. Em vez da gente pretender que o
+1028 compliance venha a ser significado como um elemento punitivo, que apenas venha
+1035 a agravar a situação da empresa quando há uma falha ou uma opção, a proposta é,
+1040 evidentemente, tratá-lo como um incentivo, um mecanismo que visa incentivar a cultura
+1046 da integridade. Tem um livro que eu adoro, que é o livro chamado Free Economics, ele não é da
+1052 área jurídica, mas ele trabalha muito sobre essa questão de análise econômica e de
+1056 incentivos, e ele fala exatamente que a pedra de toque de qualquer um de nós é o
+1064 incentivo. Então, como pode o legislador alinhar a responsabilidade penal da pessoa
+1070 jurídica e o compliance? E é por meio de uma mitigação, um sancionamento ou até mesmo
+1078 uma exclusão desse sancionamento, ou seja, a empresa que vem investir em governança,
+1085 que vem analisar de uma maneira séria e robusta os riscos da sua atividade
+1090 empresarial, que vem implementar controles eficazes, ela deve ser reconhecida como
+1095 verdadeira parceira do Estado, e nessa medida, portanto, premiada ou com essa
+1102 atenuação da responsabilidade penal, ou até mesmo com a sua própria exclusão.
+1109 Então, na tese, eu venho sustentar que um programa de compliance efetivo deve ser
+1114 analisado dentro da teoria daquela que a gente chama há muito tempo no nosso direito penal
+1120 de imputação objetiva, e deveria o compliance servir como um verdadeiro parâmetro para a gente
+1127 verificar se a atuação da pessoa jurídica, no caso concreto, ela se manteve ou não
+1133 dentro daquilo que se tem de risco permitido, dentro daquela sociedade que o Urschbeck há
+1141 muito já fala de uma sociedade de riscos, a gente tem que, dentro do caso concreto, averiguar se a
+1149 pessoa jurídica que executou esses riscos, ela estava dentro daquilo que se entende de risco
+1154 permitido, e aí averiguar se ela merece ou não ser sancionada. Então, se a organização tiver
+1162 adotado as medidas esperadas de uma estrutura dirigente, se ela mapeou os riscos, monitorou
+1168 as atividades, adotou planos de resposta, e ainda assim houve uma violação por parte do agente
+1175 individual, pode-se reconhecer que o fato típico, embora formalmente praticado, não teria ultrapassado
+1183 o risco juristicamente tolerado. Então o compliance vira um critério muito objetivo para
+1189 se permitir esse afastamento da responsabilidade penal. E claro, na minha tese eu acabo tratando
+1198 sobre algumas formas de responsabilidade penal da pessoa jurídica, algumas doutrinas como a
+1204 heterorresponsabilidade, a autoresponsabilidade, que ficaria um pouco mais expenso do que abordar
+1210 aqui, mas eu quero deixar muito claro que o ponto central de análise está sobre essa atividade
+1217 dentro do risco permitido, e valendo-me do compliance para que seja o ponto de aferição
+1224 central dessa questão. Então, essa concepção permite que o Estado distinga com mais precisão
+1232 as pessoas jurídicas que operam dentro daquilo que se entende por governança, mas sofreram
+1239 mais desvios internos que não estavam facilmente previstos, pelo menos, daquelas que deliberadamente
+1249 negligenciam os seus deveres de governança e acabam fomentando contas delitivas. Portanto,
+1257 se trata de uma racionalização seletiva da atuação penal que permite tanto evitar
+1263 a impunidade quanto um excesso repressivo. O que se está em jogo de verdade é essa mudança
+1271 de paradigma. Não se pretende, com essa análise de desperdício do compliance criminal
+1277 dentro da legislação brasileira, fomentar a qualquer custo uma punição das organizações,
+1286 mas sim, trazer-las como aliados do Estado para a gente ter a capacidade de, dentro dos
+1295 partidos das empresas, ter elos de prevenção criminosa. Trata-se de um direito penal que
+1303 venha a dialogar com essa análise econômica, reconhecendo a complexidade dessas estruturas
+1308 empresariais e, mais do que isso, reconhecendo a incapacidade do Estado de atender todo
+1314 esse tipo de investigação e exigindo, como faz a legislação espanhola, dentro dos requisitos
+1321 essenciais ao reconhecimento de um compliance donor, alocando as investigações internas,
+1329 que nós abordaremos em seguida, com um mecanismo que vai unir os resultados dessas
+1336 investigações por um compliance officer, que pode ser uma pessoa física, um escritório,
+1341 dentro ou fora da pessoa jurídica, ao Estado. Os elementos de investigações que identificaram
+1348 algum ilícito dentro da empresa terão que comunicar esse parceiro que será o Estado da
+1354 pessoa para que, sim, não se violando de forma como o IIS puniente, que possa as autoridades
+1363 de persecução criminal, a partir desses elementos trazidos pela pessoa jurídica, dar
+1369 um encaminhamento a ou complementação de investigações, e aí por parte ou de polícia,
+1374 ou do Ministério Público, ou já por uma possível denúncia. Então, ao se reconhecer o compliance
+1382 com o mecanismo de privatização da tutela penal, até se propõe que o Estado deixe de agir
+1390 exclusivamente de uma maneira ex post, punindo as condutas já consumadas, passando a agir
+1396 também ex ante, induzindo padrões de integridade e fomentando uma nova cultura jurídica empresarial,
+1403 na qual o risco penal se torna um dado muito relevante da equação de governança corporativa.
+1411 Resumindo, a proposta incentivada e fomentada no livro é um modelo de responsabilização penal
+1420 da pessoa jurídica, orientado não, entre aspas, vingança estatal, simplesmente punitivo,
+1429 mas visa assim a promoção de um ambiente de negócios muito mais íntegro, competitivo e sustentável,
+1437 passando o compliance nesse contexto de ser um mero protocolo para ser verdadeiro elo entre o
+1444 direito penal, a governança e a política pública.
+1447 Então, na sua visão, qual que é a importância das investigações internas e da cooperação
+1452 entre as empresas e os órgãos de perseguição penal? E como que as empresas podem conduzir
+1458 investigações internas que sejam eficazes, na sua visão?
+1461 Bom, Amanda, as investigações internas ocupam um eixo, um lugar central na proposta de
+1468 reorganização do sistema penal econômico que a TES defende. Elas são uma manifestação mais
+1474 concreta da chamada privatização da tutela penal, pois elas representam de uma forma
+1481 própria o dever, a responsabilidade da empresa em apurar os seus mecanismos próprios e dentro
+1490 da sua estrutura organizacional os fatos potencialmente ilícitos que envolvem a sua
+1495 atuação ou de seus colaboradores. E aqui, em vez de...

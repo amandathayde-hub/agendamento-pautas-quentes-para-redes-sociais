@@ -1,0 +1,89 @@
+{
+ "area": "ESPORTES E NEGÓCIOS",
+ "num": "#016",
+ "cta_ler": "Leia a íntegra no JOTA. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+ "obra": {
+  "tipo": "Artigo de jornal · JOTA",
+  "rotulo": "Título do artigo",
+  "titulo": "SAF, CVM e o Cade: novas interseções? Questões societárias do mercado de capitais e antitruste parecem se encontrar com a emoção do futebol",
+  "linha": "Athayde, Mamede e Monteiro de Castro · JOTA, 5 dez. 2023",
+  "logo": "capas/jota.png",
+  "fs_titulo": 21,
+  "recorte": {
+   "secao": "Mercado de capitais",
+   "sub": "",
+   "linha": "05/12/2023",
+   "logo_h": 90,
+   "fs": 30
+  },
+  "fundo": "rosa"
+ },
+ "cards": [
+  {
+   "tipo": "capa",
+   "titulo": "Comprar ações do time do coração: investimento ou paixão?"
+  },
+  {
+   "tipo": "texto",
+   "rot": "O ponto de partida",
+   "titulo": "A SAF abriu o futebol ao mercado de capitais",
+   "corpo": "A Lei 14.193/2021 criou a Sociedade Anônima do Futebol e deu aos clubes acesso a mecanismos de capitalização e financiamento, com regras de governança, controle e transparência. No JOTA, com Raíssa Mamede e Rodrigo Monteiro de Castro, perguntamos: que interseções isso cria com a CVM e com o Cade?",
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "CVM · Parecer de Orientação 41/2023",
+   "titulo": "O que a CVM esclareceu",
+   "lista": [
+    [
+     "1",
+     "Ações <b>Classe A</b>, exclusivas do clube, não podem ser negociadas em bolsa ou balcão"
+    ],
+    [
+     "2",
+     "A <b>debênture-fut</b> é instrumento próprio de financiamento da SAF"
+    ],
+    [
+     "3",
+     "<b>Fan tokens</b> e sites de apostas não são valores mobiliários"
+    ]
+   ],
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "O torcedor-investidor",
+   "titulo": "A CVM fez um alerta",
+   "citacao": "não obstante esse ser um comportamento legítimo por parte do investidor, os profissionais que atuam na cadeia de distribuição do produto não devem explorar esse lado passional para fins de promoção da oferta pública",
+   "nota": "Trecho do Parecer de Orientação CVM 41, citado no artigo.",
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "Fato relevante",
+   "titulo": "Notícia de futebol mexe com a cotação?",
+   "corpo": "A SAF está sujeita a uma enxurrada de notícias, verdadeiras e falsas. Identificar quais atos e fatos são capazes de influir na cotação será um desafio peculiar ao seu dever de informação.",
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "texto",
+   "rot": "E o Cade?",
+   "titulo": "Operações com SAF podem ter de ser notificadas",
+   "corpo": "Em 2022, o Cade pediu informações às três SAFs então existentes. Entendeu que operações envolvendo SAF devem ser notificadas previamente quando atingidos os critérios de faturamento do art. 88 da Lei 12.529/2011. Não aplicou penalidades: nos casos analisados, esses critérios não haviam sido atingidos ou a operação ainda não tinha sido concluída.",
+   "nota": "Artigo de dez. 2023. Vale conferir os precedentes mais recentes.",
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "tese",
+   "rot": "Concorrência além do mercado",
+   "titulo": "Por que a SAF tem regras próprias",
+   "citacao": "a concorrência entre as SAF´s vai além da tradicional concorrência de mercado, envolvendo aspectos esportivos e emocionais dos torcedores",
+   "ref": "ATHAYDE; MAMEDE; MONTEIRO DE CASTRO, JOTA, 2023."
+  },
+  {
+   "tipo": "cta",
+   "ref_bib": "ATHAYDE, Amanda; MAMEDE, Raíssa; MONTEIRO DE CASTRO, Rodrigo. SAF, CVM e o Cade: novas interseções? Questões societárias do mercado de capitais e antitruste parecem se encontrar com a emoção do futebol. <i>JOTA</i>, 5 dez. 2023."
+  }
+ ],
+ "paleta": "mostarda"
+}

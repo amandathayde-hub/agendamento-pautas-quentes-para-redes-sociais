@@ -1,0 +1,195 @@
+1440 E trouxe no nosso artigo, por favor.
+1442 Amanda, obrigado. Eu vou fazer um breve panorama da cláusula de não concorrência no Brasil.
+1447 O foco é o Cade, mas vou fazer também menção a um julgado recente do STJ interessante,
+1453 que de alguma forma corrobora as discussões tidas aqui.
+1457 E no final eu vou contar um pouquinho também das razões pelas quais a gente decidiu escrever esse artigo,
+1463 que tem quase que uma dose de provocação, mas que eu falo depois com mais calma.
+1470 Bom, pra começar, a cláusula de não concorrência, ela está inserida em dois grandes mundos do direito concorrência.
+1478 O primeiro deles é o controle de concentração, então determinadas transações que atingem critérios específicos
+1486 previstos na Lei 12.529, que é a lei de defesa da concorrência.
+1490 Eu não vou entrar aqui no mérito de quais são esses critérios, mas vale a nota mental de que são três.
+1499 Devem necessariamente serem aprovadas pelo Cade antes de implementadas.
+1505 Essas transações podem ser de diferentes naturezas, podendo ser uma fusão de iguais,
+1511 ou uma aquisição de participação acionária, ou uma aquisição de controle, ou uma GV,
+1517 ou mesmo um contrato entre concorrentes que preenchem determinados requisitos,
+1522 que é o que a gente chama de contratos associativos e por aí vai.
+1526 Quando o Cade examina essas transações, alguns aspectos são levados em consideração,
+1533 dentre eles a extensão ou a legalidade de eventual cláusula de não concorrência
+1539 estipulada no contrato submetido ao Cade.
+1543 Então, caso o Cade entenda que há um excesso ou que aquela cláusula não é apropriada,
+1551 ele pede para as partes adequarem aquela cláusula.
+1557 E o outro mundo em que cláusulas de não concorrência aparecem
+1560 é o que a gente chama de controle de condutas, que são cláusulas já estabelecidas,
+1565 que podem ferir os princípios constitucionais da livre iniciativa e livre concorrência,
+1571 e portanto serem tidas como infração à ordem econômica.
+1576 Nesses casos, o Cade instaura formalmente um processo administrativo
+1581 em que as partes têm oportunidade de exercer contraditório,
+1588 a ímpar à defesa e depois de uma longa instrução,
+1591 o Cade pode decidir por puni-las ou não.
+1596 Pelo fato do primeiro mundo, que é o que eu chamei de controle de concentração,
+1600 aparecer com muito mais frequência no dia a dia dos advogados,
+1603 mas também das empresas, o nosso artigo tem como foco o controle de concentração,
+1611 daí porque a partir daqui tudo que a gente falar está relacionado com ele.
+1618 E começando um pouco mais a fundo, existe uma dificuldade grande ao explorar esse tema,
+1624 que é o fato de que essas cláusulas de não concorrência e também as discussões tidas no Cade
+1631 são geralmente mantidas como confidenciais.
+1637 Então é difícil mapear essas discussões,
+1642 entender para onde o Cade está indo, quais são critérios específicos considerados pelo Cade.
+1649 Então muito do que a gente coloca no artigo em termos de premissas,
+1653 em termos de comentários, derivam da nossa atuação própria como advogados
+1658 e também de alguns pouquíssimos casos em que pelo menos parte dessas discussões
+1664 são publicizadas.
+1667 Mas o que a gente pode dizer é que o Cade tende a adotar uma postura bastante aderente
+1674 ao artigo 1147 do Código Civil, em que há uma previsão de não concorrência pelo
+1680 prazo de 5 anos em situações envolvendo alienação de estabelecimento.
+1686 E é influenciado pelo artigo 1147 a duas súmulas no Cade, a súmulas 4 e 5,
+1694 que vão nessa mesma linha.
+1695 A súmula 4, ela permite cláusulas de não concorrência pelo prazo de 5 anos
+1703 contados da alienação, e a súmula 5 que permite a cláusula de não concorrência
+1709 durante a vigência de uma JV, que pode, se essa JV durar por um período superior
+1717 a 5 anos, pode acompanhar esse período.
+1721 Um parênteses rápido é que são pouquíssimos temas sumulados no Cade
+1727 e a cláusula de não concorrência é um desses poucos temas.
+1732 Então, a interpretação que se infere desses, tanto do Código Civil como dessas duas
+1741 súmulas, é que o Cade tende a permitir cláusulas de não concorrência com
+1747 duração de até 5 anos, que estejam relacionadas ao objeto do ato de
+1754 concentração ou da transação, tanto em termos das atividades econômicas
+1760 quanto também com relação à abrangência de atividades econômicas.
+1761 Então, se a gente está falando de um mercado afetado pela transação
+1767 cuja abrangência é nacional, a cláusula de não concorrência não pode
+1772 ser mais extensa do que esse limite territorial.
+1778 E da mesma forma, se a gente está falando da transação envolvendo o mercado X,
+1781 a cláusula de concorrência tem que acompanhar esse mercado X
+1784 e não poderia abranger outros mercados para além daqueles transacionados
+1789 ou objeto da transação.
+1792 Essa não é uma regra absoluta, né?
+1796 Há possibilidade de exceção e normalmente essas exceções
+1802 elas estão relacionadas a características específicas dos mercados
+1808 em que você pode precisar de mais de 5 anos para proteger aquele
+1813 investimento feito.
+1815 Seja pelo fato, e aqui pensando alto, você pode ter algum ciclo de maturação
+1821 superior a 5 anos, você pode ter, por qualquer razão,
+1825 a necessidade de investimentos vultuosos ou planos estratégicos de longo prazo
+1830 ou a necessidade de construção de relacionamento de longuíssimo prazo
+1835 com fornecedora e clientes que ultrapassa 5 anos.
+1839 Então, basicamente, se você tiver uma boa justificativa,
+1842 uma boa racionalidade econômica para uma cláusula de não concorrência
+1847 superior a 5 anos, é possível que o CAD admita alguma flexibilização.
+1854 No passado, nos parece que o CAD teria mais, talvez, bons olhos para essas exceções,
+1866 alguns exemplos em alguns mercados,
+1868 mas nos parece que atualmente há uma estabilidade nas discussões,
+1875 tendo o CAD adotado uma postura bastante conservadora,
+1880 quando, por qualquer razão, algum desses três critérios
+1884 fogem a essa regra de bolso que o CAD estabelece.
+1889 E aí tem uma outra dificuldade, que vale a pena dizer,
+1892 que quando a Superintendência Geral do CAD, que é um órgão técnico,
+1897 identifica alguma preocupação com relação a cláusulas de não concorrência,
+1901 ela permite que as partes adequem essas cláusulas, como eu comentei antes,
+1907 ou que elas fiquem à vontade para desafiar essas cláusulas perante o Tribunal do CAD,
+1913 que é como se fosse uma instância superior que toma a decisão definitiva.
+1920 O que as partes geralmente preferem é rapidamente adequar essa cláusula
+1927 para que não haja trazo na aprovação do CAD
+1930 e, consequentemente, na implementação da operação.
+1934 O que eu entendo do ponto de vista comercial e de negócio,
+1941 mas eu como advogado acho uma pena, porque muitas dessas discussões
+1945 que teria um fundamento para ser discutidas no Tribunal,
+1949 acabam por rapidamente morrer,
+1952 sem que as partes tenham tido oportunidade de aprofundar,
+1956 explorar, eventualmente apresentar um parecer jurídico ou mesmo econômico e por aí vai.
+1962 Então essa é uma das razões também pelas quais as decisões são muito rasas no CAD.
+1972 E a outra parte da minha fala é que teve uma discussão bastante recente do STJ
+1978 e no STJ permite-se uma discussão um pouco mais aprofundada
+1983 em que discutia a anulabilidade da cláusula de não concorrência ilimitada
+1990 sem nenhuma restrição temporal.
+1994 A relatora do caso, a ministra Nancy Hendrig,
+1998 concluiu que a falta, essa perpetuidade na cláusula
+2002 violaria princípios de livre concorrência e livre iniciativa
+2006 e também indicou ser cláusula de não concorrência
+2010 uma espécie de exceção do que deveria ser a implementação da operação.
+2019 Tudo isso mostra que existe um longo caminho,
+2022 tanto doutrinário como jurisprudencial, pela frente
+2026 para aparar essas várias aresas, porque é muito comum
+2030 e aqui no artigo a gente fala com bastante profundidade,
+2035 situações fácticas que fogem dessas regras.
+2038 E esse artigo que a gente fala de earnout,
+2040 que você tem a possibilidade de um pagamento posterior
+2043 ainda derivado da transação feita,
+2047 na nossa visão, essa previsão de earnout
+2051 mexeria um pouco com essa cláusula de não concorrência
+2054 e a Amanda vai falar com muito mais propriedade.
+2058 Então esse artigo, no final das contas,
+2060 é quase que um convite ao CAD e ao Judiciário,
+2067 consequentemente, de refletir sobre fatos
+2071 que podem alterar essas condições tidas como estáveis hoje pelo CAD.
+2079 Então fica aí essas várias sementes que a Amanda vai repassar
+2086 e aí a gente fica também, ficou à disposição para discutir,
+2090 para trocar figurinhas sobre esse tema
+2092 tão instigante e relevante para a nossa prática.
+2095 Bom, e ainda no nosso capítulo terceiro do artigo,
+2101 a gente então tentou fazer essa correlação
+2104 entre a cláusula de earnout e a cláusula de não concorrência.
+2108 Basicamente buscando responder
+2109 quando que começa a contagem do prazo da não concorrência.
+2114 E para isso a gente identificou alguns cenários
+2119 sobre o marco inicial da cláusula de não concorrência.
+2123 Portanto, quando os vendedores continuam como sócios,
+2127 em caso, portanto, de alienação parcial,
+2130 quando os vendedores deixam de possuir qualquer vínculo
+2134 com a empresa, em caso, portanto, de alienação total,
+2139 ou quando os vendedores continuam com o que a gente chama
+2144 como funcionários-chave após a alienação total.
+2150 Então a gente tenta destrinchar basicamente
+2153 cada um desses três cenários.
+2157 Para os casos em que a alienação
+2160 da participação societária é parcial
+2163 e, portanto, os alienantes, os vendedores
+2167 permanecem como sócios da empresa
+2169 juntamente com o adquirente,
+2171 a gente entende possível imaginar a possibilidade
+2174 do pagamento do earnout,
+2176 embora não seja a forma mais comum do pagamento diferido.
+2181 Nessas ocasiões em que os compradores
+2183 e os vendedores alienares se tornam mutuamente sócios,
+2187 é comum, portanto, a existência de acusos de sócios
+2190 determinando aos sócios a proibição de desempenharem
+2194 as mesmas atividades econômicas direto e indiretamente.
+2198 Então a gente entende que, efetivamente,
+2200 nesse cenário de uma alienação parcial,
+2203 essa lógica da cláusula de não concorrência
+2206 acaba não necessariamente se impondo,
+2209 nem tão pouco em si, de modo central,
+2213 a cláusula de earnout.
+2214 Uma situação diversa é naqueles casos de alienação total
+2219 ou de alienação da parcela remanescente
+2222 ou seja, essa alienação parcial anterior que a gente falou,
+2225 em que os alienantes, após essa alienação,
+2230 eles deixam de ter qualquer vínculo com a empresa,
+2232 seja um vínculo societário, um vínculo de trabalho,
+2236 como um vínculo trabalhista ou mesmo de administrador,
+2239 como o que a gente chama de funcionário-chave.
+2244 Então, mesmo havendo uma eventual previsão
+2249 de pagamento de earnout em um momento futuro,
+2252 nos parece então que o marco inicial da cláusula de não concorrência,
+2257 nesse caso de alienação total ou de alienação da parcela remanescente
+2261 da alienação parcial anterior,
+2263 ele deve estar atrelado à continuidade ou não
+2267 do recebimento de informações concorrencialmente sensíveis
+2271 pelos alienantes até o pagamento do earnout.
+2274 Porque pode ser que o alienante
+2278 faça jus ao recebimento de algumas informações concorrencialmente sensíveis,
+2282 mesmo após o seu afastamento da empresa,
+2286 já que ele pode ter o direito de acompanhar o desempenho da empresa
+2293 e o atingimento das metas estibuladas,
+2295 justamente para justificar esse pagamento do earnout.
+2299 Esse fluxo de informações que vai ser objeto de uma negociação específica
+2303 entre as partes, nos parece que ela é definidor
+2307 do termo inicial da cláusula de não concorrência.
+2311 Então, caso os alienantes deixem de receber
+2313 informação concorrencialmente sensíveis
+2316 desde o momento do fechamento do contrato de alienação e participação societária,
+2322 ainda que haja o pagamento de earnout,
+2325 nos parece que o termo inicial da cláusula de não concorrência
+2327 deve coincidir com o próprio fechamento do contrato de alienação
+2330 e participação societária.
+2332 Caso, porém, os alienantes continuem recebendo informações concorrencialmente sensíveis da empresa,
+2339 mesmo após o atingimento da empresa.
