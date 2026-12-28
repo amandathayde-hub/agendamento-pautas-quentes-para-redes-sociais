@@ -18,3 +18,9 @@ STORIES['luvas'] = {'cor': 'oliva', 'rot': 'COMÉRCIO INTERNACIONAL · QUIZ', 't
     'box': '<b>O direito continua existindo.</b> O que fica suspensa é a sua exigibilidade, isto é, a cobrança na importação.',
     'fonte': 'Fontes: Gecex, deliberações da 243ª reunião (26/11/2026); Resolução Gecex nº 995/2026 (DOU de 03/12/2026).'},
  ]}
+
+# Caixinha de perguntas semanal (a figurinha "Perguntas" é colocada no app, no espaço livre abaixo do texto)
+STORIES['caixinha'] = {'cor': 'terracota', 'rot': 'CAIXINHA DA SEMANA', 'telas': [
+   {'h1': 'Qual é a sua dúvida sobre concorrência, comércio internacional, compliance ou direito empresarial?',
+    'ps': ['As perguntas escolhidas viram Reel na semana seguinte, respondidas por mim.']},
+ ]}
