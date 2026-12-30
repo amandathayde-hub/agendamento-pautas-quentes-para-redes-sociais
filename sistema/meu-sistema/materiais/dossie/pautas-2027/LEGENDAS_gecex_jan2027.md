@@ -48,3 +48,15 @@ Salve e envie para quem redige contratos com cláusula arbitral.
 Fontes: STJ, REsp 2.023.615/SP; REsp 2.161.191/RJ (DJEN de 11/06/2026); AgInt nos EDcl no AREsp 3.159.957/MS (DJEN de 10/11/2026); CPC, art. 381; Lei 9.307/1996, art. 22-A.
 
 #Arbitragem #ProcessoCivil #STJ
+
+## cofig (seg 25/01/2027, 12h) — aguardando aprovação
+
+Quem exporta com Proex ou seguro de crédito público tem um novo manual de compliance a seguir. A Resolução Cofig nº 2/2026, publicada no DOU de 29/12/2026 e em vigor desde a publicação, substitui o manual de 2018 e se alinha à Recomendação da OCDE de 2019.
+
+O manual define o que o exportador apresenta (Declaração de Compromisso, formulário anual, formulário da operação e formulários complementares), o que leva à recusa e os sinais de alerta que abrem diligência aprofundada, como comissão de agente acima de 5% do contrato e mais de 50% do faturamento com governo. Acordo de leniência, ANPP e autodenúncia contam como medidas equivalentes a condenação.
+
+Salve e envie para quem cuida de compliance em empresa exportadora.
+
+Fonte: Resolução Cofig nº 2, de 23/12/2026, e Anexo Único (Manual de Procedimentos de Compliance para o Sistema de Apoio Oficial à Exportação).
+
+#Compliance #ComercioExterior #Anticorrupcao
