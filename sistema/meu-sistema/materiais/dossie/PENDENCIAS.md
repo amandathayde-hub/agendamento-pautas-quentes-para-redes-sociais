@@ -502,3 +502,7 @@
 - Tubos (Res. 994) movido de ter 26/01 18h para sex 29/01 12h (troca com CCT #033 de comércio em 26/01): IG 489017290 (uuid 245165397270743550) · FB 489017522 (uuid 5522663947790336865) · Story 489017657 (uuid -2154144247878302433).
 - Carrossel produção antecipada de prova (STJ), capa com árbitra e juiz: AGENDADO qua 27/01 12h · IG 489027305 · FB 489027442 · Story IG+FB 489027484. Cards no Drive: 1nH8-qmvSDy1HKDVAh0TGAbTc3RE9EQgg (card 1) a 1TEupMV4LPaF0VrN6NH26-4FSJx_EJVqO (card 8).
 - Vagas 25 e 29/01 (concorrência) ficam abertas para pautas quentes da próxima semana.
+
+## 30/12/2026
+- Carrossel Cofig (manual de compliance do apoio oficial à exportação), proposto para seg 25/01 12h, cor oceano: folha no Drive 1EZg5rt06Bm-ndAaoVszHci-bJJ1yzWQj. Aguardando aprovação.
+- Salvaguardas bilaterais: post de 28/12 12h já publicado (IG 489016734, FB 489016887) citando a notícia do MDIC de 21/12. Saiu a Portaria SECEX nº 563, de 28/12/2026 (DOU extra de 29/12/2026, vigência na publicação), segundo o Radar. Texto integral NÃO obtido (LegisWeb e gov.br sem o ato; DOU não acessado). Pedi o PDF à Amanda para conferir 157 artigos e prazos 170/295 dias antes de um post de atualização. Legenda corrigida sugerida para ela editar no app.
