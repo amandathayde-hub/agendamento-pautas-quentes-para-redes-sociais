@@ -1,0 +1,119 @@
+{
+  "area": "COMÉRCIO INTERNACIONAL",
+  "num": "#038",
+  "cta_ler": "Leia a íntegra no ConJur. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+  "obra": {
+    "tipo": "Artigo de jornal · ConJur",
+    "rotulo": "Título do artigo",
+    "titulo": "Novo onion spaguetti bowl",
+    "linha": "Amanda Athayde · ConJur, 23 out. 2023",
+    "logo": "capas/conjur.png",
+    "fs_titulo": 26,
+    "recorte": {
+      "secao": "ConJur · Comercial · Internacional",
+      "sub": "Amanda Athayde",
+      "linha": "23/10/2023",
+      "logo_h": 70,
+      "fs": 40
+    },
+    "fundo": "roxo",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Por que o comércio internacional virou assunto antitruste?"
+    },
+    {
+      "tipo": "texto",
+      "rot": "Camada 1 · Multilateral",
+      "titulo": "A OMC perdeu tração",
+      "lista": [
+        [
+          "1",
+          "Poucos acordos novos: as exceções são o de Facilitação do Comércio e o de Subsídios à Pesca"
+        ],
+        [
+          "2",
+          "Órgão de Solução de Controvérsias paralisado, após o bloqueio dos EUA à indicação de novos membros"
+        ],
+        [
+          "3",
+          "Acordos plurilaterais com resultados possíveis, mas limitados, como o de Compras Governamentais"
+        ]
+      ],
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 1º parágrafo."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Camada 2 · Regional",
+      "titulo": "Acordos regionais, com limites",
+      "corpo": "Os acordos regionais de comércio tratam de barreiras tarifárias e não tarifárias e de temas de vanguarda: cláusulas trabalhistas, padrões ambientais e obrigações ligadas a gênero.",
+      "nota": "Mas faltam mecanismos de enforcement, e negociar e internalizar esses acordos é politicamente difícil.",
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 2º e 3º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Camada 3 · Nacional, com efeitos externos",
+      "titulo": "O efeito Bruxelas",
+      "corpo": "Leis do bloco europeu acabam valendo, na prática, para quem quer vender para a UE. Exemplos citados:",
+      "lista": [
+        [
+          "1",
+          "A lei sobre desmatamento"
+        ],
+        [
+          "2",
+          "O CBAM, o ajuste de carbono na fronteira"
+        ],
+        [
+          "3",
+          "O FSR, regulamento sobre subsídios estrangeiros"
+        ]
+      ],
+      "nota": "Aplicação extraterritorial? Os europeus dizem que não: vale só para quem atua em seu território. Nuances.",
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 4º e 5º parágrafos."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Camada 4 · Privada",
+      "titulo": "ESG e a pergunta antitruste",
+      "citacao": "Autoridades antitruste ao redor do mundo têm debatido se e em qual medida concorrentes podem se alinhar estrategicamente com objetivos ESG mais amplos.",
+      "corpo": "E se as empresas de um setor quiserem metas de emissões de carbono zero para 2030, por exemplo?",
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 6º e 7º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Influxos recíprocos",
+      "titulo": "Sem respostas prontas",
+      "lista": [
+        [
+          "1",
+          "Haveria um safe harbour? Ou não há isenção antitruste, ainda que o objetivo seja legítimo? As dúvidas permanecem"
+        ],
+        [
+          "2",
+          "As autoridades holandesa, grega e europeia tentam pautar o debate"
+        ],
+        [
+          "3",
+          "Comércio internacional e concorrência não são temas descasados: os influxos são recíprocos"
+        ]
+      ],
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 7º e 8º parágrafos."
+    },
+    {
+      "tipo": "tese",
+      "rot": "A tese",
+      "titulo": "Um onion spaghetti bowl",
+      "citacao": "Cada uma das camadas do comércio internacional (multilateral, plurilateral, regional, nacional com efeitos externos) acaba sendo \"descascada\" e acaba desaguando em novas discussões antitruste.",
+      "corpo": "Essas discussões pedem uma perspectiva ampla, de empresas inseridas em cadeias globais de valor.",
+      "ref": "ATHAYDE, ConJur, 23 out. 2023, 9º e 10º parágrafos."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda. Novo onion spaguetti bowl. <i>Consultor Jurídico (ConJur)</i>, 23 out. 2023."
+    }
+  ],
+  "paleta": "grafite"
+}

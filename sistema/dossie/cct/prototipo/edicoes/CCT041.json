@@ -1,0 +1,126 @@
+{
+  "area": "CONCORRÊNCIA",
+  "num": "#041",
+  "cta_ler": "Baixe o livro gratuitamente no meu site, na aba <b>Livros organizados</b>.",
+  "obra": {
+    "tipo": "Livro organizado",
+    "rotulo": "Título do livro",
+    "titulo": "Mulheres no Antitruste · Volume 1",
+    "linha": "Macedo de Jesus, Athayde, Maiolino, Domingues, Cordovil e Matos (org.) · Singular, 2018",
+    "fs_titulo": 26,
+    "recorte": {
+      "secao": "Women in Antitrust Brasil · WIA",
+      "sub": "Prefácio de Isabel Vaz",
+      "linha": "Singular · 2018",
+      "fs": 40
+    },
+    "fundo": "roxo",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Concentrações, cartéis e política concorrencial em 21 artigos: o volume que abriu a série"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O livro",
+      "titulo": "Um esforço coletivo",
+      "citacao": "é resultado do esforço coletivo de diversas mulheres atuantes no Direito da Concorrência, que atuaram como organizadoras, comissão científica ou autoras de artigos acadêmicos",
+      "corpo": "Livro eletrônico e gratuito, publicado em 2018 em parceria com o Ibrac e a Editora Singular.",
+      "ref": "Site, aba Livros organizados."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Organização e prefácio",
+      "titulo": "Seis organizadoras",
+      "corpo": "Agnes Macedo de Jesus, Amanda Athayde, Isabela Maiolino, Juliana Oliveira Domingues, Leonor Cordovil e Mylena Augusto de Matos.",
+      "nota": "O prefácio é de Isabel Vaz, ex-conselheira do Cade, a partir da palestra no 1º Seminário Women in Antitrust, em 10 de maio de 2018.",
+      "ref": "Mulheres no Antitruste, v. 1, 2018, ficha catalográfica e prefácio."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Parte 1",
+      "titulo": "Concentração econômica",
+      "lista": [
+        [
+          "1",
+          "Contratos associativos"
+        ],
+        [
+          "2",
+          "Mercados digitais e tecnologias disruptivas"
+        ],
+        [
+          "3",
+          "Efeitos conglomerados e poder de portfólio"
+        ],
+        [
+          "4",
+          "Remédios antitruste, estruturais e comportamentais"
+        ]
+      ],
+      "ref": "Mulheres no Antitruste, v. 1, 2018, sumário, capítulos 1 a 7."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Parte 2",
+      "titulo": "Infrações à ordem econômica",
+      "lista": [
+        [
+          "1",
+          "Algoritmos e colusão"
+        ],
+        [
+          "2",
+          "Crimes relacionados à prática de cartel"
+        ],
+        [
+          "3",
+          "Tabelas de preços na jurisprudência do Cade"
+        ],
+        [
+          "4",
+          "Leniência, cooperação internacional e cartéis transnacionais"
+        ]
+      ],
+      "ref": "Mulheres no Antitruste, v. 1, 2018, sumário, capítulos 8 a 14."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Parte 3",
+      "titulo": "Política concorrencial",
+      "lista": [
+        [
+          "1",
+          "Acordos no Cade além da leniência e do TCC"
+        ],
+        [
+          "2",
+          "Programas de compliance antitruste e anticorrupção"
+        ],
+        [
+          "3",
+          "Antitruste, inovação e informação"
+        ],
+        [
+          "4",
+          "Acesso a documentos de acordos de leniência"
+        ]
+      ],
+      "ref": "Mulheres no Antitruste, v. 1, 2018, sumário, capítulos 15 a 21."
+    },
+    {
+      "tipo": "tese",
+      "rot": "O prefácio",
+      "titulo": "Igualdade de oportunidades",
+      "citacao": "Para que a sua capacidade profissional, de conquista de mercado de trabalho e de realização pessoal possa florescer e prosperar, as mulheres também precisam usufruir da igualdade de oportunidades.",
+      "ref": "VAZ, Isabel. Prefácio. In: Mulheres no Antitruste, v. 1, 2018, item 2."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "MACEDO DE JESUS, Agnes; ATHAYDE, Amanda; MAIOLINO, Isabela; DOMINGUES, Juliana Oliveira; CORDOVIL, Leonor; MATOS, Mylena Augusto de (org.). <i>Mulheres no Antitruste</i>. v. 1. São Paulo: Singular, 2018."
+    }
+  ],
+  "paleta": "mostarda"
+}

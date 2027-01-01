@@ -1,0 +1,142 @@
+{
+  "area": "COMPLIANCE E ACORDOS",
+  "num": "#043",
+  "cta_ler": "Leia a íntegra no Migalhas. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+  "obra": {
+    "tipo": "Artigo de jornal · Migalhas",
+    "rotulo": "Título do artigo",
+    "titulo": "Termo de compromisso na lei das bets: autoridades envolvidas e fases da negociação",
+    "linha": "Amanda Athayde, André Santa Ritta e Lucas Santos de Sousa · Migalhas, 30 abr. 2025",
+    "logo": "capas/migalhas.svg",
+    "fs_titulo": 22,
+    "recorte": {
+      "secao": "Migalhas de Peso",
+      "sub": "Amanda Athayde, André Santa Ritta e Lucas Santos de Sousa",
+      "linha": "30/04/2025",
+      "logo_h": 60,
+      "fs": 30
+    },
+    "fundo": "rosa",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Termo de compromisso nas bets: quem negocia e quais são as fases?"
+    },
+    {
+      "tipo": "texto",
+      "rot": "A série",
+      "titulo": "O terceiro artigo",
+      "corpo": "Na série sobre termos de compromisso na lei das bets (Lei 14.790/2023), já tratamos de condutas, sanções, requisitos e benefícios. Neste artigo:",
+      "lista": [
+        [
+          "1",
+          "as <b>autoridades</b> envolvidas"
+        ],
+        [
+          "2",
+          "as <b>fases</b> da negociação"
+        ]
+      ],
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, 1º parágrafo."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Autoridades",
+      "titulo": "Três papéis no Ministério da Fazenda",
+      "lista": [
+        [
+          "1",
+          "<b>Subsecretaria de Monitoramento e Fiscalização</b>: fiscaliza, instaura e instrui o processo"
+        ],
+        [
+          "2",
+          "<b>Subsecretaria de Ação Sancionadora</b>: julga em 1ª instância e conduz as tratativas"
+        ],
+        [
+          "3",
+          "<b>SPA/MF</b>: decide sobre a celebração e assina o termo"
+        ]
+      ],
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, seção 1 (Decreto 11.907/2024)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Fases 1 a 3",
+      "titulo": "Da proposta à negociação",
+      "lista": [
+        [
+          "1",
+          "<b>Proposta</b>, do interessado ou da Subsecretaria, antes da decisão de 1ª instância"
+        ],
+        [
+          "2",
+          "<b>Análise inicial</b> em 60 dias: indeferir, pedir aditamento ou negociar"
+        ],
+        [
+          "3",
+          "<b>Negociação</b> em 60 dias, com medidas contra prorrogações protelatórias"
+        ]
+      ],
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, seção 2 (Portaria SPA/MF 1.233/2024, art. 42)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Fases 4 a 6",
+      "titulo": "Da decisão à assinatura",
+      "lista": [
+        [
+          "4",
+          "<b>Decisão intermediária</b>: se negativa, o processo retoma e não cabe nova proposta sobre o mesmo fato"
+        ],
+        [
+          "5",
+          "<b>Decisão final da SPA/MF</b>: conveniência, oportunidade e interesse público"
+        ],
+        [
+          "6",
+          "<b>Assinatura</b>: o processo fica suspenso até o cumprimento e depois é arquivado"
+        ]
+      ],
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, seção 2."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Depois da assinatura",
+      "titulo": "Publicidade e cumprimento",
+      "lista": [
+        [
+          "1",
+          "Versão pública no site do Ministério da Fazenda em até 5 dias úteis"
+        ],
+        [
+          "2",
+          "Cláusulas de penalidade em caso de descumprimento"
+        ],
+        [
+          "3",
+          "O termo é título executivo extrajudicial"
+        ],
+        [
+          "4",
+          "Sem benefício criminal: ilícitos são comunicados ao Ministério Público"
+        ]
+      ],
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, seção 2, fases 7 e 8."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Primeiras conclusões",
+      "titulo": "Incentivos para negociar",
+      "citacao": "fica nítido que o legislador criou incentivos significativos para fomentar esse tipo de acordo com a SPA/MF",
+      "corpo": "Entre eles: afastar as sanções mais gravosas, mitigar as multas e assinar sem confissão sobre matéria de fato nem reconhecimento de ilicitude.",
+      "ref": "ATHAYDE; SANTA RITTA; SOUSA, Migalhas, 30 abr. 2025, seção 3."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda; SANTA RITTA, André; SOUSA, Lucas Santos de. Termo de compromisso na lei das bets: autoridades envolvidas e fases da negociação. <i>Migalhas</i>, 30 abr. 2025."
+    }
+  ],
+  "paleta": "petroleo"
+}

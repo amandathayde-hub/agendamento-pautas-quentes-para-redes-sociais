@@ -1,0 +1,139 @@
+{
+  "area": "CONCORRÊNCIA",
+  "num": "#039",
+  "selo": "Livro autoral · Singular, 2017",
+  "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+  "obra": {
+    "tipo": "Livro autoral",
+    "rotulo": "Título do livro",
+    "titulo": "Antitruste, varejo e infrações à ordem econômica",
+    "linha": "Amanda Athayde · Singular, 2017",
+    "capa": "capas/varejo.png",
+    "capa_w": 420,
+    "fs_titulo": 28,
+    "fundo": "branco",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Pagar para estar na gôndola: quando a taxa de acesso vira problema concorrencial?"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O conceito",
+      "titulo": "Pagar para entrar ou para ficar",
+      "citacao": "todo pagamento, direto ou indireto, de subsídio, ajuda de custo, taxa ou condição, que seja um requisito, de fato ou de direito, para o acesso e/ou manutenção do acesso à categoria de produtos do supermercado e/ou às gôndolas",
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, cap. 6, item 6.1, p. 247."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Na prática",
+      "titulo": "Alguns exemplos",
+      "lista": [
+        [
+          "1",
+          "Pagar para entrar ou permanecer na lista de fornecedores (<i>slotting</i> e <i>listing fees</i>)"
+        ],
+        [
+          "2",
+          "Pagar por localização privilegiada: altura dos olhos, pontas de gôndola"
+        ],
+        [
+          "3",
+          "Pagar por promoções acima dos custos do varejista (<i>pay to play</i>)"
+        ],
+        [
+          "4",
+          "Cobrança diferente para o fornecedor \"capitão\" da categoria"
+        ]
+      ],
+      "nota": "O livro identifica dez práticas desse tipo.",
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, item 6.1, p. 247-249."
+    },
+    {
+      "tipo": "texto",
+      "rot": "O debate",
+      "titulo": "Duas escolas",
+      "diagrama": "duas",
+      "col1": [
+        "Eficiência",
+        [
+          "Sinaliza e seleciona novos produtos",
+          "Transfere riscos ao fornecedor",
+          "Aloca o espaço escasso",
+          "Pode reduzir o preço final"
+        ]
+      ],
+      "col2": [
+        "Poder de mercado",
+        [
+          "Reflete o poder do varejista",
+          "Favorece os grandes",
+          "Pode excluir rivais menores",
+          "Reduz o incentivo a competir"
+        ]
+      ],
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, item 6.1, p. 250-251 (Bloom, Cannon e Gundlach)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Lá fora",
+      "titulo": "O tema chamou atenção",
+      "lista": [
+        [
+          "1",
+          "<b>EUA</b>: workshop da FTC (2000), relatório (2001) e estudo em cinco categorias (2003)"
+        ],
+        [
+          "2",
+          "<b>Comissão Europeia</b>: guias de restrições verticais de 2000 e de 2010"
+        ],
+        [
+          "3",
+          "<b>Austrália</b> (2008): impacto ambíguo. <b>Espanha</b> (2011): em regra, não problemáticas, salvo se retroativas ou pouco transparentes"
+        ],
+        [
+          "4",
+          "Mais assertivas: <b>Europa</b>, <b>Finlândia</b> e <b>Noruega</b>"
+        ]
+      ],
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, item 6.1, p. 254-258."
+    },
+    {
+      "tipo": "tese",
+      "rot": "A proposta",
+      "titulo": "Regra da razão",
+      "citacao": "Propõe-se que as práticas comerciais de cobrança/pagamento excessivo de taxas e condições de acesso pelos varejistas possam, em análise pela regra da razão, configurar condutas anticompetitivas",
+      "corpo": "O enquadramento proposto é o art. 36, § 3º, II, III, IV, V e X, da Lei 12.529/2011.",
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, item 6.1, p. 246."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Quem pode ser investigado",
+      "titulo": "Quem cobra e quem paga",
+      "diagrama": "duas",
+      "col1": [
+        "Varejista que cobra",
+        [
+          "Mercado de venda: art. 36, § 3º, II, III e IV",
+          "Mercado de compra: incisos III, IV, V e X"
+        ]
+      ],
+      "col2": [
+        "Fornecedor que paga em excesso",
+        [
+          "Compra espaço demais para tirar o dos rivais",
+          "Art. 36, § 3º, III e IV"
+        ]
+      ],
+      "nota": "Cenário extremo: só a marca própria e mais uma marca na gôndola (\"marca própria + 1\").",
+      "ref": "ATHAYDE, Antitruste, varejo e infrações à ordem econômica, 2017, item 6.1, p. 265-269."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda. <i>Antitruste, varejo e infrações à ordem econômica</i>. São Paulo: Singular, 2017. p. 246-269."
+    }
+  ],
+  "paleta": "terracota"
+}

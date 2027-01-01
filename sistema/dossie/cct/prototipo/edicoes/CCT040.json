@@ -1,0 +1,106 @@
+{
+  "area": "EMPRESARIAL E DISPUTAS",
+  "num": "#040",
+  "cta_ler": "Saiba mais no meu site, na aba <b>Capítulos de livros</b>.",
+  "obra": {
+    "tipo": "Capítulo de livro",
+    "rotulo": "Título do comentário",
+    "titulo": "A crise da teoria contratual e sua reinvenção em novas realidades",
+    "linha": "Laura Schertel Mendes e Amanda Athayde · Saraiva, 2020",
+    "fs_titulo": 23,
+    "recorte": {
+      "secao": "Jurisprudência Sociológica · Saraiva, 2020",
+      "sub": "Comentário a Gunther Teubner, \"Profit sharing como dever associativo (Verbundpflicht)?\"",
+      "linha": "Mendes e Athayde · p. 480",
+      "fs": 30
+    },
+    "fundo": "rosa",
+    "fs_h1": 48
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "A franqueadora negociou descontos para a rede. Precisa repassá-los aos franqueados?"
+    },
+    {
+      "tipo": "texto",
+      "rot": "O caso",
+      "titulo": "Uma rede de óticas na Alemanha",
+      "corpo": "A rede vendia por 150 filiais próprias e 90 franqueadas e comprava de forma global, para obter descontos maiores.",
+      "nums": [
+        [
+          "até 52%",
+          "de desconto obtido dos fornecedores"
+        ],
+        [
+          "38%",
+          "de desconto na lista \"oficial\" mostrada às franqueadas"
+        ]
+      ],
+      "nota": "A diferença chegava à central como \"comissões\". As franqueadas pediram o reembolso.",
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 3º e 4º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "A decisão",
+      "titulo": "O BGH mandou repassar",
+      "corpo": "O Tribunal Federal alemão reconheceu o direito das franqueadas a todas as vantagens de compra, pela interpretação mais favorável de uma cláusula ambígua do contrato.",
+      "nota": "Para Teubner, tratar o caso como mera interpretação só enfraquece as cláusulas de transferência, que tenderiam a sumir dos contratos.",
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 5º e 6º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Nem mercado, nem sociedade",
+      "titulo": "Um espaço intermediário",
+      "corpo": "Entre o mercado (\"buy\") e a sociedade empresária (\"make\"), esses arranjos recebem vários nomes:",
+      "lista": [
+        [
+          "1",
+          "\"Contratos de entremeio\" (Forgioni)"
+        ],
+        [
+          "2",
+          "\"Contratos híbridos\" (Ménard, Nunes e Silva)"
+        ],
+        [
+          "3",
+          "\"Contratos associativos\" (Frazão)"
+        ],
+        [
+          "4",
+          "\"Networks\" (Teubner)"
+        ]
+      ],
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 9º parágrafo e quadro."
+    },
+    {
+      "tipo": "tese",
+      "rot": "A chave de Teubner",
+      "titulo": "A finalidade de rede",
+      "citacao": "é a categoria jurídica que combina os âmbitos contratuais (interesse individual) e associativos (interesse coletivo)",
+      "corpo": "Dela nascem deveres de lealdade ampliados, os deveres associativos. É esse o fundamento para exigir o repasse.",
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 10º e 11º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "E no Brasil?",
+      "titulo": "Leis esparsas e dúvidas",
+      "corpo": "Os contratos híbridos aparecem em leis esparsas, como as de franquia, de representação comercial e de contrato de integração, e no Código Civil (comissão e agência).",
+      "nota": "O tema chegou indiretamente aos tribunais, em disputas sobre PIS e Cofins nas receitas de franquia. O STF decidiu sem definir a natureza do contrato.",
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 12º a 16º parágrafos."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Conclusão",
+      "titulo": "Problemas concretos",
+      "citacao": "Determinar as estruturas objetivas da rede, como insiste Teubner, significa solucionar problemas não apenas teóricos, mas concretos",
+      "corpo": "Concorrência e Direito do Trabalho estão entre os ramos mais sensíveis à responsabilidade compartilhada em rede.",
+      "ref": "MENDES; ATHAYDE, comentário a Teubner, 2020, 13º parágrafo e último parágrafo."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "MENDES, Laura Schertel; ATHAYDE, Amanda. Comentário: a crise da teoria contratual e sua reinvenção em novas realidades. In: TEUBNER, Gunther; CAMPOS, Ricardo; VICTOR, Sérgio Antônio Ferreira (org.). <i>Jurisprudência Sociológica</i>: perspectivas teóricas e aplicações dogmáticas. São Paulo: Saraiva, 2020. p. 480."
+    }
+  ],
+  "paleta": "marinho"
+}

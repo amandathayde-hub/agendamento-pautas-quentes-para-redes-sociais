@@ -1,0 +1,125 @@
+{
+  "area": "CONCORRÊNCIA",
+  "num": "#037",
+  "cta_ler": "Leia a íntegra na Revista de Defesa da Concorrência. O link está no meu site, na aba <b>Artigos acadêmicos</b>.",
+  "obra": {
+    "tipo": "Artigo acadêmico",
+    "rotulo": "Título do artigo",
+    "titulo": "Medidas preventivas no antitruste: quando e como aplicar, à luz da experiência recente do Cade",
+    "linha": "Athayde, Chaccur e Ferreira · RDC, 2023",
+    "fs_titulo": 21,
+    "recorte": {
+      "secao": "Revista de Defesa da Concorrência · v. 11, n. 1 · 2023",
+      "sub": "Amanda Athayde, Cristianne Saccab Zarzur Chaccur e Jackson de Freitas Ferreira",
+      "linha": "p. 9-24",
+      "fs": 28
+    },
+    "fundo": "rosa",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Quando o Cade pode agir antes de terminar a investigação?"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O instituto",
+      "titulo": "Urgência, mas com cautela",
+      "citacao": "podem ser instrumentos essenciais para combater os efeitos de condutas anticompetitivas quando não se pode aguardar o desfecho de uma investigação completa",
+      "corpo": "Mas, se aplicadas por erro, podem causar sérios danos às partes e deixar a concorrência pior do que antes.",
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, resumo e introdução."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Critérios-chave",
+      "titulo": "Os dois requisitos",
+      "diagrama": "duas",
+      "col1": [
+        "Fumus boni iuris",
+        [
+          "Probabilidade de a conduta ser anticompetitiva",
+          "Inclui visão preliminar de mercado, participação e dominância"
+        ]
+      ],
+      "col2": [
+        "Periculum in mora",
+        [
+          "Urgência para evitar dano já verificado ou iminente",
+          "Na lei: lesão irreparável ou de difícil reparação (art. 84 da Lei 12.529/2011)"
+        ]
+      ],
+      "nota": "São cumulativos, mas a força de um pode compensar a fraqueza do outro.",
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, seção 2 (OCDE, 2022)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Princípios gerais",
+      "titulo": "Quatro linhas mestras",
+      "lista": [
+        [
+          "1",
+          "<b>Temporariedade, reversibilidade e adaptabilidade</b>: a medida pode ser revista"
+        ],
+        [
+          "2",
+          "<b>Imediatidade e eficácia</b>: aplicação imediata e cumprimento viável"
+        ],
+        [
+          "3",
+          "<b>Proporcionalidade</b>: foco no que é urgente"
+        ],
+        [
+          "4",
+          "<b>Salvaguarda processual</b>: regras claras, contraditório e ampla defesa"
+        ]
+      ],
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, seção 3 (OCDE, 2022)."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Proporcionalidade",
+      "titulo": "Nem excesso, nem juízo antecipado",
+      "citacao": "Devem-se evitar, portanto, medidas excessivas que, como tais, possam provocar um dano à concorrência ainda maior do que aquele que se pretende evitar",
+      "corpo": "Por isso, o escopo da medida costuma ser mais restrito que o da investigação.",
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, seção 3.3."
+    },
+    {
+      "tipo": "texto",
+      "rot": "No Cade, de 2020 a 2022",
+      "titulo": "Oito casos analisados",
+      "nums": [
+        [
+          "37,5%",
+          "indeferimento (3 casos)"
+        ],
+        [
+          "37,5%",
+          "deferimento parcial (3 casos)"
+        ],
+        [
+          "25%",
+          "deferimento integral (2 casos)"
+        ],
+        [
+          "1",
+          "medida revertida na Justiça"
+        ]
+      ],
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, resumo, Quadro 1 e conclusões."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Política pública",
+      "titulo": "Nem overenforcement, nem underenforcement",
+      "citacao": "Trata-se de um equilíbrio nada fácil de se manter, mas certamente um objetivo a ser seguido em prol da eficácia da tutela concorrencial.",
+      "corpo": "Erro tipo 1: aplicar a medida sem que fosse devida. Erro tipo 2: deixar de aplicá-la quando cabível. Nos mercados digitais, o debate ganha peso.",
+      "ref": "ATHAYDE; CHACCUR; FERREIRA, RDC, v. 11, n. 1, 2023, seção 4.1 e conclusões."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda; CHACCUR, Cristianne; FERREIRA, Jackson. Medidas preventivas no antitruste: quando e como aplicar, à luz da experiência recente do Cade. <i>Revista de Defesa da Concorrência</i>, Brasília, v. 11, n. 1, p. 9-24, 2023."
+    }
+  ],
+  "paleta": "vinho"
+}

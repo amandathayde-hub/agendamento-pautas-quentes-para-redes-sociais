@@ -1,0 +1,123 @@
+{
+  "area": "COMÉRCIO INTERNACIONAL",
+  "num": "#042",
+  "cta_ler": "Saiba mais no meu site, na aba <b>Outras publicações</b>.",
+  "obra": {
+    "tipo": "Guia oficial · SDCOM",
+    "rotulo": "Título do guia",
+    "titulo": "Guia de Apoio ao Exportador Brasileiro Investigado em Processos de Defesa Comercial no Exterior",
+    "linha": "Coordenação geral: Amanda Athayde · SDCOM/Ministério da Economia, 2020",
+    "fs_titulo": 21,
+    "recorte": {
+      "secao": "SDCOM · Secex · Ministério da Economia",
+      "sub": "2ª edição (versão consolidada)",
+      "linha": "Novembro de 2020",
+      "fs": 27
+    },
+    "fundo": "branco",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Exportador brasileiro investigado por dumping lá fora: o que fazer?"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O guia",
+      "titulo": "Para quem exporta",
+      "citacao": "tem como objetivo difundir ao público externo conhecimentos sobre a aplicação efetiva ou potencial de medidas de defesa comercial por autoridades investigadoras estrangeiras contra as exportações brasileiras",
+      "corpo": "Coordenação geral de Amanda Athayde, então subsecretária da SDCOM. A versão preliminar passou por consulta pública; a consolidada saiu em novembro de 2020.",
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, ficha técnica e introdução."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Quem apoia",
+      "titulo": "Três atores do governo",
+      "lista": [
+        [
+          "1",
+          "<b>SDCOM</b>, do Ministério da Economia, por meio da CGSA, a coordenação que apoia o exportador"
+        ],
+        [
+          "2",
+          "<b>DDF</b>, a divisão de defesa comercial do Itamaraty"
+        ],
+        [
+          "3",
+          "<b>Embaixadas</b> e missões no país da investigação"
+        ]
+      ],
+      "nota": "O apoio é técnico: o governo não substitui os advogados e consultores da empresa.",
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, perguntas 3.1 e 3.4."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Só a empresa pode fazer",
+      "titulo": "O que não dá para delegar",
+      "lista": [
+        [
+          "1",
+          "Responder aos questionários"
+        ],
+        [
+          "2",
+          "Fornecer os dados pedidos pela autoridade"
+        ],
+        [
+          "3",
+          "Habilitar-se nos processos"
+        ],
+        [
+          "4",
+          "Aceitar verificações in loco e participar de audiências"
+        ]
+      ],
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, pergunta 3.4."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Cooperar ou não?",
+      "titulo": "Uma decisão da empresa",
+      "diagrama": "duas",
+      "col1": [
+        "Vantagens",
+        [
+          "Margem individual, com dados da própria empresa",
+          "Tende a ser mais baixa que a das não cooperantes"
+        ]
+      ],
+      "col2": [
+        "Custos",
+        [
+          "Tempo, dinheiro e pessoal",
+          "Consultores e tradução oficial",
+          "Às vezes, representante no país"
+        ]
+      ],
+      "nota": "Cooperação parcial pode ser tratada como não cooperação.",
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, perguntas 5.7 e 5.9."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Se não cooperar",
+      "titulo": "A melhor informação disponível",
+      "corpo": "Se a empresa nega acesso às informações, não as entrega a tempo ou cria obstáculos, a autoridade pode calcular a medida com base na melhor informação disponível.",
+      "nota": "Art. 6.8 e Anexo II do Acordo Antidumping; art. 12.7 do Acordo de Subsídios.",
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, perguntas 4.8 e 5.10."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Outra saída",
+      "titulo": "O compromisso de preços",
+      "corpo": "Em investigações antidumping e de subsídios, o exportador pode se comprometer a exportar a preços não inferiores a um limite. Se a autoridade aceitar, o produto fica isento da sobretaxa.",
+      "nota": "Em troca, há monitoramento rigoroso, com controle de preços e verificações.",
+      "ref": "SDCOM, Guia de Apoio ao Exportador, 2. ed., nov. 2020, pergunta 5.11."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "BRASIL. Ministério da Economia. SECINT. SECEX. Subsecretaria de Defesa Comercial e Interesse Público. <i>Guia de apoio ao exportador brasileiro investigado em processos de defesa comercial no exterior</i>. 2. ed. (versão consolidada). Brasília: SDCOM, nov. 2020. Coordenação geral: Amanda Athayde Linhares Martins Rivera."
+    }
+  ],
+  "paleta": "oliva"
+}
