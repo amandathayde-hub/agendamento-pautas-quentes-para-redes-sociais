@@ -1,0 +1,148 @@
+{
+  "area": "COMÉRCIO INTERNACIONAL",
+  "num": "#033",
+  "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros publicados</b>.",
+  "obra": {
+    "tipo": "Livro autoral",
+    "rotulo": "Título do livro",
+    "titulo": "Curso de Defesa Comercial e Interesse Público no Brasil: Teoria e Prática",
+    "linha": "Amanda Athayde · Saraiva Jur, 2ª ed., 2024",
+    "capa": "capas/curso_dc_2024.png",
+    "capa_w": 330,
+    "fs_titulo": 23,
+    "fundo": "branco",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Dumping, dano e nexo causal: o caminho até uma medida antidumping"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O livro",
+      "titulo": "Teoria e prática lado a lado",
+      "citacao": "Este livro propõe um inédito enlace entre teoria e prática sobre defesa comercial e interesse público no Brasil.",
+      "corpo": "São cinco capítulos: histórico e estrutura decisória; antidumping; antissubsídios; salvaguardas; e avaliação de interesse público.",
+      "ref": "Site, aba Livros publicados; 4ª capa da 2ª ed. (2024)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Antidumping",
+      "titulo": "Três elementos",
+      "corpo": "Uma medida antidumping exige demonstrar:",
+      "lista": [
+        [
+          "1",
+          "<b>Dumping</b>: valor normal, preço de exportação e margem de dumping"
+        ],
+        [
+          "2",
+          "<b>Dano</b> à indústria doméstica: dano material, ameaça de dano material ou atraso material à implantação"
+        ],
+        [
+          "3",
+          "<b>Nexo de causalidade</b>: impacto das importações e não atribuição de outros fatores de dano"
+        ]
+      ],
+      "ref": "ATHAYDE, Curso de Defesa Comercial e Interesse Público no Brasil, cap. 2, seções 2.3 a 2.5."
+    },
+    {
+      "tipo": "texto",
+      "rot": "A medida",
+      "titulo": "As formas possíveis",
+      "lista": [
+        [
+          "1",
+          "Direitos antidumping provisórios"
+        ],
+        [
+          "2",
+          "Garantias"
+        ],
+        [
+          "3",
+          "Direitos antidumping definitivos"
+        ],
+        [
+          "4",
+          "Compromissos de preço"
+        ]
+      ],
+      "ref": "ATHAYDE, Curso de Defesa Comercial e Interesse Público no Brasil, cap. 2, seção 2.6."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Depois da medida",
+      "titulo": "A medida pode ser revista",
+      "corpo": "Além da revisão de final de período, o livro trata de outros tipos de revisão:",
+      "lista": [
+        [
+          "1",
+          "Alteração das circunstâncias e novo exportador"
+        ],
+        [
+          "2",
+          "Anticircunvenção e restituição"
+        ],
+        [
+          "3",
+          "Avaliação de escopo e redeterminação"
+        ]
+      ],
+      "ref": "ATHAYDE, Curso de Defesa Comercial e Interesse Público no Brasil, cap. 2, seções 2.7 e 2.8."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Interesse público",
+      "titulo": "Aplicar, ou não, a medida",
+      "diagrama": "duas",
+      "col1": [
+        "O que se analisa",
+        [
+          "Características do produto, da cadeia e do mercado",
+          "Oferta internacional e nacional",
+          "Impactos da medida no mercado nacional"
+        ]
+      ],
+      "col2": [
+        "Resultados possíveis",
+        [
+          "Manutenção",
+          "Suspensão",
+          "Alteração ou extinção da medida"
+        ]
+      ],
+      "ref": "ATHAYDE, Curso de Defesa Comercial e Interesse Público no Brasil, cap. 5, seções 5.4 a 5.7 e 5.9.1."
+    },
+    {
+      "tipo": "texto",
+      "rot": "A 2ª edição (2024)",
+      "titulo": "Quase 100 páginas a mais",
+      "lista": [
+        [
+          "1",
+          "Decisões da autoridade brasileira entre 2022 e 2024"
+        ],
+        [
+          "2",
+          "Reaplicação de direitos suspensos pelo art. 109 do Decreto Antidumping"
+        ],
+        [
+          "3",
+          "A nova regulamentação de interesse público, em vigor desde 2023"
+        ],
+        [
+          "4",
+          "Trustees e a tentativa dos EUA de incluir direitos humanos, trabalho e meio ambiente"
+        ]
+      ],
+      "ref": "4ª capa da 2ª ed. (2024)."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda. <i>Curso de Defesa Comercial e Interesse Público no Brasil</i>: teoria e prática. 2. ed. atual. e ampl. Saraiva Jur, 2024."
+    }
+  ],
+  "paleta": "oliva"
+}

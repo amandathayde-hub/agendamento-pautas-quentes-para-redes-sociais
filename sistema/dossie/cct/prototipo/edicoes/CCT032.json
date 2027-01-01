@@ -1,0 +1,133 @@
+{
+  "area": "COMPLIANCE E ACORDOS",
+  "num": "#032",
+  "cta_ler": "Saiba mais no meu site, na aba <b>Capítulos de livros</b>.",
+  "obra": {
+    "tipo": "Capítulo de livro",
+    "rotulo": "Título do capítulo",
+    "titulo": "A submissão (ou não) dos créditos oriundos de acordos sancionadores com o Poder Público aos efeitos da recuperação judicial",
+    "linha": "Amanda Athayde e Thalita Almeida · Thoth, 2026",
+    "fs_titulo": 20,
+    "recorte": {
+      "secao": "Cortes Superiores: temas de Direito Privado · v. 1",
+      "sub": "Coord. Raul Araújo, Gustavo D'Alessandro e Rodrigo Reis Mazzei",
+      "linha": "Athayde e Almeida · Thoth, 2026",
+      "fs": 26
+    },
+    "fundo": "roxo",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "A empresa fez acordo de leniência e depois pediu recuperação judicial. A dívida entra no plano?"
+    },
+    {
+      "tipo": "tese",
+      "rot": "A pergunta",
+      "titulo": "Um tema sem critério claro",
+      "citacao": "Qual deve ser o tratamento conferido aos créditos oriundos de obrigações de pagar objeto de acordos sancionadores com o Poder Público no Brasil, na hipótese de a parte devedora requerer sua recuperação judicial?",
+      "corpo": "No capítulo, com Thalita Almeida, propomos quatro critérios cumulativos para responder.",
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, seção \"Proposta de sistematização\" (resumo do capítulo)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "No STF",
+      "titulo": "ADI 7.613",
+      "corpo": "Ajuizada pelo Republicanos, relator Min. Dias Toffoli. A ação defende que esses créditos se submetam à recuperação judicial. Entre os pedidos:",
+      "lista": [
+        [
+          "1",
+          "habilitação como quirografários, em igualdade com os credores da mesma espécie"
+        ],
+        [
+          "2",
+          "a habilitação não ser causa para rescindir o acordo"
+        ],
+        [
+          "3",
+          "subsidiariamente, cobrança por execução fiscal, com descontos e transação"
+        ]
+      ],
+      "nota": "Em agosto de 2026, o julgamento estava pendente.",
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, 1º a 2º e 7º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Critério 1 · Temporal",
+      "titulo": "Vale a data do fato gerador",
+      "diagrama": "duas",
+      "col1": [
+        "Acordo antes do pedido",
+        [
+          "Os créditos se submetem, em princípio, à recuperação judicial"
+        ]
+      ],
+      "col2": [
+        "Acordo na mesma data ou depois",
+        [
+          "Os créditos não se sujeitam à recuperação judicial"
+        ]
+      ],
+      "nota": "Art. 49, caput, da Lei 11.101/2005 e Tema Repetitivo 1.051 do STJ: conta a data do fato gerador, e não a do vencimento.",
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, \"Primeiro critério proposto\"."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Critérios 2 e 3 · Titularidade e natureza",
+      "titulo": "Para quem vai o dinheiro?",
+      "diagrama": "duas",
+      "col1": [
+        "Fazendário",
+        [
+          "Ao ente que pune (sanção) ou ao órgão público lesado (indenização)",
+          "Natureza não tributária",
+          "Segue para o critério 4"
+        ]
+      ],
+      "col2": [
+        "Não fazendário",
+        [
+          "A empresas privadas ou cidadãos lesados",
+          "Natureza quirografária",
+          "Se anterior ao pedido, submete-se à recuperação"
+        ]
+      ],
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, \"Segundo\" e \"Terceiro critério proposto\"."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Critério 4 · Meio de execução",
+      "titulo": "Dívida ativa e execução fiscal",
+      "citacao": "a distinção entre créditos tributários e não tributários é irrelevante para fins de exclusão dos efeitos da recuperação judicial, quando cobrados por meio de execução fiscal",
+      "corpo": "Inscrito em dívida ativa e cobrado por execução fiscal, o crédito fazendário fica fora da recuperação (art. 6º, § 7º-B, da Lei 11.101/2005; art. 29 da Lei 6.830/1980) e pode ser repactuado por transação (Lei 13.988/2020).",
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, \"Quarto critério proposto\", citando STJ, REsp 1.931.633/GO e AgInt no AREsp 2.575.699/GO."
+    },
+    {
+      "tipo": "texto",
+      "rot": "A zona cinzenta",
+      "titulo": "Crédito fazendário não inscrito",
+      "corpo": "Sem inscrição em dívida ativa nem execução fiscal, a resposta depende das cláusulas do acordo. Três fatores:",
+      "lista": [
+        [
+          "1",
+          "<b>Garantia fiduciária</b>: exclui o crédito da recuperação (art. 49, § 3º)"
+        ],
+        [
+          "2",
+          "<b>Cláusula resolutiva expressa</b> ligada ao pedido: eficácia frágil na jurisprudência"
+        ],
+        [
+          "3",
+          "<b>Cláusula que proíbe incluir o crédito</b> no quadro de credores: esbarra no art. 20-B, § 2º"
+        ]
+      ],
+      "ref": "ATHAYDE; ALMEIDA, Migalhas, 24 ago. 2026, seção \"Tema controvertido e a relevante manifestação do STF\"."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda; ALMEIDA, Thalita. A submissão (ou não) dos créditos oriundos de acordos sancionadores com o Poder Público aos efeitos da recuperação judicial. In: ARAÚJO, Raul; D'ALESSANDRO, Gustavo; MAZZEI, Rodrigo Reis (coord.). <i>Cortes Superiores</i>: temas de Direito Privado. v. 1. Londrina: Thoth, 2026."
+    }
+  ],
+  "paleta": "terracota"
+}

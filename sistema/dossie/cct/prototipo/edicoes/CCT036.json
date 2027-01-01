@@ -1,0 +1,146 @@
+{
+  "area": "COMPLIANCE E ACORDOS",
+  "num": "#036",
+  "cta_ler": "Leia a íntegra no Migalhas. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+  "obra": {
+    "tipo": "Artigo de jornal · Migalhas",
+    "rotulo": "Título do artigo",
+    "titulo": "Whistleblowing: Boa-fé e programas de recompensas",
+    "linha": "Amanda Athayde e Lucas Santos de Sousa · Migalhas, 18 dez. 2024",
+    "logo": "capas/migalhas.svg",
+    "fs_titulo": 26,
+    "recorte": {
+      "secao": "Depeso",
+      "sub": "Amanda Athayde e Lucas Santos de Sousa",
+      "linha": "18/12/2024",
+      "logo_h": 60,
+      "fs": 32
+    },
+    "fundo": "branco",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "O denunciante precisa estar de boa-fé? E deve ganhar uma recompensa?"
+    },
+    {
+      "tipo": "texto",
+      "rot": "A série",
+      "titulo": "Dois pontos polêmicos",
+      "corpo": "No terceiro artigo da série sobre whistleblowing, com Lucas Santos de Sousa, tratamos de dois temas que cada jurisdição resolve de um jeito:",
+      "lista": [
+        [
+          "1",
+          "a exigência de <b>boa-fé</b> do denunciante"
+        ],
+        [
+          "2",
+          "programas de <b>recompensas financeiras</b> para denúncias efetivas"
+        ]
+      ],
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 1º parágrafo."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Boa-fé",
+      "titulo": "Presumida, mas relativa",
+      "corpo": "Segundo a OCDE, costuma haver presunção de boa-fé, afastada se provado que a denúncia é falsa e de má-fé. Medidas contra a má-fé:",
+      "lista": [
+        [
+          "1",
+          "Responsabilização civil"
+        ],
+        [
+          "2",
+          "Responsabilização criminal por difamação"
+        ],
+        [
+          "3",
+          "Perda de proteções, como a confidencialidade"
+        ]
+      ],
+      "nota": "Uma denúncia que depois se prova equivocada, por si só, não costuma afastar a proteção.",
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 2º e 3º parágrafos (OCDE, 2016, p. 50-51)."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Boa-fé",
+      "titulo": "Quatro posições",
+      "lista": [
+        [
+          "1",
+          "<b>Transparência Internacional</b>: protege quem age por crença razoável (reasonable belief)"
+        ],
+        [
+          "2",
+          "<b>IBA</b>: as motivações \"não sejam um fator relevante\""
+        ],
+        [
+          "3",
+          "<b>TI, mais firme</b>: nenhuma menção à boa-fé na lei"
+        ],
+        [
+          "4",
+          "<b>Diretiva UE 2019/1937</b>: \"fundamentos plausíveis\"; o erro honesto não tira a proteção"
+        ]
+      ],
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 3º a 5º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Recompensas",
+      "titulo": "O modelo dos EUA",
+      "corpo": "Pelo False Claims Act, quem denuncia fraude contra o erário federal pode receber:",
+      "nums": [
+        [
+          "15% a 30%",
+          "do valor recuperado, se o processo for bem-sucedido"
+        ],
+        [
+          "US$ 349 mi",
+          "pagos em recompensas só em 2023"
+        ]
+      ],
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 7º parágrafo."
+    },
+    {
+      "tipo": "texto",
+      "rot": "O piloto do DoJ (2024)",
+      "titulo": "Requisitos minuciosos",
+      "lista": [
+        [
+          "1",
+          "Recuperação acima de US$ 1 milhão"
+        ],
+        [
+          "2",
+          "Não ter participado \"significativamente\" do ilícito"
+        ],
+        [
+          "3",
+          "Não ter feito declarações falsas"
+        ],
+        [
+          "4",
+          "Informação original"
+        ]
+      ],
+      "nota": "Recompensa de até 30% dos primeiros US$ 100 milhões; até 5% entre US$ 100 e 500 milhões; nada acima disso. Quem trabalha em compliance não é elegível.",
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 9º a 11º parágrafos."
+    },
+    {
+      "tipo": "tese",
+      "rot": "Dinheiro basta?",
+      "titulo": "Recompensa não cria cultura sozinha",
+      "citacao": "A concessão de benefícios financeiros pode não ser suficiente, por si só, para criar uma cultura de incentivo à realização de denúncias",
+      "corpo": "Por isso, as recompensas devem vir com outras medidas, como campanhas de conscientização e cobertura positiva das denúncias comprovadas.",
+      "ref": "ATHAYDE; SOUSA, Migalhas, 18 dez. 2024, 13º parágrafo."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda; SOUSA, Lucas Santos de. Whistleblowing: Boa-fé e programas de recompensas. <i>Migalhas</i>, 18 dez. 2024."
+    }
+  ],
+  "paleta": "ameixa"
+}

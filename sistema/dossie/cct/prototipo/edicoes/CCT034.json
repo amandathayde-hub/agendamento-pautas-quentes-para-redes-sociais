@@ -1,0 +1,120 @@
+{
+  "area": "CONCORRÊNCIA",
+  "num": "#034",
+  "cta_ler": "Leia a íntegra no ConJur. O link está no meu site, na aba <b>Artigos de jornais</b>.",
+  "obra": {
+    "tipo": "Artigo de jornal · ConJur",
+    "rotulo": "Título do artigo",
+    "titulo": "Reparação de danos concorrenciais e a política pública de acordos com o Cade",
+    "linha": "Rocha e Silva, Athayde e Ferreira · ConJur, 19 jul. 2022",
+    "logo": "capas/conjur.png",
+    "fs_titulo": 23,
+    "recorte": {
+      "secao": "Opinião",
+      "sub": "Leonardo Rocha e Silva, Amanda Athayde e Jackson Ferreira",
+      "linha": "19/07/2022",
+      "logo_h": 70,
+      "fs": 30
+    },
+    "fundo": "rosa",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Como indenizar as vítimas de cartel sem enfraquecer a leniência?"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O dilema",
+      "titulo": "Public e private enforcement",
+      "citacao": "para que haja um reforço às ações de reparação no Brasil, há que se prever, igualmente, uma maior garantia aos signatários dos acordos de leniência ou TCC com o Cade.",
+      "corpo": "Em 2022, escrevemos que a reparação privada ainda não \"decolou\". O PL 11.275/2018, aprovado pela CCJC da Câmara em 12/7/2022, tentava equilibrar os dois lados.",
+      "ref": "ROCHA E SILVA; ATHAYDE; FERREIRA, ConJur, 19 jul. 2022, 2º, 5º e 7º parágrafos."
+    },
+    {
+      "tipo": "texto",
+      "rot": "1 · Prescrição",
+      "titulo": "Cinco anos, contados do Cade",
+      "corpo": "O prazo passa a correr da ciência inequívoca do ilícito: a publicação da decisão do Cade (art. 46-A). Antes, a jurisprudência se dividia entre três marcos:",
+      "lista": [
+        [
+          "a",
+          "o fato, independentemente do conhecimento"
+        ],
+        [
+          "b",
+          "o conhecimento do fato pelo prejudicado"
+        ],
+        [
+          "c",
+          "a decisão condenatória do Cade (a linha adotada)"
+        ]
+      ],
+      "ref": "ROCHA E SILVA; ATHAYDE; FERREIRA, ConJur, 19 jul. 2022, item 1."
+    },
+    {
+      "tipo": "texto",
+      "rot": "2 · Reparação em dobro",
+      "titulo": "Cartel paga em dobro",
+      "corpo": "O juiz determinará o pagamento do dano em dobro pelas empresas condenadas por cartel (novo § 1º do art. 47).",
+      "alerta": "A referência são os treble damages dos EUA, mas o dobro já existe no Brasil: o CDC o prevê para cobranças indevidas.",
+      "ref": "ROCHA E SILVA; ATHAYDE; FERREIRA, ConJur, 19 jul. 2022, item 2."
+    },
+    {
+      "tipo": "tese",
+      "rot": "3 · Quem colabora",
+      "titulo": "Leniência e TCC protegidos",
+      "citacao": "separar o joio do trigo e garantir um regime de reparação menos gravoso aos que colaboram com a autoridade",
+      "corpo": "Signatários de leniência ou TCC não pagam em dobro (§ 2º) nem respondem solidariamente pelos danos dos demais (§ 3º).",
+      "ref": "ROCHA E SILVA; ATHAYDE; FERREIRA, ConJur, 19 jul. 2022, item 3."
+    },
+    {
+      "tipo": "texto",
+      "rot": "4 · Processo",
+      "titulo": "Três mudanças processuais",
+      "lista": [
+        [
+          "1",
+          "O repasse do sobrepreço não se presume: quem alega prova (§ 4º do art. 47, passing on)"
+        ],
+        [
+          "2",
+          "A decisão do Tribunal do Cade fundamenta tutela da evidência (art. 47-A)"
+        ],
+        [
+          "3",
+          "Quem firma TCC aceita a arbitragem pedida pelos prejudicados (§ 16 do art. 85)"
+        ]
+      ],
+      "ref": "ROCHA E SILVA; ATHAYDE; FERREIRA, ConJur, 19 jul. 2022, item 4."
+    },
+    {
+      "tipo": "texto",
+      "rot": "O que veio depois",
+      "titulo": "A Lei 14.470/2022",
+      "corpo": "Em 16/11/2022, as mudanças viraram lei, com um veto:",
+      "diagrama": "duas",
+      "col1": [
+        "Entrou na lei",
+        [
+          "Art. 46-A (prescrição)",
+          "Art. 47, §§ 1º a 4º",
+          "Art. 47-A (tutela da evidência)"
+        ]
+      ],
+      "col2": [
+        "Foi vetado",
+        [
+          "O § 16 do art. 85: arbitragem obrigatória no TCC"
+        ]
+      ],
+      "ref": "Lei 14.470, de 16/11/2022, arts. 1º e 2º."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ROCHA E SILVA, Leonardo; ATHAYDE, Amanda; FERREIRA, Jackson. Reparação de danos concorrenciais e a política pública de acordos com o Cade. <i>Consultor Jurídico (ConJur)</i>, 19 jul. 2022."
+    }
+  ],
+  "paleta": "marinho"
+}

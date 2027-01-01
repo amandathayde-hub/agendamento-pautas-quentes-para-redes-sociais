@@ -1,0 +1,99 @@
+{
+  "area": "EMPRESARIAL E ESPORTES",
+  "num": "#035",
+  "cta_ler": "Saiba mais sobre o livro no meu site, na aba <b>Livros organizados</b>.",
+  "obra": {
+    "tipo": "Livro organizado",
+    "rotulo": "Título do livro",
+    "titulo": "Direito Empresarial, Esportes e Futebol",
+    "linha": "Org. Athayde, Monteiro de Castro e Boaventura · Amanuense, 2025",
+    "capa": "capas/esportes_futebol_2025.png",
+    "capa_w": 300,
+    "fs_titulo": 28,
+    "fundo": "roxo",
+    "fs_h1": 50
+  },
+  "cards": [
+    {
+      "tipo": "capa",
+      "titulo": "Da SAF às bets: o Direito Empresarial entrou em campo"
+    },
+    {
+      "tipo": "tese",
+      "rot": "O livro",
+      "titulo": "Uma fase de renovação",
+      "citacao": "A criação das Sociedades Anônimas do Futebol (SAFs), a partir da Lei 14.193/2021, inaugurou uma fase de renovação no futebol brasileiro, aproximando o esporte do ambiente empresarial, do mercado de capitais e das boas práticas de governança.",
+      "corpo": "Organizei o livro com Rodrigo Monteiro de Castro e Elisa Boaventura.",
+      "ref": "Site, aba Livros organizados, descrição do livro."
+    },
+    {
+      "tipo": "texto",
+      "rot": "De onde veio",
+      "titulo": "Da pós-graduação da UnB",
+      "corpo": "O livro nasce da disciplina \"Direito, Empresa e Mercado dos Esportes e do Futebol\", do Programa de Pós-Graduação em Direito da UnB.",
+      "nums": [
+        [
+          "454",
+          "páginas"
+        ],
+        [
+          "24",
+          "articulistas, além dos organizadores"
+        ]
+      ],
+      "ref": "Amanuense, página do livro (sinopse e lista de articulistas); capa."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Os temas",
+      "titulo": "Do clube-empresa às apostas",
+      "lista": [
+        [
+          "1",
+          "Governança, transparência, financiamento e arbitragem"
+        ],
+        [
+          "2",
+          "Mercado de capitais e recuperação judicial"
+        ],
+        [
+          "3",
+          "Concorrência, fusões e apostas"
+        ],
+        [
+          "4",
+          "Regulação de novos modelos de gestão e análise de casos concretos"
+        ]
+      ],
+      "ref": "Amanuense, página do livro, sinopse."
+    },
+    {
+      "tipo": "tese",
+      "rot": "O balanço",
+      "titulo": "Efeitos dentro e fora de campo",
+      "citacao": "Seus primeiros efeitos já são visíveis dentro e fora de campo, mas ainda há muito a ser consolidado.",
+      "corpo": "O livro também propõe aperfeiçoamentos institucionais.",
+      "ref": "Site, aba Livros organizados, descrição do livro; Amanuense, página do livro."
+    },
+    {
+      "tipo": "tese",
+      "rot": "O desafio",
+      "titulo": "Promissor, porém frágil",
+      "citacao": "Mudanças tributárias recentes, disputas judiciais e resistências institucionais demonstram que o processo de transformação é promissor, porém frágil, exigindo segurança jurídica, previsibilidade e diálogo entre Estado, clubes, investidores e sociedade.",
+      "ref": "Site, aba Livros organizados, descrição do livro."
+    },
+    {
+      "tipo": "texto",
+      "rot": "Para ir além",
+      "titulo": "Esporte e concorrência",
+      "corpo": "Em 2024, organizei com Victor Oliveira Fernandes o livro \"Concorrência e Esportes\" (Amanuense), tema do Café com Tese #012.",
+      "nota": "Os dois livros se completam: um olha para o mercado e a concorrência; o outro, para a empresa e a governança no futebol.",
+      "ref": "Café com Tese #012; site, aba Livros organizados."
+    },
+    {
+      "tipo": "cta",
+      "ref_bib": "ATHAYDE, Amanda; CASTRO, Rodrigo Monteiro de; BOAVENTURA, Elisa (org.). <i>Direito Empresarial, Esportes e Futebol</i>. Amanuense, 2025. ISBN 978-65-80788-59-0."
+    }
+  ],
+  "paleta": "mostarda"
+}
