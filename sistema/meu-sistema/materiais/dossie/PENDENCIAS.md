@@ -510,3 +510,6 @@
 - 30/12: Cofig AGENDADO para seg 25/01 12h: IG 494905136 (uuid 5052243996427112044), FB 494905643 (uuid -2451798720265109274), Story IG+FB 494905888 (uuid -2430533416037759329). Cards no Drive 1Wm1eX_aY3QXeVyRYJUyhEYMpyLgbU3_T ... 174bdlw3vSgiI6U4HmW9BH8TaCRtrmUsz.
 - 30/12: documento único "Reels para gravar" (Doc 1PpZ92z4ZHYF1WSdJm3TnB0XJVd-qdyDHXN-gLrEaS9c): A react reciprocidade (proposta qua 13/01 12h), B DS646 (seg 18/01 12h), Reels 1-7 de fevereiro. Janeiro conferido: 19/01 e 21/01 com 3 peças de feed. 13/01 NÃO conferido no Metricool. Se o dia estiver cheio, trocar de data um Reel do podcast. Reconferir DS646 no site da OMC antes de gravar.
 - 30/12: Amanda APROVOU as datas do documento Reels para gravar (A 13/01 12h; B 18/01 12h; 1-7 em fevereiro). Agendar cada um quando o vídeo chegar, após conferir o dia no Metricool.
+
+## 01/01/2027
+- E-mail semanal de sexta enviado (Gmail 1a2d156469cf84d2). Seguidores IG 15.117 em 31/12 (semana -23). Aguardando: troca em 13/01 (compressão de margens para sáb 16/01 e react no lugar); YT dos Reels 04/01 18h e 14/01 12h; Story da capa do Reel 14/01; escolha das pautas 1-10; regra de Story para Shorts do podcast. Mapa e pautas em scratchpad (email_0101_*.md).
