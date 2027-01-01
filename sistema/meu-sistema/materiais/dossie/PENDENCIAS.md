@@ -513,3 +513,7 @@
 
 ## 01/01/2027
 - E-mail semanal de sexta enviado (Gmail 1a2d156469cf84d2). Seguidores IG 15.117 em 31/12 (semana -23). Aguardando: troca em 13/01 (compressão de margens para sáb 16/01 e react no lugar); YT dos Reels 04/01 18h e 14/01 12h; Story da capa do Reel 14/01; escolha das pautas 1-10; regra de Story para Shorts do podcast. Mapa e pautas em scratchpad (email_0101_*.md).
+- 01/01 (tarde): CRIADOS YT 04/01 18h07 (498080315) e Story 04/01 18h (498080678) do Reel OCDE 342; YT 14/01 12h07 (498080770) e Story 14/01 12h (498080846) do Reel balanço Cade. MOVIDO compressão de margens de 13/01 12h para sáb 16/01 12h: IG 498081515, FB 498081723, Story 498081925 (uuids mantidos). 13/01 12h livre para o react.
+- Protótipo de vídeo animado (cartel, 33 s, sem áudio) no Drive 1UqcxSwZSWS5i4K7MVmccKlDF4yKVPJ-G; gerador scripts/animados/. Aguardando aprovação do layout antes da série. Arts. 36 §3º I "a" e Lei 8.137 art. 4º II "a" conferidos literalmente no Planalto; arts. 37 I/III e 86 só pelo resumo da página.
+- Pautas aceitas em 01/01: 5 AFRMM (Lei 15.599, prazo 08/01), 6 Guia CGU estatais, 9 STJ ACC (AREsp 2.390.189), 10 CVM ativos virtuais (Proc. 19957.021999/2026-05).
+- CCT agendados até #031 (22/01). #032-#036 em produção (subagente); #037 e #038 repetem temas (#023 e #031).
