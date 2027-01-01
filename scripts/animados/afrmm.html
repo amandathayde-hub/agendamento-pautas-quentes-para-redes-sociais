@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;background:#F1E6CF;color:#2B2320}
+.top{position:absolute;top:100px;left:80px;right:80px;display:flex;justify-content:space-between;font-weight:700;letter-spacing:.16em;font-size:30px;color:#9A6434}
+.sc{position:absolute;inset:0;opacity:0}
+.big{position:absolute;left:80px;right:80px}
+h1{font-weight:800;font-size:88px;line-height:1.05}
+h2{font-weight:800;font-size:70px;line-height:1.08}
+.ref{font-size:34px;color:#6B5B53;margin-top:22px}
+.card{position:absolute;left:80px;right:80px;background:#fff;border:6px solid #2B2320;border-radius:36px;padding:50px;box-shadow:16px 16px 0 #2B2320}
+.num{font-size:120px;font-weight:900;color:#9A6434;line-height:1}
+.lbl{font-size:46px;font-weight:700;margin-top:14px;line-height:1.2}
+.chips{display:flex;flex-wrap:wrap;gap:18px;margin-top:30px}
+.chip{border:5px solid #2B2320;border-radius:40px;padding:12px 28px;font-size:38px;font-weight:700;background:#F1E6CF}
+.chip.hi{background:#2A6F86;color:#fff}
+.chip.q{background:#fff;border-style:dashed;color:#9A6434}
+.cap{position:absolute;left:60px;right:60px;bottom:200px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center}
+.cap span{background:#2B2320;color:#F1E6CF;font-size:42px;font-weight:600;line-height:1.3;padding:18px 28px;border-radius:22px}
+.foot{position:absolute;bottom:90px;left:80px;font-size:30px;color:#6B5B53}
+.sea{position:absolute;left:0;right:0;top:1290px;height:160px;background:#2A6F86}
+.wave{position:absolute;left:-200px;top:1270px;width:1500px;height:50px;background:radial-gradient(circle at 50px -10px,transparent 45px,#2A6F86 46px) repeat-x;background-size:100px 50px}
+#ship{position:absolute;top:1060px;left:0;width:430px;height:260px}
+.cal{display:inline-block;border:6px solid #2B2320;border-radius:22px;background:#fff;text-align:center;width:250px;overflow:hidden;vertical-align:middle}
+.cal b{display:block;background:#C0392B;color:#fff;font-size:32px;padding:8px}
+.cal i{display:block;font-style:normal;font-size:96px;font-weight:900;padding:6px 0 12px}
+.tl{position:relative;height:60px;border:5px solid #2B2320;border-radius:40px;margin-top:40px;background:#F1E6CF;overflow:hidden}
+.tl div{height:100%;background:#9A6434;width:0}
+.tlx{display:flex;justify-content:space-between;font-size:34px;font-weight:800;margin-top:12px}
+</style></head><body>
+<div class="top"><span>COMÉRCIO EXTERIOR</span><span>EM 1 MINUTO</span></div>
+
+<div class="sea" id="sea"></div><div class="wave" id="wave"></div>
+<svg id="ship" viewBox="0 0 430 260"><g stroke="#2B2320" stroke-width="7" stroke-linejoin="round">
+<rect x="90" y="40" width="70" height="60" fill="#C0392B"/><rect x="165" y="40" width="70" height="60" fill="#E9C46A"/><rect x="240" y="40" width="70" height="60" fill="#2A6F86"/>
+<rect x="125" y="-20" width="70" height="60" fill="#9A6434"/><rect x="200" y="-20" width="70" height="60" fill="#C0392B"/>
+<rect x="320" y="10" width="50" height="90" fill="#fff"/>
+<path d="M20 100 H410 L370 200 H60 Z" fill="#2B2320"/></g>
+<text x="215" y="170" font-family="Inter" font-weight="800" font-size="40" fill="#F1E6CF" text-anchor="middle">CARGA</text></svg>
+
+<div class="sc" id="s0"><div class="big" style="top:300px"><h1>AFRMM: duas normas em três dias mudaram o prazo nos portos do Norte e do Nordeste</h1></div></div>
+
+<div class="sc" id="s1"><div class="big" style="top:270px"><h2>Adicional ao Frete para Renovação da Marinha Mercante</h2>
+<div class="card" style="position:relative;left:0;right:0;margin-top:50px"><div class="lbl" style="margin:0">Não incide se a origem ou o destino for porto do</div><div class="num" style="font-size:96px;margin-top:10px">Norte ou Nordeste</div><div class="ref">Lei 9.432/1997, art. 17 · benefício com prazo, prorrogado várias vezes</div></div></div></div>
+
+<div class="sc" id="s2"><div class="big" style="top:260px"><div style="display:flex;gap:36px;align-items:center"><div class="cal"><b>DEZ</b><i>29</i></div><h2 style="font-size:64px">Lei 15.599/2026</h2></div>
+<div class="ref">Veto total derrubado · PL 1.765/2019 · DOU 29/12/2026</div>
+<div class="card" style="position:relative;left:0;right:0;margin-top:46px"><div class="lbl" style="margin:0">Prazo prorrogado até</div><div class="num" id="d2">08/01/2027</div>
+<div class="chips"><span class="chip">cabotagem</span><span class="chip">interior fluvial</span><span class="chip">lacustre</span><span class="chip hi" id="lc2">longo curso</span></div>
+<div class="ref">Lei 11.482/2007, art. 11, nova redação</div></div></div></div>
+
+<div class="sc" id="s3"><div class="big" style="top:260px"><div style="display:flex;gap:36px;align-items:center"><div class="cal"><b>DEZ</b><i>31</i></div><h2 style="font-size:64px">Lei Complementar 243/2026</h2></div>
+<div class="ref">DOU 31/12/2026</div>
+<div class="card" style="position:relative;left:0;right:0;margin-top:46px"><div class="lbl" style="margin:0">Prazo prorrogado até</div><div class="num">08/01/2032</div>
+<div class="chips"><span class="chip">cabotagem</span><span class="chip">interior fluvial</span><span class="chip">lacustre</span></div>
+<div class="tl"><div id="tl3"></div></div><div class="tlx"><span>2027</span><span>2032</span></div>
+<div class="ref">Lei 14.301/2022, art. 24, nova redação</div></div></div></div>
+
+<div class="sc" id="s4"><div class="big" style="top:270px"><h1 style="font-size:96px;color:#C0392B">Ponto de atenção</h1>
+<div class="card" style="position:relative;left:0;right:0;margin-top:46px"><div class="lbl" style="margin:0">1. A LC 243 não menciona o</div><div class="chips"><span class="chip q" id="q4">longo curso ?</span></div>
+<div class="lbl" style="margin-top:40px">2. Ela dá nova redação ao art. 24 da Lei 14.301, que a Lei 15.599 havia revogado.</div></div></div></div>
+
+<div class="sc" id="s5"><div class="big" style="top:330px"><h1>Quem opera rotas no Norte e no Nordeste deve acompanhar.</h1></div>
+<div class="card" style="top:900px;background:#2B2320;color:#F1E6CF;box-shadow:16px 16px 0 #9A6434"><div class="lbl" style="margin:0;font-size:54px">Salve e envie para quem cuida de logística e comércio exterior.</div></div></div>
+
+<div class="cap"><span id="cap"></span></div>
+<div class="foot">Profa. Amanda Athayde · @direitoempresarialcafecomleite</div>
+<script>
+const T=__TIMING__;const $=i=>document.getElementById(i);
+const cl=x=>Math.max(0,Math.min(1,x)),ease=t=>1-Math.pow(1-t,3),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
+function vis(el,t,a,b,f=.4){const o=Math.min(seg(t,a,a+f),1-seg(t,b-f,b));el.style.opacity=o;el.style.transform=`translateY(${(1-seg(t,a,a+.6))*50}px)`;return o}
+window.render=function(t){const S=T.starts,E=[...S.slice(1),T.total+1];
+ for(let i=0;i<6;i++)vis($('s'+i),t,S[i]-.3,E[i]-.2);
+ // navio só nas cenas 0-1
+ const so=1-seg(t,S[2]-.6,S[2]-.1);['ship','sea','wave'].forEach(i=>$(i).style.opacity=so);
+ $('ship').style.transform=`translateX(${-450+seg(t,0,S[2])*1100}px) translateY(${Math.sin(t*3)*8}px)`;
+ $('wave').style.transform=`translateX(${(t*60)%100}px)`;
+ $('lc2').style.transform=`scale(${1+.15*Math.sin(cl((t-S[2]-9)/1.2)*Math.PI)})`;
+ $('tl3').style.width=(seg(t,S[3]+4,S[3]+9)*100)+'%';
+ $('q4').style.transform=`rotate(${Math.sin(t*6)*4*seg(t,S[4]+1,S[4]+2)}deg)`;
+ let c='';for(const k of T.caps)if(t>=k[0]&&t<k[1]+.15)c=k[2];$('cap').textContent=c;$('cap').style.display=c?'inline-block':'none';
+};render(0);
+</script></body></html>

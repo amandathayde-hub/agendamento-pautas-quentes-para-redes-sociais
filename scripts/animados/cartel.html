@@ -1,0 +1,93 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;background:#F6EBDD;color:#2B2320}
+.sc{position:absolute;inset:0;opacity:0}
+.top{position:absolute;top:110px;left:80px;right:80px;display:flex;justify-content:space-between;font-weight:700;letter-spacing:.18em;font-size:30px;color:#B5523B}
+.foot{position:absolute;bottom:90px;left:80px;right:80px;font-size:30px;color:#6B5B53;display:flex;justify-content:space-between}
+h1{font-family:'Inter Display',Inter;font-weight:800;font-size:92px;line-height:1.05;letter-spacing:-.01em}
+.big{position:absolute;left:80px;right:80px}
+.shop{position:absolute;width:330px;height:380px}
+.roof{height:90px;border-radius:20px 20px 0 0;background:repeating-linear-gradient(90deg,#B5523B 0 55px,#F6EBDD 55px 110px);border:6px solid #2B2320}
+.body{height:290px;background:#fff;border:6px solid #2B2320;border-top:none;position:relative}
+.face{position:absolute;top:60px;left:50%;transform:translateX(-50%);width:170px;height:100px}
+.eye{position:absolute;top:10px;width:26px;height:26px;border-radius:50%;background:#2B2320}
+.mouth{position:absolute;top:58px;left:45px;width:80px;height:30px;border-bottom:8px solid #2B2320;border-radius:0 0 50px 50px}
+.tag{position:absolute;bottom:-40px;left:50%;transform:translateX(-50%) rotate(-6deg);background:#E9C46A;border:6px solid #2B2320;border-radius:14px;padding:10px 26px;font-size:54px;font-weight:800}
+.bubble{position:absolute;background:#fff;border:6px solid #2B2320;border-radius:40px;padding:26px 36px;font-size:50px;font-weight:700}
+.stamp{position:absolute;left:50%;top:860px;transform:translate(-50%,-50%) rotate(-10deg);border:14px solid #C0392B;color:#C0392B;font-size:150px;font-weight:900;padding:10px 60px;border-radius:24px;letter-spacing:.05em}
+.card{position:absolute;left:80px;right:80px;background:#fff;border:6px solid #2B2320;border-radius:36px;padding:56px;box-shadow:16px 16px 0 #2B2320}
+.num{font-size:170px;font-weight:900;color:#B5523B;line-height:1}
+.lbl{font-size:52px;font-weight:700;margin-top:18px;line-height:1.2}
+.ref{font-size:34px;color:#6B5B53;margin-top:28px}
+.bar{height:46px;border:5px solid #2B2320;border-radius:30px;margin-top:34px;overflow:hidden;background:#F6EBDD}
+.fill{height:100%;background:#B5523B;width:0}
+.jail{position:absolute;left:0;right:0;top:0;height:1920px;display:flex;justify-content:space-around;pointer-events:none}
+.jail i{display:block;width:34px;height:100%;background:#2B2320;opacity:.9}
+.person{position:absolute;width:160px;height:300px}
+</style></head><body>
+
+<div class="top"><span>DIREITO DA CONCORRÊNCIA</span><span>EM 30 SEGUNDOS</span></div>
+
+<!-- cena 1 -->
+<div class="sc" id="s1">
+ <div class="big" style="top:330px"><h1 id="t1">Combinar preço com o concorrente: o que pode acontecer?</h1></div>
+</div>
+
+<!-- lojas (cenas 1-3) -->
+<div class="shop" id="shopA" style="left:80px;top:1040px"><div class="roof"></div><div class="body"><div class="face"><div class="eye" style="left:30px"></div><div class="eye" style="right:30px"></div><div class="mouth"></div></div><div class="tag" id="tagA">R$ 12</div></div><div style="text-align:center;font-size:40px;font-weight:800;margin-top:60px">Loja A</div></div>
+<div class="shop" id="shopB" style="right:80px;top:1040px"><div class="roof" style="background:repeating-linear-gradient(90deg,#2A7F86 0 55px,#F6EBDD 55px 110px)"></div><div class="body"><div class="face"><div class="eye" style="left:30px"></div><div class="eye" style="right:30px"></div><div class="mouth"></div></div><div class="tag" id="tagB">R$ 11</div></div><div style="text-align:center;font-size:40px;font-weight:800;margin-top:60px">Loja B</div></div>
+<div class="bubble" id="b1" style="left:90px;top:760px;opacity:0">Vamos vender a R$ 15?</div>
+<div class="bubble" id="b2" style="right:90px;top:900px;opacity:0">Fechado.</div>
+
+<!-- cena 3 -->
+<div class="sc" id="s3">
+ <div class="stamp" id="stamp">CARTEL</div>
+ <div class="big" style="top:330px"><h1 style="font-size:70px">Concorrentes que acertam preços cometem infração à ordem econômica.</h1><div class="ref" style="font-size:38px">Lei 12.529/2011, art. 36, § 3º, I, "a"</div></div>
+</div>
+
+<!-- cena 4 -->
+<div class="sc" id="s4"><div class="big" style="top:300px"><h1 style="font-size:76px">1. Multa para a empresa</h1></div>
+ <div class="card" style="top:620px"><div class="num"><span id="n4">0,1%</span></div><div class="lbl">até 20% do faturamento bruto no ramo de atividade, no ano anterior ao processo</div><div class="bar"><div class="fill" id="f4"></div></div><div class="ref">Lei 12.529/2011, art. 37, I</div></div></div>
+
+<!-- cena 5 -->
+<div class="sc" id="s5"><div class="big" style="top:300px"><h1 style="font-size:76px">2. Multa para o administrador responsável</h1></div>
+ <div class="card" style="top:720px"><div class="num">1% a 20%</div><div class="lbl">da multa aplicada à empresa, se comprovada culpa ou dolo</div><div class="ref">Lei 12.529/2011, art. 37, III</div></div></div>
+
+<!-- cena 6 -->
+<div class="sc" id="s6"><div class="big" style="top:300px"><h1 style="font-size:76px">3. E pode ser crime</h1></div>
+ <div class="card" style="top:620px"><div class="num">2 a 5 anos</div><div class="lbl">de reclusão, e multa, para quem forma acordo entre ofertantes para fixar preços</div><div class="ref">Lei 8.137/1990, art. 4º, II, "a"</div></div>
+ <div class="jail" id="jail"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<!-- cena 7 -->
+<div class="sc" id="s7"><div class="big" style="top:330px"><h1 style="font-size:80px">Quem participou e quer sair tem um caminho: o acordo de leniência com o Cade.</h1><div class="ref" style="font-size:38px">Lei 12.529/2011, art. 86</div></div>
+ <div class="card" style="top:1180px;background:#2B2320;color:#F6EBDD;box-shadow:16px 16px 0 #B5523B"><div class="lbl" style="margin:0;font-size:56px">Salve e envie para quem cuida de preços e vendas.</div></div></div>
+
+<div class="foot"><span>Profa. Amanda Athayde · @direitoempresarialcafecomleite</span></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x)=>Math.max(0,Math.min(1,x));
+const ease=t=>1-Math.pow(1-t,3);
+const seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
+function vis(el,t,a,b,f=0.4){const o=Math.min(seg(t,a,a+f),1-seg(t,b-f,b));el.style.opacity=o;return o;}
+window.render=function(t){
+ vis($('s1'),t,0,4.2);
+ $('t1').style.transform=`translateY(${(1-seg(t,0,.8))*60}px)`;
+ // lojas visíveis 0-12
+ const so=Math.min(seg(t,.3,1.2),1-seg(t,11.6,12.2));
+ ['shopA','shopB'].forEach((id,i)=>{const e=$(id);e.style.opacity=so;const dx=(1-seg(t,.3,1.3))*(i?400:-400);const lean=seg(t,4.2,5)*(1-seg(t,8.6,9.2))*(i?-8:8);e.style.transform=`translateX(${dx}px) rotate(${lean}deg)`});
+ vis($('b1'),t,4.4,8.6); vis($('b2'),t,5.8,8.6);
+ const flip=seg(t,7,7.6);
+ $('tagA').textContent=flip>0.5?'R$ 15':'R$ 12'; $('tagB').textContent=flip>0.5?'R$ 15':'R$ 11';
+ ['tagA','tagB'].forEach(id=>$(id).style.transform=`translateX(-50%) rotate(-6deg) scaleY(${Math.abs(1-2*flip)||0.05})`);
+ vis($('s3'),t,8.8,12.4);
+ const st=seg(t,9.2,9.7); $('stamp').style.transform=`translate(-50%,-50%) rotate(-10deg) scale(${3-2*st})`; $('stamp').style.opacity=st;
+ vis($('s4'),t,12.4,17.6);
+ const p=seg(t,13.2,16); $('f4').style.width=(p*100)+'%'; $('n4').textContent=(p<0.02?'0,1':String(Math.round(0.1+p*19.9)).replace('.',','))+'%';
+ vis($('s5'),t,17.6,22.4);
+ vis($('s6'),t,22.4,27.4);
+ $('jail').style.transform=`translateY(${(-1+seg(t,24,25))*1920}px)`; $('jail').style.opacity=.35;
+ vis($('s7'),t,27.4,33.5,0.5);
+};
+window.render(0);
+</script></body></html>
