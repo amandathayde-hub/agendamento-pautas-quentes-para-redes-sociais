@@ -517,3 +517,6 @@
 - Protótipo de vídeo animado (cartel, 33 s, sem áudio) no Drive 1UqcxSwZSWS5i4K7MVmccKlDF4yKVPJ-G; gerador scripts/animados/. Aguardando aprovação do layout antes da série. Arts. 36 §3º I "a" e Lei 8.137 art. 4º II "a" conferidos literalmente no Planalto; arts. 37 I/III e 86 só pelo resumo da página.
 - Pautas aceitas em 01/01: 5 AFRMM (Lei 15.599, prazo 08/01), 6 Guia CGU estatais, 9 STJ ACC (AREsp 2.390.189), 10 CVM ativos virtuais (Proc. 19957.021999/2026-05).
 - CCT agendados até #031 (22/01). #032-#036 em produção (subagente); #037 e #038 repetem temas (#023 e #031).
+- 01/01 (noite): AFRMM v2 (1,3x; vozes Kokoro pf_dora/pm_alex alternadas; transcrição conferida com Whisper). Drive vídeo 1Hng0SaW4HyDUnRN0-FN4_359x6BJ6mFJ, capa 122OjiHMv3wlhA07sxgQox4KnMdI7lmE4. AGENDADO Trial Reel IG sáb 02/01 11h id 498670411 (uuid -8007262896070377312, isAiGenerated true); YT Short 11h07 id 498670764 (uuid 122950366624958465). Amanda aprovou o modelo para ao menos 2 peças por semana no lugar de carrosséis.
+- Base legal AFRMM: Lei 15.599/2026 (DOU 29/12, veto total derrubado, PL 1.765/2019; art. 11 Lei 11.482 até 08/01/2027, inclui longo curso; revoga art. 24 Lei 14.301) e LC 243/2026 (DOU 31/12; art. 24 Lei 14.301 até 08/01/2032, sem longo curso). Conferido no Planalto.
+- CCT #037-#043 prontos (nova ordem proposta), aguardando aprovação.
